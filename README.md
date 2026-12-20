@@ -2,6 +2,15 @@
 
 **Want to write a better prompt for a task?** Use the [user prompt template](user-template/prompt-template.md). It has 9 fields, a check before you send, and a filled example. The plugin `write-prompt` in this repository walks you through the template in claude.ai and in Claude Code. See [Use the template with the skill](#use-the-template-with-the-skill).
 
+**Want to use the system prompt?** There are two files. The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,359 characters and fits every place below. The [full prompt](system-prompt/general-system-prompt.md) has about 25,000 characters. Open the file on GitHub, choose "Raw", copy the whole text, and paste it in one of these places:
+
+1. **claude.ai, for yourself:** Settings > Your Claude > Instructions. The instructions apply to all your chats. The [support article](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features) names no character limit for them.
+2. **claude.ai, for the whole organization:** An Owner or Primary Owner on a Team or Enterprise plan pastes the core prompt in Organization settings > Organization and access > Organization instructions. The limit is 3,000 characters, so only the core prompt fits. These instructions apply in chat, Cowork, and Claude Code. They take precedence over personal instructions, and a change can take up to an hour to apply. Source: [Set organization instructions](https://support.claude.com/en/articles/14546867-set-organization-instructions).
+3. **Claude Code, for yourself:** Paste the text in `~/.claude/CLAUDE.md`. Or install the plugin, as described under [Claude Code: install the plugin](#claude-code-install-the-plugin); the plugin needs no copy and paste.
+4. **Claude Code, for all users on a machine:** An administrator puts the text in the managed CLAUDE.md and distributes it, for example with MDM or Ansible. The file is `/Library/Application Support/ClaudeCode/CLAUDE.md` on macOS, `/etc/claude-code/CLAUDE.md` on Linux and WSL, and `C:\Program Files\ClaudeCode\CLAUDE.md` on Windows. The `claudeMd` key in `managed-settings.json` has the same effect. Users cannot exclude this file with `claudeMdExcludes`. Source: [How Claude remembers your project](https://code.claude.com/docs/en/memory).
+
+claude.ai has no documented way to set personal or organization instructions without pasting them.
+
 This repository holds two separate things:
 
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and a diagram. The current version is v14 (15 December 2026).
