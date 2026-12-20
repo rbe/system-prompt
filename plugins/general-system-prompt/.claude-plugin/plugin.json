@@ -1,0 +1,11 @@
+{
+  "name": "general-system-prompt",
+  "displayName": "General system prompt",
+  "version": "14.0.0",
+  "description": "Applies the general system prompt (v14) as an output style in every Claude Code session",
+  "author": {
+    "name": "rbe"
+  },
+  "repository": "https://github.com/rbe/system-prompt",
+  "keywords": ["system-prompt", "output-style", "communication"]
+}

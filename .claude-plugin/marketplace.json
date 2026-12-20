@@ -1,0 +1,14 @@
+{
+  "name": "rbe-system-prompt",
+  "description": "General system prompt by rbe, delivered as a Claude Code plugin",
+  "owner": {
+    "name": "rbe"
+  },
+  "plugins": [
+    {
+      "name": "general-system-prompt",
+      "source": "./plugins/general-system-prompt",
+      "description": "Applies the general system prompt (v14) as an output style in every Claude Code session"
+    }
+  ]
+}
