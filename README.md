@@ -144,4 +144,12 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
+| `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](#license). |
 | `scripts/build-plugin.sh` | Writes the output style from the system prompt, and copies the template into the skill `write-prompt`. |
+
+## License
+
+- **Texts and images** are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). These are all Markdown files (the prompts, the template, the skill, the tests, and the reports) and the diagrams (SVG and PNG).
+- **Code** is licensed under the [MIT License](LICENSE-CODE). Code is all Python, shell, JSON, and YAML files.
+
+You may use, change, and share both. If you publish a copy or a changed version of a text, name the source, for example: "General system prompt by rbe, https://github.com/rbe/system-prompt, licensed under CC BY 4.0". CC BY 4.0 sets this condition only for sharing with others. If you only paste a prompt into your own instructions, you share nothing.
