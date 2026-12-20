@@ -1,5 +1,7 @@
 # General system prompt and user prompt template
 
+**Want to write a better prompt for a task?** Use the [user prompt template](user-template/prompt-template.md). It has 9 fields, a check before you send, and a filled example. The plugin `write-prompt` in this repository walks you through the template in claude.ai and in Claude Code. See [Use the template with the skill](#use-the-template-with-the-skill).
+
 This repository holds two separate things:
 
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and a diagram. The current version is v14 (15 December 2026).
@@ -19,7 +21,7 @@ The prompt itself is in [system-prompt/general-system-prompt.md](system-prompt/g
 
 #### Claude Code: install the plugin
 
-This repository is a plugin marketplace. Its plugin `general-system-prompt` contains the prompt as an output style. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+This repository is a plugin marketplace with two plugins. The plugin `general-system-prompt` contains the prompt as an output style. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
 
 Run these two commands in your shell:
 
@@ -55,15 +57,24 @@ The three variants were adopted only if no test got worse. Each of them got wors
 ### Change the system prompt
 
 1. Edit `system-prompt/general-system-prompt.md`.
-2. Run `./scripts/build-plugin.sh`. The script rewrites `plugins/general-system-prompt/output-styles/general-system-prompt.md`.
+2. Run `./scripts/build-plugin.sh`. The script rewrites `plugins/general-system-prompt/output-styles/general-system-prompt.md`. It also copies `user-template/prompt-template.md` into `plugins/write-prompt/skills/write-prompt/`.
 3. Raise `version` in `plugins/general-system-prompt/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes.
-4. Commit all three files.
+4. Commit all changed files.
 
-A GitHub Actions check fails if the output style does not match the prompt.
+After a change to the template, run the script too, and raise `version` in `plugins/write-prompt/.claude-plugin/plugin.json`. A GitHub Actions check fails if the plugin files do not match the prompt and the template.
 
 ## The user prompt template
 
 [user-template/prompt-template.md](user-template/prompt-template.md) is for people who write a prompt to Claude by hand. It has 9 fields, a check before sending, a test method, and a filled example.
+
+### Use the template with the skill
+
+The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `general-system-prompt`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+
+- **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
+- **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.
+
+### Tests of the template
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
@@ -79,6 +90,7 @@ A GitHub Actions check fails if the output style does not match the prompt.
 | `system-prompt/diagrams/` | A diagram of the prompt's parts as SVG and PNG, and the Python script that draws it. |
 | `user-template/prompt-template.md` | The user prompt template. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template. |
-| `plugins/general-system-prompt/` | The Claude Code plugin. Its output style is generated from the system prompt. |
-| `.claude-plugin/marketplace.json` | The marketplace file that lists the plugin. |
-| `scripts/build-plugin.sh` | Writes the output style from the system prompt. |
+| `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
+| `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
+| `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
+| `scripts/build-plugin.sh` | Writes the output style from the system prompt, and copies the template into the skill `write-prompt`. |

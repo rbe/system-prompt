@@ -1,6 +1,7 @@
 #!/bin/sh
-# Builds the plugin's output style from system-prompt/general-system-prompt.md.
-# Run this after every change to the prompt, then commit both files.
+# Builds the plugin's output style from system-prompt/general-system-prompt.md,
+# and copies user-template/prompt-template.md into the plugin write-prompt.
+# Run this after every change to the prompt or the template, then commit the results.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
 src="$root/system-prompt/general-system-prompt.md"
@@ -16,3 +17,7 @@ dst="$root/plugins/general-system-prompt/output-styles/general-system-prompt.md"
   cat "$src"
 } > "$dst"
 echo "Wrote $dst"
+tpl_src="$root/user-template/prompt-template.md"
+tpl_dst="$root/plugins/write-prompt/skills/write-prompt/prompt-template.md"
+cp "$tpl_src" "$tpl_dst"
+echo "Wrote $tpl_dst"
