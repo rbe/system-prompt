@@ -97,7 +97,7 @@ After a change to the template, run the script too, and raise `version` in `plug
 
 ## The user prompt template
 
-[user-template/prompt-template.md](user-template/prompt-template.md) is for people who write a prompt to Claude by hand. It has 9 fields, a check before sending, a test method, and a filled example.
+[user-template/prompt-template.md](user-template/prompt-template.md) is for people who write a prompt to Claude by hand. It has 9 fields, a check before sending, a test method, and a filled example. Version 2 (20 December 2026) adds advice from a new self-description of Claude and from Anthropic's prompting documentation, and notes on differences between Fable, Opus, Sonnet and Haiku.
 
 ### Use the template with the skill
 
@@ -110,7 +110,7 @@ The plugin `write-prompt` contains a skill of the same name. It is separate from
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
-[user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 7 tests of the skill `write-prompt`, written on 20 December 2026: the task builder, the criteria, the grades and the replies on four models.
+[user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 7 tests of the skill `write-prompt`, written on 20 December 2026: the task builder, the criteria, the grades and the replies on four models. Template version 2 ran on the same tests; see [user-template/tests/write-prompt/v2/report.md](user-template/tests/write-prompt/v2/report.md).
 
 ### Update the template from Claude's own description
 

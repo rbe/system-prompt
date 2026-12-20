@@ -1,6 +1,6 @@
 # Claude's description of how it works best, rerun of 20 December 2026
 
-This is the first run of the skill `update-prompt-template`, steps 1 and 2. It compares 3 new answers with [2026-12-20.md](2026-12-20.md), the source of template version 1. The template is unchanged. Ralf decides which proposals in the last section go into it.
+This is the first run of the skill `update-prompt-template`. It compares 3 new answers with [2026-12-20.md](2026-12-20.md), the source of template version 1. On 20 December 2026 Ralf chose all 7 proposals in the last section. They are in template version 2, together with advice from Anthropic's documentation. The test results are in `user-template/tests/write-prompt/v2/report.md`.
 
 A self-description is not a test. Each point says what Claude believes about itself. No point below is tested, except point 6 of the old answer, which test 67 checked.
 
