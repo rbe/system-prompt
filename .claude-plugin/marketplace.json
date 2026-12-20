@@ -1,6 +1,6 @@
 {
   "name": "rbe-system-prompt",
-  "description": "General system prompt by rbe, delivered as a Claude Code plugin",
+  "description": "General system prompt and user prompt template by rbe",
   "owner": {
     "name": "rbe"
   },
@@ -9,6 +9,11 @@
       "name": "general-system-prompt",
       "source": "./plugins/general-system-prompt",
       "description": "Applies the general system prompt (v14) as an output style in every Claude Code session"
+    },
+    {
+      "name": "write-prompt",
+      "source": "./plugins/write-prompt",
+      "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions"
     }
   ]
 }

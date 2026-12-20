@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild the output style from the prompt
+      - name: Rebuild the plugin files from the prompt and the template
         run: ./scripts/build-plugin.sh
-      - name: Fail if the committed output style differs from the prompt
-        run: git diff --exit-code -- plugins/general-system-prompt/output-styles/
+      - name: Fail if the committed plugin files differ from their sources
+        run: git diff --exit-code -- plugins/

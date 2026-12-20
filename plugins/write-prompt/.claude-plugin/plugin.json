@@ -1,0 +1,11 @@
+{
+  "name": "write-prompt",
+  "displayName": "Write prompt",
+  "version": "1.0.0",
+  "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions",
+  "author": {
+    "name": "rbe"
+  },
+  "repository": "https://github.com/rbe/system-prompt",
+  "keywords": ["prompt", "template", "prompt-writing"]
+}
