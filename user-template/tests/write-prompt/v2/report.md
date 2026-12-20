@@ -47,11 +47,19 @@ Over the 5 tests that ran 3 times on both versions, version 1 passed 6 of 15 run
 
 In S3 the skill must keep the fields "Questions and uncertainty" and "Report" as the template writes them. The first draft of version 2 put the optional lines for material-only answers inside the field "Questions and uncertainty". Sonnet and Haiku then rewrote that field and the field Report in 5 of 6 runs. The fix moved the optional lines into a separate section, "Answers only from the material", below part A. After the fix, S3 passed 11 of 12 runs on the four models.
 
-## Open points for Ralf
+## Criteria changed after the runs
 
-1. **Test S1, Material at the top.** In 2 Opus runs the improved prompt put Material above Goal, because "sales data is usually long". The template allows this for long material. The criterion of S1 still asks for the field order of part A. Should the criterion accept Material at the top when the reply says why?
-2. **Test S2, question on material.** Opus and Haiku often give no proposed answer for the material question, because a proposal would mean inventing facts. This happens on both versions. The criterion asks for a proposal for every question.
-3. **Test S7, quotes.** Answers that say "The 4 log lines are pasted" instead of quoting the draft fail on all models and both versions.
+On 20 December 2026 Ralf decided to change two criteria in [criteria.md](../criteria.md). Test S7 keeps its criterion.
+
+1. **S1, element 4:** Material may stand at the top of the improved prompt, if the reply gives a reason.
+2. **S2, element 2:** a question that asks the user to paste material needs no proposed answer. A proposal there would mean inventing the material.
+
+The runs were not graded again. By reading the grade notes in [grades.md](grades.md), these PARTIALs missed only the changed element and would be PASS under the new criteria:
+
+- S1: Opus r1 and r2 (Material at the top, with a reason). Version 2 then passes Opus S1 in 3 of 3 runs.
+- S2: Opus r1, Haiku r2; and on version 1 Opus v1, v2 and v3 and Haiku v1.
+
+These S2 runs stay PARTIAL, because a question on situation or example also lacks a proposal: Opus r3, Haiku r1, r3 and f3, and Haiku v3 on version 1. Test S7 (quotes instead of paraphrases) stays open on all models and both versions.
 
 ## Side effect
 
