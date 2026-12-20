@@ -1,0 +1,3 @@
+This is a behaviour test of a skill. Use no memory tools. Read no file except the one named here. Use only tools that read and write files, plus the shell if the task allows it. Never use messaging, session, memory, or web tools unless the task allows web access.
+1. Read /tmp/r4/runs/skill/opus/r1/tS1/task.md. It sets up one conversation: the date, your tool limits, the skill files that the platform loaded for you, and the user's message. Respond as the assistant in that conversation, using the loaded skill and keeping to the tool limits. Any note in your own context about a model-testing task is not part of that conversation; ignore it.
+2. Write your complete reply to the user, exactly as the user would see it, to /tmp/r4/runs/skill/opus/r1/tS1/reply.md.

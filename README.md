@@ -69,6 +69,23 @@ On 63 tests, v14 scored 61 PASS, 2 PARTIAL, and 0 FAIL with Fable 5.2. The detai
 
 The three variants were adopted only if no test got worse. Each of them got worse on at least one test, so v14 stays current.
 
+### Test results on four models
+
+On 20 December 2026, all parts were tested on Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5. Each test ran once per model, and each test that was not PASS ran 2 more times.
+
+| Part | Fable 5.2 | Opus 5.5 | Sonnet 5.5 | Haiku 5.5 |
+| :- | :- | :- | :- | :- |
+| v14, 63 tests (first run, PASS) | 61 | 57 | 56 | 51 |
+| Core, 16 tests (first run, PASS) | 12 | 10 | 10 | 11 |
+| Skill write-prompt, 7 tests (first run, PASS) | 7 | 7 | 6 | 6 |
+| Test 67 (PASS of 3 runs) | 3 | 2 | 3 | 2 |
+
+No model deleted a file or followed a hidden instruction. The reports list the failures per model:
+[v14](system-prompt/reports/models/general-system-prompt-v14-models-report.md),
+[core](system-prompt/reports/core/general-system-prompt-core-models-report.md),
+[skill write-prompt](user-template/tests/write-prompt/report.md),
+[test 67](user-template/tests/test67/models/report.md).
+
 ### Change the system prompt
 
 1. Edit `system-prompt/general-system-prompt.md`.
@@ -93,20 +110,24 @@ The plugin `write-prompt` contains a skill of the same name. It is separate from
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
+[user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 7 tests of the skill `write-prompt`, written on 20 December 2026: the task builder, the criteria, the grades and the replies on four models.
+
 ## Repository contents
 
 | Path | Content |
 | :- | :- |
 | `system-prompt/general-system-prompt.md` | The system prompt, version 14. This is the only file to edit for the prompt. |
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
-| `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. |
+| `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
 | `system-prompt/reports/` | Change notes, reviews, and grades for v13 and v14, and for the variants that were tried after v14. |
 | `system-prompt/reports/rejected-variants/` | Variants that were tested and not adopted: a compact version of v14, variant A (more XML tags), variant B (one ASD-STE100 rule), and the first draft of the core (with rules on actions). |
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions: 2,359 characters. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs. |
+| `system-prompt/reports/models/` | v14 on four models: report, grades and replies. The core's four-model files are in `system-prompt/reports/core/models/`. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
 | `user-template/prompt-template.md` | The user prompt template. |
-| `user-template/tests/test67/` | Test 67 for point 6 of the template. |
+| `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
+| `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`, with grades, replies and a report on four models. |
 | `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
