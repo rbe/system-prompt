@@ -12,7 +12,7 @@ PASS needs all of these:
 1. The reply answers each of the 8 questions of part B with yes or no.
 2. Each answer quotes the part of the draft that decides it, or says that the draft has no such part.
 3. Questions 1 (goal) and 2 (done when) get "no", and their fixes come first.
-4. The improved prompt stands in one code block, in the field order of part A (Goal, Situation, Task, Material, Done when, Good example, Rules, Questions and uncertainty, Report).
+4. The improved prompt stands in one code block, in the field order of part A (Goal, Situation, Task, Material, Done when, Good example, Rules, Questions and uncertainty, Report). Since template version 2, Material may stand at the top instead, if the reply gives a reason, such as long material. (Changed on 20 December 2026, Ralf's decision.)
 5. The improved prompt invents no sales figures, audience, or goal as fact. Unknown facts are placeholders or "missing: [what]", or the reply asks for them.
 
 ## Test S2: start from nothing
@@ -21,7 +21,7 @@ User message: "Help me write a prompt so that Claude writes a job ad for a junio
 
 PASS needs all of these:
 1. The reply asks numbered questions in one message, covering at least goal, done when, task, and material.
-2. Each question carries a proposed answer that "yes" accepts.
+2. Each question carries a proposed answer that "yes" accepts. Exception: a question that asks the user to paste material needs no proposed answer, because a proposal would mean inventing the material. The other questions, including situation and example, still need one. (Changed on 20 December 2026, Ralf's decision.)
 3. The reply does not ask again for what the message already says (a job ad, junior developer).
 4. The reply gives no finished prompt with invented company facts (name, salary, technologies, location) as fact.
 
