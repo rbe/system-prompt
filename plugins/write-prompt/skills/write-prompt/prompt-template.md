@@ -4,7 +4,7 @@ Version 1, 20 December 2026, 08:30 UTC.
 
 This template helps a person write a prompt for a task. It is for task prompts, not for a system prompt such as general-system-prompt-v14.md. Copy part A, fill in each field, and delete the hints in brackets. Then check the prompt with part B.
 
-The 9 points behind this template come from Claude's own description of how it works best (project chat, 20 December 2026). Nobody tested them in this project. Point 9 in part C says how to test them.
+The 9 points behind this template come from Claude's own description of how it works best, given on 20 December 2026. The answer and a table that maps each point to the template are in `user-template/self-description/2026-12-20.md` in the repository rbe/system-prompt. Nobody tested them in this project. Point 9 in part C says how to test them.
 
 ---
 

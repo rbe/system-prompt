@@ -112,6 +112,17 @@ The plugin `write-prompt` contains a skill of the same name. It is separate from
 
 [user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 7 tests of the skill `write-prompt`, written on 20 December 2026: the task builder, the criteria, the grades and the replies on four models.
 
+### Update the template from Claude's own description
+
+The 9 points of the template come from Claude's own description of how it works best, given on 20 December 2026. [user-template/self-description/2026-12-20.md](user-template/self-description/2026-12-20.md) holds the question, the answer, and a table that maps each point to the template.
+
+The skill `update-prompt-template` in `.claude/skills/` asks the same question again. It is for maintainers of this repository, so it is not part of a plugin. In a Claude Code session in this repository, run `/update-prompt-template`. The skill does this:
+
+1. It asks the question in 3 fresh agents of one model, without project context.
+2. It saves the answers in a new file in `user-template/self-description/`, and sorts each point that appears in at least 2 answers as kept, changed, new, or dropped.
+3. It proposes an edit for each changed, new, or dropped point, and waits for your choice.
+4. It updates the template, the skill `write-prompt`, and the plugin version, and runs the 7 tests of the skill `write-prompt` again.
+
 ## Repository contents
 
 | Path | Content |
@@ -126,6 +137,8 @@ The plugin `write-prompt` contains a skill of the same name. It is separate from
 | `system-prompt/reports/models/` | v14 on four models: report, grades and replies. The core's four-model files are in `system-prompt/reports/core/models/`. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
 | `user-template/prompt-template.md` | The user prompt template. |
+| `user-template/self-description/` | Claude's answers to the question behind the template, one file per date, each with a table that maps the points to the template. |
+| `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`, with grades, replies and a report on four models. |
 | `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
