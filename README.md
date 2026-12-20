@@ -42,7 +42,13 @@ claude.ai chat does not load output styles from plugins. Only the personal instr
 
 The prompt handles this case itself. Its section `<rank>` says how it ranks when it arrives as user preferences and not as a system prompt.
 
-Organization instructions on Team and Enterprise plans allow 3,000 characters. The prompt has about 25,000 characters, so it does not fit there.
+#### Organization instructions: paste the always-on core
+
+Organization instructions on Team and Enterprise plans allow 3,000 characters. The full prompt has about 25,000 characters, so it does not fit there.
+
+For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has 420 words and 2,359 characters. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
+
+The diagram [system-prompt/diagrams/general-system-prompt-core-elements.png](system-prompt/diagrams/general-system-prompt-core-elements.png) shows the core's parts and what it leaves out. The report [system-prompt/reports/core/general-system-prompt-core-report.md](system-prompt/reports/core/general-system-prompt-core-report.md) describes how the core was built and tested.
 
 #### Claude API
 
@@ -86,8 +92,10 @@ The plugin `write-prompt` contains a skill of the same name. It is separate from
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. |
 | `system-prompt/reports/` | Change notes, reviews, and grades for v13 and v14, and for the variants that were tried after v14. |
-| `system-prompt/reports/rejected-variants/` | Three variants of v14 that were tested and not adopted: a compact version, variant A (more XML tags), and variant B (one ASD-STE100 rule). |
-| `system-prompt/diagrams/` | A diagram of the prompt's parts as SVG and PNG, and the Python script that draws it. |
+| `system-prompt/reports/rejected-variants/` | Variants that were tested and not adopted: a compact version of v14, variant A (more XML tags), variant B (one ASD-STE100 rule), and the first draft of the core (with rules on actions). |
+| `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions: 2,359 characters. |
+| `system-prompt/reports/core/` | How the core was built, and the grades of its test runs. |
+| `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
 | `user-template/prompt-template.md` | The user prompt template. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template. |
 | `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
