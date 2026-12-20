@@ -24,7 +24,8 @@ This skill is for task prompts. If the person wants a system prompt, say that th
    4. Material: paste the real input. Do not describe it.
    5. Situation, a good example, and rules with their reasons, if any.
    If the conversation already answers a question, do not ask it again. Put your proposed answer under each question, so that the person can accept it with "yes".
-2. Fill part A with the answers. Keep the fields "Questions and uncertainty" and "Report" as the template writes them.
+2. Fill part A with the answers. Keep the fields "Questions and uncertainty" and "Report" as the template writes them. Add the lines of the section "Answers only from the material" only if the answer must rest on the material alone. If the material is long, put the field Material at the top, as its hint says.
+   If the person names the model that will run the prompt, apply the section "Differences between models" of part A.
 3. Never invent material, figures, names, or links. Write "missing: [what]" for each gap, as the template says.
 4. Give the finished prompt in one code block.
 5. Run the 8 questions of part B on it, and list each "no" with its fix.
