@@ -7,5 +7,6 @@
     "name": "rbe"
   },
   "repository": "https://github.com/rbe/system-prompt",
+  "license": "CC-BY-4.0 AND MIT",
   "keywords": ["prompt", "template", "prompt-writing"]
 }
