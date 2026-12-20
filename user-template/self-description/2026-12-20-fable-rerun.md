@@ -7,7 +7,7 @@ A self-description is not a test. Each point says what Claude believes about its
 ## How the answers came about
 
 - Model: Fable 5.2 (`claude-fable-5-2`).
-- Date and time: 20 December 2026, about 16:50 UTC.
+- Date and time: 20 December 2026, 16:44 UTC.
 - Runs: 3 fresh agents, started at the same time. Each agent got only the instruction and the question from the skill, with no project files, no template and no earlier answer.
 
 ## The answers, word for word
