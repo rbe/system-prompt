@@ -1,0 +1,16 @@
+name: Check plugin output style
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild the output style from the prompt
+        run: ./scripts/build-plugin.sh
+      - name: Fail if the committed output style differs from the prompt
+        run: git diff --exit-code -- plugins/general-system-prompt/output-styles/
