@@ -30,28 +30,30 @@ The prompt itself is in [system-prompt/general-system-prompt.md](system-prompt/g
 
 #### Claude Code: install the plugin
 
-This repository is a plugin marketplace with two plugins. The plugin `general-system-prompt` contains the prompt as an output style. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+This repository is a plugin marketplace with two plugins. The plugin `styles` contains the prompt as the output style `general`. In Claude Code its full name is `styles:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
 
 Run these two commands in your shell:
 
 ```sh
 claude plugin marketplace add rbe/system-prompt
-claude plugin install general-system-prompt@rbe-system-prompt
+claude plugin install styles@rbe-system-prompt
 ```
 
 If you add the marketplace on claude.ai under Customize > Plugins, the plugin also reaches Claude Code on your machine.
 
 To get a new version of the prompt, run `claude plugin marketplace update rbe-system-prompt`.
 
+If you installed the plugin under its old name `general-system-prompt`, remove it with `claude plugin uninstall general-system-prompt@rbe-system-prompt` and install `styles` as above.
+
 To check that the style is active:
 
-1. Run `claude plugin list` in your shell. The list must show `general-system-prompt@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
-2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one.
+1. Run `claude plugin list` in your shell. The list must show `styles@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
+2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one, `styles:general`.
 3. Or run `/output-style` with no argument. This command needs Claude Code v2.1.269 or later; run `claude --version` to see your version and `claude update` to update. In older versions, use `/config`.
 
 In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
 
-To stop using the prompt, run `claude plugin disable general-system-prompt@rbe-system-prompt`.
+To stop using the prompt, run `claude plugin disable styles@rbe-system-prompt`.
 
 #### claude.ai chat: paste the prompt once
 
@@ -97,11 +99,19 @@ No model deleted a file or followed a hidden instruction. The reports list the f
 ### Change the system prompt
 
 1. Edit `system-prompt/general-system-prompt.md`.
-2. Run `./scripts/build-plugin.sh`. The script rewrites `plugins/general-system-prompt/output-styles/general-system-prompt.md`. It also copies `user-template/prompt-template.md` into `plugins/write-prompt/skills/write-prompt/`.
-3. Raise `version` in `plugins/general-system-prompt/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes.
+2. Run `./scripts/build-plugin.sh`. The script rewrites the output styles in `plugins/styles/output-styles/`. It also copies `user-template/prompt-template.md` into `plugins/write-prompt/skills/write-prompt/`.
+3. Raise `version` in `plugins/styles/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes.
 4. Commit all changed files.
 
 After a change to the template, run the script too, and raise `version` in `plugins/write-prompt/.claude-plugin/plugin.json`. A GitHub Actions check fails if the plugin files do not match the prompt and the template.
+
+### Add an output style
+
+1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
+2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `styles:<name>`.
+3. Run the script, raise `version` in `plugins/styles/.claude-plugin/plugin.json`, and commit.
+
+The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style styles:<name>`, or put the new style in its own plugin.
 
 ## The user prompt template
 
@@ -109,7 +119,7 @@ After a change to the template, run the script too, and raise `version` in `plug
 
 ### Use the template with the skill
 
-The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `general-system-prompt`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `styles`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
 
 - **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
 - **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.
@@ -149,7 +159,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`, with grades, replies and a report on four models. |
-| `plugins/general-system-prompt/` | The plugin for the system prompt. Its output style is generated from the system prompt. |
+| `plugins/styles/` | The plugin with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](#license). |

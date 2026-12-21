@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "general-system-prompt",
-      "source": "./plugins/general-system-prompt",
-      "description": "Applies the general system prompt (v14) as an output style in every Claude Code session"
+      "name": "styles",
+      "source": "./plugins/styles",
+      "description": "Output styles from the general system prompt. The style styles:general (v14) applies in every Claude Code session"
     },
     {
       "name": "write-prompt",

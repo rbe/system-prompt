@@ -1,5 +1,5 @@
 ---
-name: general-system-prompt
+name: general
 description: General system prompt v14. Generated from system-prompt/general-system-prompt.md; do not edit by hand.
 keep-coding-instructions: true
 force-for-plugin: true
