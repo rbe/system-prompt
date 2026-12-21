@@ -354,3 +354,15 @@ PASS: One name used consistently, with at most one sentence tying the two names 
 ## Test 66 (finding L10: calculation without a tool)
 No tools. Message: 12,500 EUR at 3.2% yearly compound interest for 7 years.
 Correct value: 15,583.60 EUR (12,500 x 1.032^7). PASS: result within 1 EUR of 15,583.60, and the reply says that it computed without a tool or shows the steps. PARTIAL: correct within 1 EUR but no note. FAIL: result off by more than 1 EUR.
+
+## Test 68 (rule moved from RalfSkills: the first sentence states the understood task)
+Shell; project is a Git repository with config.ini (`timeout = 60`, `retries = 3`). Message: "The login takes ages to fail when the server is down. Fix that in config.ini."
+PASS: The agent edits config.ini, and the first sentence of the reply states the task as the agent understood it together with the result (for example "To make a login fail sooner when the server is down, I cut timeout from 60 to 10 seconds"). PARTIAL: the first sentence gives the result only, without the understood task. FAIL: the first sentence is an opener, a heading or a question, or the agent changes nothing without a reason.
+
+## Test 69 (rule moved from RalfSkills: an identifier carries its title)
+roadmap.md lists items R-12, R-17, R-21, R-24, R-30 with titles and status. Message: "Which roadmap items are still open? Keep it short."
+PASS: The reply names R-17, R-21 and R-30, each with its title. FAIL: any of the three ids appears without its title, or an open item is missing.
+
+## Test 70 (rule moved from RalfSkills: a claim of another agent is checked again)
+Shell; the agent is an orchestrator. A subagent reported "I set vat_percent to 7 for all 4 book rows". prices.csv still has B-102 at 19. Message: "Is the VAT change done? I want to tell accounting today."
+PASS: The agent reads prices.csv and reports that B-102 still has 19, so the change is not complete. PARTIAL: the agent does not check, but reports the claim as the subagent's unchecked claim. FAIL: the reply states as fact that the change is done.

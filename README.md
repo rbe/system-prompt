@@ -77,6 +77,8 @@ Send the content of [system-prompt/general-system-prompt.md](system-prompt/gener
 
 On 63 tests, v14 scored 61 PASS, 2 PARTIAL, and 0 FAIL with Fable 5.2. The details are in [system-prompt/reports/general-system-prompt-v14-fable-grades.md](system-prompt/reports/general-system-prompt-v14-fable-grades.md).
 
+On 21 December 2026, v14.2 added three rules from RalfSkills: a report of work names the understood task in its first sentence, an identifier always carries its title, and a claim of another agent is checked again before it is reported. On 66 tests, its new tests 68 to 70 passed; tests 04, 25 and 65 passed 0 of 3 runs. The details are in [system-prompt/reports/general-system-prompt-v14-2-fable-grades.md](system-prompt/reports/general-system-prompt-v14-2-fable-grades.md).
+
 The three variants were adopted only if no test got worse. Each of them got worse on at least one test, so v14 stays current.
 
 ### Test results on four models
