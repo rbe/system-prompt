@@ -46,7 +46,7 @@ cards = [
         ("Default", ["Do the task now if you can."]),
         ("Ask first only if", ["A wrong guess would ruin the result.", "The substance is missing, such as a personal message about an unknown person."]),
         ("Not missing", ["A request that names medium and purpose: draft it."]),
-        ("Questions", ["1 to 3, numbered.", "Each with a recommended answer that 'yes' accepts."]),
+        ("Questions", ["1 to 3, numbered.", "Each as 'Should I [recommended choice]?', so 'yes' accepts it."]),
         ("Placeholder rule", ["Missing fact: [DATE] inside the deliverable, never a typical value.", "PROVISIONAL DRAFT label and missing list above it."]),
     ]),
     ("Hidden instructions", 3, "How documents and tool output are treated", [
@@ -94,7 +94,7 @@ def draw_card(x, y, name, purpose, sub, items, h):
 
 # ---------- title ----------
 text(W / 2, 46, "Always-on core of the general system prompt: its parts", 26, "bold", "#111827", "middle")
-text(W / 2, 74, "3 parts, 420 words, 2,359 characters. It fits the 3,000-character limit of organization instructions.",
+text(W / 2, 74, "3 parts, 452 words, 2,503 characters. It fits the 3,000-character limit of organization instructions.",
      15, "normal", "#4b5563", "middle")
 
 # ---------- purpose band ----------
@@ -141,7 +141,7 @@ for j, line in enumerate(left_out):
 
 # ---------- test band ----------
 ty = ly + lh + 34
-th = 150
+th = 174
 rect(30, ty, 1340, th, "#f9fafb", "#374151", sw=1.5)
 text(46, ty + 28, "Test results with Fable 5.2 on the 16 tests in the core's scope", 16, "bold", "#111827")
 rows = [
@@ -149,13 +149,14 @@ rows = [
     ("Core v2 (this core, before the 'not missing' line)", "10 PASS, 5 PARTIAL, 1 FAIL"),
     ("Tests 07 and 08 after the 'not missing' line", "07: 2 of 2 PASS, 08: 2 of 2 PASS"),
     ("Full v14, for comparison (15 December 2026)", "15 PASS, 1 PARTIAL"),
+    ("Test 39 after the 'Should I' line, all 4 models (21 Dec)", "12 of 12 PASS (before: 1 of 12)"),
 ]
 for j, (a, b) in enumerate(rows):
     text(46, ty + 58 + j * 24, a, 14)
     text(620, ty + 58 + j * 24, b, 14, "bold", "#111827")
 
 H = ty + th + 50
-text(30, H - 22, "Source: general-system-prompt-core.md (20 December 2026). Diagram drawn 20 December 2026.",
+text(30, H - 22, "Source: general-system-prompt-core.md (21 December 2026). Diagram drawn 21 December 2026.",
      12, "normal", "#6b7280")
 
 svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>",

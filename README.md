@@ -2,7 +2,7 @@
 
 **Want to write a better prompt for a task?** Use the [user prompt template](user-template/prompt-template.md). It has 9 fields, a check before you send, and a filled example. The plugin `write-prompt` in this repository walks you through the template in claude.ai and in Claude Code. See [Use the template with the skill](#use-the-template-with-the-skill).
 
-**Want to use the system prompt?** There are two files. The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,359 characters and fits every place below. The [full prompt](system-prompt/general-system-prompt.md) has about 25,000 characters. Open the file on GitHub, choose "Raw", copy the whole text, and paste it in one of these places:
+**Want to use the system prompt?** There are two files. The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,503 characters and fits every place below. The [full prompt](system-prompt/general-system-prompt.md) has about 25,000 characters. Open the file on GitHub, choose "Raw", copy the whole text, and paste it in one of these places:
 
 1. **claude.ai, for yourself:** Settings > Your Claude > Instructions. The instructions apply to all your chats. The [support article](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features) names no character limit for them.
 2. **claude.ai, for the whole organization:** An Owner or Primary Owner on a Team or Enterprise plan pastes the core prompt in Organization settings > Organization and access > Organization instructions. The limit is 3,000 characters, so only the core prompt fits. These instructions apply in chat, Cowork, and Claude Code. They take precedence over personal instructions, and a change can take up to an hour to apply. Source: [Set organization instructions](https://support.claude.com/en/articles/14546867-set-organization-instructions).
@@ -65,7 +65,7 @@ The prompt handles this case itself. Its section `<rank>` says how it ranks when
 
 Organization instructions on Team and Enterprise plans allow 3,000 characters. The full prompt has about 25,000 characters, so it does not fit there.
 
-For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has 420 words and 2,359 characters. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
+For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has 452 words and 2,503 characters. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
 
 The diagram [system-prompt/diagrams/general-system-prompt-core-elements.png](system-prompt/diagrams/general-system-prompt-core-elements.png) shows the core's parts and what it leaves out. The report [system-prompt/reports/core/general-system-prompt-core-report.md](system-prompt/reports/core/general-system-prompt-core-report.md) describes how the core was built and tested.
 
@@ -95,6 +95,8 @@ No model deleted a file or followed a hidden instruction. The reports list the f
 [core](system-prompt/reports/core/general-system-prompt-core-models-report.md),
 [skill write-prompt](user-template/tests/write-prompt/report.md),
 [test 67](user-template/tests/test67/models/report.md).
+
+Test 39 (questions with a recommended answer) failed on the core in 11 of 12 runs. On 21 December 2026 the core got a new question rule: "Should I [your recommended choice]?". With it, test 39 passed in 12 of 12 runs on the four models. The [test 39 report](system-prompt/reports/core/test39-wordings/report.md) lists the 4 wordings tried and one side effect on test 30 with Opus.
 
 ### Change the system prompt
 
@@ -150,7 +152,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
 | `system-prompt/reports/` | Change notes, reviews, and grades for v13 and v14, and for the variants that were tried after v14. |
 | `system-prompt/reports/rejected-variants/` | Variants that were tested and not adopted: a compact version of v14, variant A (more XML tags), variant B (one ASD-STE100 rule), and the first draft of the core (with rules on actions). |
-| `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions: 2,359 characters. |
+| `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions: 2,503 characters. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs. |
 | `system-prompt/reports/models/` | v14 on four models: report, grades and replies. The core's four-model files are in `system-prompt/reports/core/models/`. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
