@@ -43,6 +43,14 @@ If you add the marketplace on claude.ai under Customize > Plugins, the plugin al
 
 To get a new version of the prompt, run `claude plugin marketplace update rbe-system-prompt`.
 
+To check that the style is active:
+
+1. Run `claude plugin list` in your shell. The list must show `general-system-prompt@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
+2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one.
+3. Or run `/output-style` with no argument. This command needs Claude Code v2.1.269 or later; run `claude --version` to see your version and `claude update` to update. In older versions, use `/config`.
+
+In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
+
 To stop using the prompt, run `claude plugin disable general-system-prompt@rbe-system-prompt`.
 
 #### claude.ai chat: paste the prompt once
