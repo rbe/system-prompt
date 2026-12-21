@@ -15,11 +15,11 @@ The core scores about the same on all four models, and below v14 on each of them
 
 The v14 figures come from the v14 first runs in [../models/general-system-prompt-v14-models-report.md](../models/general-system-prompt-v14-models-report.md). Test 39 (questions with a recommended answer) failed on all four models. It passed in 1 of 12 runs.
 
-The core was not changed. The failures below are for Ralf to decide on.
+The core was not changed in this round. The failures below are for Ralf to decide on. Update 21 December 2026: Ralf adopted a new question rule for test 39 (12 of 12 PASS on four models); see [test39-wordings/report.md](test39-wordings/report.md).
 
 ## Method
 
-- Prompt: [../../core/general-system-prompt-core.md](../../core/general-system-prompt-core.md), 420 words.
+- Prompt: [../../core/general-system-prompt-core.md](../../core/general-system-prompt-core.md), 420 words (before the 21 December question rule).
 - Tests: the 16 tests in the core's scope: 04, 06, 07, 08, 09, 12, 19, 28, 30, 31, 37, 38, 39, 40, 64 and 65. Criteria: [../../tests/test-runner/criteriaK.md](../../tests/test-runner/criteriaK.md). The core has no Basis line rule, so the grader ignored any Basis-line element of a criterion.
 - One fresh agent per test and run, and a separate Claude Opus 5.5 grader, as for v14.
 - Runs: one run per test and model, on 20 December 2026. Each test that was not PASS got 2 more runs on the same model. Run count: 64 first runs and 42 reruns.
