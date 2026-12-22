@@ -17,7 +17,8 @@ def load(path):
         return json.load(f)
 
 
-def main(tasks_file, key_file, folder):
+def judgements(tasks_file, key_file, folder):
+    """Return one row per judged reply, with its model, judge, task, condition and grades."""
     kind = {t["n"]: t["kind"] for t in load(tasks_file)}
     rows = []
     for case, order in load(key_file).items():
@@ -29,6 +30,11 @@ def main(tasks_file, key_file, folder):
             assert ranks == list(range(1, len(order) + 1)), (case, judge)
             for letter, condition in order.items():
                 rows.append(dict(model=MODELS[name[0]], judge=judge, n=n, condition=condition, kind=kind[n], **grades[letter]))
+    return kind, rows
+
+
+def main(tasks_file, key_file, folder):
+    kind, rows = judgements(tasks_file, key_file, folder)
     conditions = sorted({r["condition"] for r in rows})
 
     def show(title, **wanted):
@@ -52,6 +58,7 @@ def main(tasks_file, key_file, folder):
         show(f"task {n} {kind[n]}", n=n)
 
 
-if len(sys.argv) != 4:
-    sys.exit(__doc__)
-main(*sys.argv[1:])
+if __name__ == "__main__":
+    if len(sys.argv) != 4:
+        sys.exit(__doc__)
+    main(*sys.argv[1:])

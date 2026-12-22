@@ -1,0 +1,17 @@
+{
+  "versions": {"v142": "v14.2", "v143b": "v14.3"},
+  "tests": [
+    {"title": "First runs: the cells of the first 22 tests that were not repeated, on Opus and Sonnet", "grades": ["grades/opus-c.md", "grades/sonnet-c.md"]},
+    {"title": "First runs: the other 44 tests on Opus and Sonnet, and all 66 on Haiku", "grades": ["grades/round3-opus-*.md", "grades/round3-sonnet-*.md", "grades/round3-haiku-*.md"]},
+    {"title": "Repeated: the 8 cells that the first draft failed", "grades": ["grades/round2-[1-3].md"], "key": "grades/round2-key.json"},
+    {"title": "Repeated: tests 22 and 25 on Opus, with the 5 extra runs of test 25", "grades": ["grades/round2-4.md"], "key": "grades/round2b-key.json"},
+    {"title": "Repeated: the 19 results that did not pass the first run", "grades": ["grades/round3-repeat-*.md"], "key": "grades/round3-repeat-key.json"},
+    {"title": "5 extra runs of the other 8 results that passed less often than on v14.2", "grades": ["grades/round3-extra-*.md"], "key": "grades/round3-extra-key.json"}
+  ],
+  "comparisons": [
+    {"title": "Comparison on 10 everyday tasks: Opus and Sonnet", "tasks": "comparison/2026-12-22/tasks.json", "folder": "comparison/run2",
+     "conditions": {"P": "Plain request", "F": "v14.2 + plain request", "M": "v14.3 + plain request", "S": "Short template"}},
+    {"title": "Comparison on 10 everyday tasks: Haiku", "tasks": "comparison/2026-12-22/tasks.json", "folder": "comparison/run3",
+     "conditions": {"P": "Plain request", "F": "v14.2 + plain request", "M": "v14.3 + plain request", "S": "Short template"}}
+  ]
+}

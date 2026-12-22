@@ -4,8 +4,10 @@ This page is for people who change the prompts or the template. To use them, rea
 
 This repository holds two separate things:
 
-1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. Its version is the `version` in `plugins/styles/.claude-plugin/plugin.json`: 14.3.0 is prompt v14.3.
+1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
+
+Both share [one version](#one-version), now <!-- gen:version -->14.3.2<!-- /gen -->.
 
 ## The system prompt
 
@@ -13,13 +15,13 @@ This repository holds two separate things:
 
 The numbers stand only in the reports.
 
-| Part | Status | Report |
-| :- | :- | :- |
-| Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. | [v14.3](system-prompt/reports/v14-3/report.md) |
-| Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) |
-| Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) |
-| Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) |
-| Prompts and templates against plain Claude | The short template ranks best, and the full prompt ranks below a plain request. | [comparison](comparison/2026-12-22/report.md), [v14.3](system-prompt/reports/v14-3/report.md) |
+| Part | Status | Report | Text changed since |
+| :- | :- | :- | :- |
+| Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. | [v14.3](system-prompt/reports/v14-3/report.md) | <!-- gen:changed-full-prompt -->No<!-- /gen --> |
+| Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
+| Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
+| Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
+| Prompts and templates against plain Claude | The short template ranks best, and the full prompt ranks below a plain request. | [comparison](comparison/2026-12-22/report.md), [v14.3](system-prompt/reports/v14-3/report.md) | <!-- gen:changed-comparison -->No<!-- /gen --> |
 
 ### Rules for tests
 
@@ -30,26 +32,51 @@ The numbers stand only in the reports.
 
 ### Change the system prompt
 
-1. Edit `system-prompt/general-system-prompt.md`.
-2. Raise `version` in `plugins/styles/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes. The first two numbers are the version of the prompt. Raise only the third number if the prompt text stays the same.
-3. Run `./scripts/build-plugin.sh`. The script reads the version and rewrites the output styles in `plugins/styles/output-styles/`. It also copies `user-template/prompt-template.md` into `plugins/write-prompt/skills/write-prompt/`.
-4. Update the diagram: edit and run `system-prompt/diagrams/general-system-prompt-elements-gen.py`, which writes the SVG, and render the PNG from the SVG at twice its size.
-5. Add the test report, and update the row "Full prompt" under [Test results](#test-results) and the table in [system-prompt/reports/README.md](system-prompt/reports/README.md).
-6. Commit all changed files.
+In a Claude Code session in this repository, run `/release-prompt` after you changed the text. The skill does the steps below with you, also the ones that need judgment. By hand:
 
-After a change to the template, run the script too, and raise `version` in `plugins/write-prompt/.claude-plugin/plugin.json`. A GitHub Actions check fails if the plugin files do not match the prompt and the template, or if a plugin changed and its version did not.
+1. Edit `system-prompt/general-system-prompt.md`, or the core in `system-prompt/core/`.
+2. Raise `version` in `plugins/styles/.claude-plugin/plugin.json`. See [One version](#one-version).
+3. Run `scripts/update.py`. It needs Python 3, and Chrome or Chromium to draw a changed diagram.
+4. If the script names a section, compare that section with its box in the diagram script, and correct the box. Then run `scripts/update.py --reviewed <section>`.
+5. Run the tests and write the report. See [What is automatic](#what-is-automatic) for the tables. Then run `scripts/update.py --tested full-prompt`, or `core` for the core.
+6. Update the row under [Test results](#test-results), the table in [system-prompt/reports/README.md](system-prompt/reports/README.md), and "Results so far" in the [test set](system-prompt/tests/general-system-prompt-test-set.md#results-so-far).
+7. Commit all changed files.
+
+After a change to a template or to the skill `write-prompt`, do steps 2, 3 and 7.
+
+### One version
+
+All components share one version: the full prompt, the core, both templates and both plugins. The file `plugins/styles/.claude-plugin/plugin.json` owns it, and `scripts/update.py` writes it everywhere else. Claude Code keeps users on the old version until this value changes.
+
+- The first two numbers are the version of the full prompt: 14.3.2 holds the prompt v14.3. Raise one of them if the text of the full prompt changes.
+- Raise the third number for every other change to a component.
+
+Before 14.3.2, the template and the plugin `write-prompt` had their own versions. The reports call the template of 20 December 2026 "template version 2".
+
+### What is automatic
+
+| What | After a change |
+| :- | :- |
+| Version in all components, output styles, template copy in the skill | `scripts/update.py` writes them. |
+| Numbers in `SETUP.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
+| Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
+| Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |
+| Report tables | `scripts/update.py` writes `tables.md` in each report folder that has a `tables.json`. The format is described in `scripts/report_tables.py`. |
+| Test runs and the text of a report | Someone starts the runs, because they cost many model calls. Until then, the column "Text changed since" under [Test results](#test-results) shows "Yes". `system-prompt/reports/tested.json` records which text the reports cover. |
+
+GitHub Actions runs `scripts/update.py` on every pull request. The check fails if a generated file is stale, if a changed section was not compared with its diagram, or if a component changed and the version did not go up. A missing test does not fail the check.
 
 ### Add an output style
 
 1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
 2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `styles:<name>`.
-3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run the script, and commit.
+3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py`, and commit.
 
 The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style styles:<name>`, or put the new style in its own plugin.
 
 ## The user prompt template
 
-[user-template/prompt-template.md](user-template/prompt-template.md) has 9 fields, a check before sending, a test method, and a filled example. Version 2 (20 December 2026) adds advice from a new self-description of Claude and from Anthropic's prompting documentation, and notes on differences between Fable, Opus, Sonnet and Haiku.
+[user-template/prompt-template.md](user-template/prompt-template.md) has 9 fields, a check before sending, a test method, and a filled example. It holds advice from a new self-description of Claude and from Anthropic's prompting documentation, and notes on differences between Fable, Opus, Sonnet and Haiku.
 
 [user-template/short-template.md](user-template/short-template.md) has 3 fields. A [comparison with plain Claude](comparison/2026-12-22/report.md) tested it on Opus and Sonnet, and the [test of v14.3](system-prompt/reports/v14-3/report.md) on Haiku. It ranked best on all three. It is not part of the plugin `write-prompt`.
 
@@ -72,7 +99,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 1. It asks the question in 3 fresh agents of one model, without project context.
 2. It saves the answers in a new file in `user-template/self-description/`, and sorts each point that appears in at least 2 answers as kept, changed, new, or dropped.
 3. It proposes an edit for each changed, new, or dropped point, and waits for your choice.
-4. It updates the template, the skill `write-prompt`, and the plugin version, and runs the 7 tests of the skill `write-prompt` again.
+4. It updates the template, the skill `write-prompt`, and the version, and runs the 7 tests of the skill `write-prompt` again.
 
 ## Repository contents
 
@@ -82,10 +109,10 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
 | `system-prompt/reports/` | The test reports on the current versions. Its [README](system-prompt/reports/README.md) links the older reports in the Git history. |
-| `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. |
+| `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. Its `tables.md` is generated from the grades. |
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
-| `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
+| `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
 | `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
@@ -94,6 +121,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/prompt-template.md` | The user prompt template with 9 fields. |
 | `user-template/self-description/` | Claude's answers to the question behind the template, one file per date, each with a table that maps the points to the template. |
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
+| `.claude/skills/release-prompt/` | The skill that updates everything that depends on a prompt after a change. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
@@ -102,5 +130,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
-| `scripts/check-plugin-version.sh` | Fails if a plugin changed and its version did not. GitHub Actions runs it. |
-| `scripts/build-plugin.sh` | Writes the output style from the system prompt, and copies the template into the skill `write-prompt`. |
+| `scripts/update.py` | Writes every generated file: versions, output styles, numbers in the documents, diagrams and report tables. |
+| `scripts/report_tables.py` | Writes `tables.md` of a test report from its grades. `scripts/update.py` uses it. |
+| `scripts/check-version.sh` | Fails if a component changed and the version did not go up. GitHub Actions runs it. |
+| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the template into the skill `write-prompt`. `scripts/update.py` runs it. |

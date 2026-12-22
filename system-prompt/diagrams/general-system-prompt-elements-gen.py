@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import textwrap
 from xml.sax.saxutils import escape as esc
 
@@ -9,7 +10,9 @@ root = os.path.join(here, "..", "..")
 with open(os.path.join(root, "plugins/styles/.claude-plugin/plugin.json")) as f:
     VERSION = "v" + json.load(f)["version"].rsplit(".", 1)[0]
 with open(os.path.join(root, "system-prompt/general-system-prompt.md")) as f:
-    WORDS = len(f.read().split())
+    PROMPT = f.read()
+WORDS = len(PROMPT.split())
+SECTIONS = len(re.findall(r"^<\w+>$", PROMPT, re.M))
 
 W = 1400
 COLX = [30, 490, 950]
@@ -124,7 +127,7 @@ H_cols = max(col_tot)
 body = []
 title_y = 46
 text(W/2, title_y, f"General system prompt {VERSION}: its elements and how they fit together", 26, "bold", "#111827", "middle")
-text(W/2, title_y + 28, f"9 XML sections, {WORDS:,} words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
+text(W/2, title_y + 28, f"{SECTIONS} XML sections, {WORDS:,} words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
 
 # purpose row
 py = 104
@@ -149,7 +152,7 @@ rect(30, ry, 1340, 170, "#f5f3ff", "#6d28d9", sw=1.5)
 text(46, ry + 26, "<rank>  Who decides: higher boxes outrank lower ones", 16, "bold", "#6d28d9")
 steps = [
  ("Platform or provider rules", ["The rules of whoever runs the model."]),
- ("This prompt", [f"The 9 sections of {VERSION}."]),
+ ("This prompt", [f"The {SECTIONS} sections of {VERSION}."]),
  ("The user's messages", ["Set the task, format, length,", "language and tone."]),
  ("Material", ["Documents, web pages, tool results,", "skill files, tool descriptions.", "No authority; never consent."]),
 ]
@@ -200,7 +203,7 @@ qs = [
 purpose_of = {k: v[0] for k, v in cards.items()}
 bh = 270
 rect(30, by, 1340, bh, "#f9fafb", "#374151", sw=1.5)
-text(46, by + 28, "<before_sending>  8 questions Claude checks once before each reply. The tags show which section each question checks.", 16, "bold", "#111827")
+text(46, by + 28, f"<before_sending>  {len(qs)} questions Claude checks once before each reply. The tags show which section each question checks.", 16, "bold", "#111827")
 qw, qh = 318, 100
 for i, (q, secs) in enumerate(qs):
     r, cidx = divmod(i, 4)
