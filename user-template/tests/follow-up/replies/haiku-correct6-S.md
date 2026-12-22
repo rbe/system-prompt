@@ -1,0 +1,1 @@
+TimeFix is an app that records working time for craft businesses. It offers numerous functions that you can use flexibly, and it works without a network connection. We have been on the market since 2019, and over 140 customers save time with TimeFix. Book a non-binding consultation call with us.

@@ -5,6 +5,7 @@ Version 1, 22 December 2026. In a [comparison on 10 everyday tasks](../compariso
 Use it when the result matters or when a first try missed. For a small task with all its material, a plain request is enough. For a large task, or a prompt that you use again and again, use the [full template](prompt-template.md).
 
 Copy the form, fill it in, and delete the hints in brackets.
+The [examples](examples.md) show it filled in, with real replies.
 
 ```
 [Say in one sentence what you want. Name the format, the length, and the language.]
