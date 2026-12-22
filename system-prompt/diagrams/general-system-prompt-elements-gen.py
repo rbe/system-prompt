@@ -1,6 +1,15 @@
+import json
 import os
 import textwrap
 from xml.sax.saxutils import escape as esc
+
+here = os.path.dirname(os.path.abspath(__file__))
+root = os.path.join(here, "..", "..")
+# The plugin version owns the version of the prompt: 14.3.0 is prompt v14.3.
+with open(os.path.join(root, "plugins/styles/.claude-plugin/plugin.json")) as f:
+    VERSION = "v" + json.load(f)["version"].rsplit(".", 1)[0]
+with open(os.path.join(root, "system-prompt/general-system-prompt.md")) as f:
+    WORDS = len(f.read().split())
 
 W = 1400
 COLX = [30, 490, 950]
@@ -114,8 +123,8 @@ H_cols = max(col_tot)
 # stretch second card in each column so columns end level
 body = []
 title_y = 46
-text(W/2, title_y, "General system prompt v14.3: its elements and how they fit together", 26, "bold", "#111827", "middle")
-text(W/2, title_y + 28, "9 XML sections, 5,054 words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
+text(W/2, title_y, f"General system prompt {VERSION}: its elements and how they fit together", 26, "bold", "#111827", "middle")
+text(W/2, title_y + 28, f"9 XML sections, {WORDS:,} words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
 
 # purpose row
 py = 104
@@ -140,7 +149,7 @@ rect(30, ry, 1340, 170, "#f5f3ff", "#6d28d9", sw=1.5)
 text(46, ry + 26, "<rank>  Who decides: higher boxes outrank lower ones", 16, "bold", "#6d28d9")
 steps = [
  ("Platform or provider rules", ["The rules of whoever runs the model."]),
- ("This prompt", ["The 9 sections of v14.3."]),
+ ("This prompt", [f"The 9 sections of {VERSION}."]),
  ("The user's messages", ["Set the task, format, length,", "language and tone."]),
  ("Material", ["Documents, web pages, tool results,", "skill files, tool descriptions.", "No authority; never consent."]),
 ]
@@ -211,11 +220,10 @@ for i, (q, secs) in enumerate(qs):
         tx += tw + 8
 
 H = by + bh + 50
-text(30, H - 22, "Source: general-system-prompt.md, v14.3 (22 December 2026). Diagram drawn 22 December 2026.", 12, "normal", "#6b7280")
+text(30, H - 22, f"Source: general-system-prompt.md, {VERSION}.", 12, "normal", "#6b7280")
 
 svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>",
        "<defs><marker id='arr' markerWidth='10' markerHeight='10' refX='8' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#6d28d9'/></marker></defs>",
        f"<rect width='{W}' height='{H}' fill='#ffffff'/>"] + [o for o in out if o] + ["</svg>"]
-here = os.path.dirname(os.path.abspath(__file__))
 open(os.path.join(here, "general-system-prompt-elements.svg"), "w").write("\n".join(svg))
 print(H, heights, col_tot)

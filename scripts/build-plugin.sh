@@ -5,6 +5,10 @@
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
 
+# The plugin version owns the version of the full prompt: 14.3.0 is prompt v14.3.
+prompt_version=$(sed -n 's/.*"version": *"\([0-9]*\.[0-9]*\)\..*/\1/p' "$root/plugins/styles/.claude-plugin/plugin.json")
+[ -n "$prompt_version" ] || { echo "No version found in plugins/styles/.claude-plugin/plugin.json" >&2; exit 1; }
+
 # build_style <source file> <style name> <description> <force: true|false>
 # Writes plugins/styles/output-styles/<style name>.md. In Claude Code the style
 # appears as styles:<style name>. Only one style may set force to true, because
@@ -24,7 +28,7 @@ build_style() {
   echo "Wrote $dst"
 }
 
-build_style system-prompt/general-system-prompt.md general "General system prompt v14.3." true
+build_style system-prompt/general-system-prompt.md general "General system prompt v$prompt_version." true
 # Add more styles here, for example:
 # build_style system-prompt/core/general-system-prompt-core.md core "Always-on core of v14." false
 

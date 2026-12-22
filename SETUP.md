@@ -2,7 +2,7 @@
 
 This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompt fits work where Claude acts for you. There are two prompt files:
 
-- The [full prompt](system-prompt/general-system-prompt.md) has about 28,000 characters. Its current version is v14.3 (22 December 2026).
+- The [full prompt](system-prompt/general-system-prompt.md) has about 28,000 characters. Its version is the `version` of the [plugin](plugins/styles/.claude-plugin/plugin.json).
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,503 characters. It leaves out the rules on actions, such as deleting or sending.
 
 | Place | Which file | How |
@@ -56,7 +56,7 @@ The diagram [system-prompt/diagrams/general-system-prompt-core-elements.png](sys
 
 ## What the full prompt contains
 
-The diagram [system-prompt/diagrams/general-system-prompt-elements.png](system-prompt/diagrams/general-system-prompt-elements.png) shows the 9 sections of the full prompt and how they fit together. The [test report](system-prompt/reports/v14-3/report.md) says what v14.3 does better than v14.2, and where it falls short.
+The diagram [system-prompt/diagrams/general-system-prompt-elements.png](system-prompt/diagrams/general-system-prompt-elements.png) shows the 9 sections of the full prompt and how they fit together. The [test reports](system-prompt/reports/README.md) say what the current version does better than the one before, and where it falls short.
 
 ## Claude API
 
