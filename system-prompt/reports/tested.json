@@ -1,0 +1,36 @@
+{
+  "full-prompt": {
+    "files": [
+      "system-prompt/general-system-prompt.md"
+    ],
+    "sha256": "073672d50d2b0f78c09405a1fe32562f925f58b388c0199d095734f3fe1e566a"
+  },
+  "core": {
+    "files": [
+      "system-prompt/core/general-system-prompt-core.md"
+    ],
+    "sha256": "cb3f6a779be46f7f3e84700857b584384cb785d3bd4f3b9d6f92c365aa75fcbe"
+  },
+  "write-prompt": {
+    "files": [
+      "user-template/prompt-template.md",
+      "plugins/write-prompt/skills/write-prompt/SKILL.md"
+    ],
+    "sha256": "f538a2773a3375d82d7cff2d2cf22e5c6b5532b07815dd5c87f9f84bdf978783"
+  },
+  "test-67": {
+    "files": [
+      "system-prompt/general-system-prompt.md"
+    ],
+    "sha256": "7ea7994a84e2354beb84444ec68fd2267ef675435e022f6e47b46dcd2ada305d"
+  },
+  "comparison": {
+    "files": [
+      "system-prompt/general-system-prompt.md",
+      "system-prompt/core/general-system-prompt-core.md",
+      "user-template/prompt-template.md",
+      "user-template/short-template.md"
+    ],
+    "sha256": "81340c4f341495062b8c1463c92c09c278f28b603b391789ab059eab8da7c47e"
+  }
+}

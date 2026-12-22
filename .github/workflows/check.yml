@@ -1,0 +1,29 @@
+name: Check generated files
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Write all generated files, and fail if a changed section was not compared with its diagram
+        run: ./scripts/update.py
+      - name: Fail if a committed file differs from its sources
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "These files are stale. Run scripts/update.py and commit the result:"
+            git status --porcelain
+            git diff -- . ':!*.png'
+            exit 1
+          fi
+      - name: Fail if a component changed but the version did not go up
+        if: always() && github.event_name == 'pull_request'
+        # The checkout is the merge commit, so its first parent is the target branch.
+        run: ./scripts/check-version.sh HEAD^1

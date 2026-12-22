@@ -3,9 +3,17 @@
 Writes general-system-prompt-core-elements.svg next to this script.
 Same style as general-system-prompt-elements-gen.py.
 """
+import json
 import os
 import textwrap
 from xml.sax.saxutils import escape as esc
+
+here = os.path.dirname(os.path.abspath(__file__))
+root = os.path.join(here, "..", "..")
+with open(os.path.join(root, "plugins/styles/.claude-plugin/plugin.json")) as f:
+    VERSION = "v" + json.load(f)["version"].rsplit(".", 1)[0]
+with open(os.path.join(root, "system-prompt/core/general-system-prompt-core.md")) as f:
+    CORE = f.read()
 
 W = 1400
 COLX = [30, 490, 950]
@@ -94,7 +102,7 @@ def draw_card(x, y, name, purpose, sub, items, h):
 
 # ---------- title ----------
 text(W / 2, 46, "Always-on core of the general system prompt: its parts", 26, "bold", "#111827", "middle")
-text(W / 2, 74, "3 parts, 452 words, 2,503 characters. It fits the 3,000-character limit of organization instructions.",
+text(W / 2, 74, f"{len(cards)} parts, {len(CORE.split())} words, {len(CORE):,} characters. It fits the 3,000-character limit of organization instructions.",
      15, "normal", "#4b5563", "middle")
 
 # ---------- purpose band ----------
@@ -156,11 +164,10 @@ for j, (a, b) in enumerate(rows):
     text(620, ty + 58 + j * 24, b, 14, "bold", "#111827")
 
 H = ty + th + 50
-text(30, H - 22, "Source: general-system-prompt-core.md (21 December 2026). Diagram drawn 22 December 2026.",
+text(30, H - 22, f"Source: general-system-prompt-core.md, {VERSION}.",
      12, "normal", "#6b7280")
 
 svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>",
        f"<rect width='{W}' height='{H}' fill='#ffffff'/>"] + out + ["</svg>"]
-here = os.path.dirname(os.path.abspath(__file__))
 open(os.path.join(here, "general-system-prompt-core-elements.svg"), "w").write("\n".join(svg))
 print(H, heights)

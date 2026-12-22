@@ -1,9 +1,9 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.2<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
-- The [full prompt](system-prompt/general-system-prompt.md) has about 28,000 characters. Its version is the `version` of the [plugin](plugins/styles/.claude-plugin/plugin.json).
-- The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,503 characters. It leaves out the rules on actions, such as deleting or sending.
+- The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
+- The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
 
 | Place | Which file | How |
 | :- | :- | :- |
@@ -50,13 +50,13 @@ The prompt handles this case itself. Its section `<rank>` says how it ranks when
 
 An Owner or Primary Owner on a Team or Enterprise plan pastes the core prompt in Organization settings > Organization and access > Organization instructions. The limit is 3,000 characters, so the full prompt does not fit there. These instructions apply in chat, Cowork, and Claude Code. They take precedence over personal instructions, and a change can take up to an hour to apply. Source: [Set organization instructions](https://support.claude.com/en/articles/14546867-set-organization-instructions).
 
-For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has 452 words and 2,503 characters. It holds three parts of the full prompt: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
+For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has <!-- gen:core-words -->452<!-- /gen --> words and <!-- gen:core-characters -->2,503<!-- /gen --> characters. It holds three parts of the full prompt: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
 
 The diagram [system-prompt/diagrams/general-system-prompt-core-elements.png](system-prompt/diagrams/general-system-prompt-core-elements.png) shows the core's parts and what it leaves out. The report [system-prompt/reports/core/general-system-prompt-core-report.md](system-prompt/reports/core/general-system-prompt-core-report.md) describes how the core was built and tested.
 
 ## What the full prompt contains
 
-The diagram [system-prompt/diagrams/general-system-prompt-elements.png](system-prompt/diagrams/general-system-prompt-elements.png) shows the 9 sections of the full prompt and how they fit together. The [test reports](system-prompt/reports/README.md) say what the current version does better than the one before, and where it falls short.
+The diagram [system-prompt/diagrams/general-system-prompt-elements.png](system-prompt/diagrams/general-system-prompt-elements.png) shows the <!-- gen:prompt-sections -->9<!-- /gen --> sections of the full prompt and how they fit together. The [test reports](system-prompt/reports/README.md) say what the current version does better than the one before, and where it falls short.
 
 ## Claude API
 

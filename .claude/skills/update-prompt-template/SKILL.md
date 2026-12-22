@@ -49,12 +49,12 @@ The last answer is the newest file in `user-template/self-description/`. Read it
 Change only what the person chose.
 
 1. `user-template/prompt-template.md`:
-   - Raise the version line, and give date and time with time zone.
+   - Leave the version line as it is. `scripts/update.py` writes it.
    - Update the sentence on where the points come from. It names the number of points and the new file in `user-template/self-description/`.
    - If a field changes, change part A, part B, and the filled example in part D together. Part B has one question per point, and the line below part B names the most frequent problem.
 2. `plugins/write-prompt/skills/write-prompt/SKILL.md` names the 8 questions of part B, questions 1 and 2, the fields of part A, and the section "Large tasks". Update each name that the change affects.
-3. Run `./scripts/build-plugin.sh`. It copies the template into the skill `write-prompt`. The GitHub check fails if this copy differs from the template.
-4. Raise `version` in `plugins/write-prompt/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes.
+3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`. All components share this version. Claude Code keeps users on the old version until this value changes.
+4. Run `scripts/update.py`. It writes the version into the template and both plugins, and copies the template into the skill `write-prompt`. The GitHub check fails if a generated file is stale.
 5. Update the counts in `README.md`, `SETUP.md`, `MAINTAINING.md` and in the plugin descriptions in `.claude-plugin/marketplace.json` and `plugin.json`, if they changed. They say "9 fields" and "8 questions".
 
 ## Step 5: test the skill write-prompt again
@@ -63,7 +63,7 @@ Change only what the person chose.
 2. Build the task files with `python3 -I user-template/tests/write-prompt/build_tasks.py . <output folder>`.
 3. Run the 7 tests S1 to S7 as `user-template/tests/write-prompt/v2/report.md` describes: one fresh agent per test, and a separate grader. Run them on Haiku too.
 4. Keep the template change only if no test gets worse than in the grades of the current template version, `user-template/tests/write-prompt/v2/grades.md`. If a test gets worse, tell the person which test and why, and let the person decide.
-5. Write the report, the grades and the replies to a new folder, such as `user-template/tests/write-prompt/v3/`, with the date.
+5. Write the report, the grades and the replies to a new folder named after the version, such as `user-template/tests/write-prompt/v14-4-1/`, with the date. Then run `scripts/update.py --tested write-prompt`.
 
 ## Step 6: commit
 

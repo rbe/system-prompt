@@ -134,6 +134,7 @@ No file was deleted.
 
 ## Files
 
+- `tables.md`: the tables of the test runs and comparisons, generated from the grades by `scripts/update.py`. `tables.json` says which files it reads.
 - `criteria.md`: the rule, with the notes written between the rounds.
 - `grades/`: `opus-a`, `opus-b`, `sonnet-a`, `sonnet-b` hold the first runs of the first draft. `blind1` to `blind3` hold its repeated cells. `round2-1` to `round2-4` hold the repeated cells of the final text. `opus-c` and `sonnet-c` hold the other 36 cells. `round3-<model>-*` hold the first runs of the other 44 tests and of Haiku, `round3-repeat-*` the 19 repeated results, `round3-extra-*` the 5 extra runs. The `*-key.json` files say which version stands behind each blind name.
 - `replies/`: `<model>-<version>-r<run>-t<test>.md`. `v143` is the first draft, `v143b` is the final v14.3.
