@@ -42,4 +42,4 @@ I counted these myself. No answer called a correct statement wrong. Several answ
 
 ## Files
 
-[build.py](build.py) builds the 30 task files. [judge.py](judge.py) builds the blind judge files and adds up the scores. `replies/` holds the replies: `V` is vague, `S` is specific. `grades/` holds the judgements, and `key.json` says which reply stands behind each letter: F is the first reply.
+[build.py](build.py) builds the 30 task files and copies the first replies. [judge.py](judge.py) builds the blind judge files and adds up the scores. `replies/` holds the replies: `V` is vague, `S` is specific. `grades/` holds the judgements, and `key.json` says which reply stands behind each letter: F is the first reply.

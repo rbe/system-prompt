@@ -10,7 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Rebuild the plugin files from the prompt and the template
         run: ./scripts/build-plugin.sh
       - name: Fail if the committed plugin files differ from their sources
         run: git diff --exit-code -- plugins/
+      - name: Fail if a plugin changed but its version did not
+        if: github.event_name == 'pull_request'
+        # The checkout is the merge commit, so its first parent is the target branch.
+        run: ./scripts/check-plugin-version.sh HEAD^1

@@ -113,7 +113,7 @@ for i, (name, purpose, sub, items) in enumerate(cards):
 
 # ---------- layers band ----------
 ly = TOP + max(heights) + 34
-text(30, ly - 10, "Two layers: the core is always on, the full v14.3 adds the rest where it is installed", 15, "bold", "#374151")
+text(30, ly - 10, "Two layers: the core is always on, the full prompt adds the rest where it is installed", 15, "bold", "#374151")
 lh = 196
 rect(30, ly, 650, lh, "#ffffff", "#1d4ed8", sw=2)
 text(46, ly + 28, "Layer 1: the core", 17, "bold", "#1d4ed8")
@@ -127,7 +127,7 @@ for j, line in enumerate([
     text(46, ly + 56 + j * 22, line, 14)
 
 rect(720, ly, 650, lh, "#f9fafb", "#6b7280", sw=1.5, dash=True)
-text(736, ly + 28, "Layer 2: the full v14.3, not in the core", 17, "bold", "#374151")
+text(736, ly + 28, "Layer 2: the full prompt, not in the core", 17, "bold", "#374151")
 left_out = [
     "<rank>: order of platform, prompt, user and material.",
     "<evidence>: Basis line, UNKNOWN rule, sources, fidelity.",

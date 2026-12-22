@@ -1,6 +1,6 @@
 # Test set for the general system prompt
 
-Status: 22 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../general-system-prompt.md), version 14.3. It has 68 tests, numbered 1 to 70. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 66 of the 68 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
+Status: 22 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../general-system-prompt.md). It has 68 tests, numbered 1 to 70. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 66 of the 68 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
 
 ## How to run one test
 

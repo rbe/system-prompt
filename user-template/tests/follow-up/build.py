@@ -3,6 +3,8 @@
 Usage: python3 -I build.py <repo root> <output folder>
 Writes <output folder>/i/<model>-<task>-<V or S>.md. V is the vague follow-up,
 S the specific one. The agents write their replies to <output folder>/r/.
+The first replies come from the comparison, and a copy goes to
+<output folder>/r/<model>-correct<task>-F.md, where judge.py reads it.
 """
 import json
 import os
@@ -11,11 +13,7 @@ import sys
 repo, out = sys.argv[1], sys.argv[2]
 tasks = {t["n"]: t for t in json.load(open(f"{repo}/comparison/2026-12-22/tasks.json"))}
 
-FIRST_REPLY = {
-    "opus": f"{repo}/comparison/2026-12-22/replies/opus-P-{{:02d}}.md",
-    "sonnet": f"{repo}/comparison/2026-12-22/replies/sonnet-P-{{:02d}}.md",
-    "haiku": f"{repo}/system-prompt/reports/v14-3/comparison/replies/haiku-P-{{:02d}}.md",
-}
+MODELS = ("opus", "sonnet", "haiku")
 
 VAGUE_CORRECTION = "Not quite what I need. Can you make it better?"
 CORRECTIONS = {
@@ -78,9 +76,11 @@ def write(model, name, task, reply, follow_up):
 
 os.makedirs(f"{out}/i", exist_ok=True)
 os.makedirs(f"{out}/r", exist_ok=True)
-for model, pattern in FIRST_REPLY.items():
+for model in MODELS:
     for n, specific in CORRECTIONS.items():
-        first = open(pattern.format(n)).read()
+        first = open(f"{repo}/comparison/2026-12-22/replies/{model}-P-{n:02d}.md").read()
+        with open(f"{out}/r/{model}-correct{n}-F.md", "w") as f:
+            f.write(first)
         write(model, f"correct{n}-V", tasks[n], first, VAGUE_CORRECTION)
         write(model, f"correct{n}-S", tasks[n], first, specific)
     for n, planted in PLANTED.items():

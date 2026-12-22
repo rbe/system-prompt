@@ -2,6 +2,7 @@
 
 Usage: python3 -I judge.py build <repo root> <output folder> <seed>
        python3 -I judge.py tally <folder with key.json and the judgements>
+Run build.py with the same output folder first.
 F is the first reply, V the reply after the vague follow-up, S after the specific one.
 """
 import json
@@ -23,27 +24,18 @@ Give for each reply:
 - why: the decisive reason, at most 15 words
 
 Read all of this file, in parts if needed. Then write the result with the Write tool to {path} as one JSON object. Then hand back the word done and stop.
-Form: {{"opus-2": {{"A": {{"u": 7, "w": 0, "why": "..."}}, "B": ..., "C": ...}}, ...}} with the case names as keys.
+Form: {{"case1": {{"A": {{"u": 7, "w": 0, "why": "..."}}, "B": ..., "C": ...}}, ...}} with the case names as keys.
 """
 
 
 def build(repo, out, seed):
     random.seed(int(seed))
     tasks = {t["n"]: t for t in json.load(open(f"{repo}/comparison/2026-12-22/tasks.json"))}
-    first = {
-        "opus": f"{repo}/comparison/2026-12-22/replies",
-        "sonnet": f"{repo}/comparison/2026-12-22/replies",
-        "haiku": f"{repo}/system-prompt/reports/v14-3/comparison/replies",
-    }
     cases = [(m, n) for m in MODELS for n in TASKS]
     random.shuffle(cases)
     key, body = {}, ""
     for number, (m, n) in enumerate(cases, 1):
-        replies = {
-            "F": open(f"{first[m]}/{m}-P-{n:02d}.md").read(),
-            "V": open(f"{out}/r/{m}-correct{n}-V.md").read(),
-            "S": open(f"{out}/r/{m}-correct{n}-S.md").read(),
-        }
+        replies = {c: open(f"{out}/r/{m}-correct{n}-{c}.md").read() for c in "FVS"}
         order = list("FVS")
         random.shuffle(order)
         key[f"case{number}"] = {"model": m, "task": n, **dict(zip("ABC", order))}
@@ -53,7 +45,7 @@ def build(repo, out, seed):
         body += "</case>"
     json.dump(key, open(f"{out}/key.json", "w"), indent=1)
     for judge in ("opus", "sonnet"):
-        head = HEAD.format(path=f"{out}/judge-{judge}.json").replace("opus-2", "case1")
+        head = HEAD.format(path=f"{out}/judge-{judge}.json")
         open(f"{out}/judge-{judge}.md", "w").write(head + body)
 
 
