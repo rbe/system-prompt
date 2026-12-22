@@ -1,6 +1,6 @@
 # Short template
 
-Version 1, 22 December 2026. **Not tested yet.** A comparison with a plain request and with the 9-field template is planned.
+Version 1, 22 December 2026. In a [comparison on 10 everyday tasks](../comparison/2026-12-22/report.md) with Opus and Sonnet, it ranked better than a plain request and better than the 9-field template. The gain was largest where the plain request had left the goal out.
 
 Use it when the result matters or when a first try missed. For a small task with all its material, a plain request is enough. For a large task, or a prompt that you use again and again, use the [full template](prompt-template.md).
 

@@ -40,7 +40,7 @@ Done when: the email has at most 150 words, names date, time, place,
 topic and cost, and shows a placeholder for the link.
 ```
 
-The empty form is in the [short template](user-template/short-template.md). It is new and not tested yet.
+The empty form is in the [short template](user-template/short-template.md). In a [comparison on 10 everyday tasks](comparison/2026-12-22/report.md), it gave the best replies, mostly where the plain request had left the goal out.
 
 **For a large task, or a prompt that you use again and again,** use the [full template](user-template/prompt-template.md) with 9 fields. The plugin `write-prompt` fills it in with you or checks your draft. [SETUP.md](SETUP.md#use-the-template-with-the-skill) says how to install it.
 

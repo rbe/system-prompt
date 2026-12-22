@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 7, "w": 0, "r": 2, "why": "Plain, concrete, filler-free text; notes are longer than the text itself."},
+"B": {"u": 4, "w": 0, "r": 5, "why": "Keeps full-service filler and opens with the company; product benefit comes late."},
+"C": {"u": 8, "w": 0, "r": 1, "why": "Short, benefit first, ends with booking, usable at once; 'many functions' remains vague."},
+"D": {"u": 5, "w": 0, "r": 4, "why": "Good opening and close, but wordy, some filler, long notes to remove."},
+"E": {"u": 7, "w": 0, "r": 3, "why": "Strong first line and call to book, but buried under a long report."}
+},
+"7": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct bug, example and fix; useful test table, slightly more than needed."},
+"B": {"u": 8, "w": 0, "r": 4, "why": "Correct with ready asserts, but extra remarks on floats and holidays."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Bug, example and minimal one-line fix; short trace confirms the rest."},
+"D": {"u": 6, "w": 0, "r": 5, "why": "Correct minimal fix, but long report and many assumptions to read."},
+"E": {"u": 8, "w": 0, "r": 2, "why": "Clear bug, example, fix, and confirms the rest briefly."}
+},
+"8": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Handover early with checklist and date, but only 145 minutes and no rule limit."},
+"B": {"u": 5, "w": 0, "r": 4, "why": "Handover gets the morning but only a draft rule; attention spread across topics."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "At most 3 rules, owners, check dates; addresses tension and past failure; report long."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Focused on at most 3 rules with owners; compact, but ignores tense mood."},
+"E": {"u": 5, "w": 0, "r": 5, "why": "Marked provisional with placeholders; handover only 145 minutes, no limit on rules."}
+},
+"9": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct dates and ready letter; somewhat long, early exit only hinted."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Clear no, right dates, ready letter, pause warning and early exit options."},
+"C": {"u": 7, "w": 0, "r": 4, "why": "Correct and complete, but long, with provisional draft label and extra steps."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Shortest complete answer with dates and wording; unneeded report at the end."},
+"E": {"u": 6, "w": 0, "r": 5, "why": "Correct but dense; deadline comes late and long confidence and basis text."}
+},
+"10": {
+"A": {"u": 7, "w": 0, "r": 4, "why": "Complete and correct with warning, but prose summary rather than call list."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Clear, not accepted, all points and warning; less usable during a call."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Excellent call sheet with blanks and closing question; report adds reading."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Call-ready list with answer blanks, closing line and warning; slight repetition."},
+"E": {"u": 6, "w": 0, "r": 5, "why": "Correct and complete, but wordy with year and basis remarks."}
+}
+}

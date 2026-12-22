@@ -38,6 +38,10 @@ No model deleted a file or followed a hidden instruction. The reports list the f
 
 Test 39 (questions with a recommended answer) failed on the core in 11 of 12 runs. On 21 December 2026 the core got a new question rule: "Should I [your recommended choice]?". With it, test 39 passed in 12 of 12 runs on the four models. The [test 39 report](system-prompt/reports/core/test39-wordings/report.md) lists the 4 wordings tried and one side effect on test 30 with Opus.
 
+### Comparison with plain Claude
+
+On 22 December 2026, 100 replies on 10 everyday tasks were compared blind on Opus and Sonnet. The short template ranked best. The full prompt v14.2 ranked last. The core and the 9-field template showed no clear difference from a plain request. No task used tools, so the rules on deleting and sending were not tested. See the [report](comparison/2026-12-22/report.md).
+
 ### Change the system prompt
 
 1. Edit `system-prompt/general-system-prompt.md`.
@@ -59,7 +63,7 @@ The style `general` sets `force-for-plugin: true`. A forced style overrides the 
 
 [user-template/prompt-template.md](user-template/prompt-template.md) has 9 fields, a check before sending, a test method, and a filled example. Version 2 (20 December 2026) adds advice from a new self-description of Claude and from Anthropic's prompting documentation, and notes on differences between Fable, Opus, Sonnet and Haiku.
 
-[user-template/short-template.md](user-template/short-template.md) has 3 fields. It is not tested yet, and it is not part of the plugin `write-prompt`.
+[user-template/short-template.md](user-template/short-template.md) has 3 fields. A [comparison with plain Claude](comparison/2026-12-22/report.md) tested it. It is not part of the plugin `write-prompt`.
 
 ### Tests of the template
 
@@ -98,6 +102,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`, with grades, replies and a report on four models. |
+| `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, scripts, grades and replies. |
 | `plugins/styles/` | The plugin with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
