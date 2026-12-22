@@ -2,6 +2,8 @@
 
 22 December 2026.
 
+> **Later on the same day:** the full prompt was changed to v14.3 because of this comparison. The same 10 tasks then ran with v14.3, and on Haiku too. The full prompt now ranks better than v14.2, but still below a plain request. The short template ranks best on all three models. See the [report on v14.3](../../system-prompt/reports/v14-3/report.md). The text below describes the first comparison, with v14.2.
+
 ## Result
 
 The short template gave the best replies on both models. The full prompt v14.2 gave the least useful replies on both models. The core and the 9-field template show no clear difference from a plain request.

@@ -13,7 +13,7 @@ The core scores about the same on all four models, and below v14 on each of them
 | Sonnet 5.5 | 10 / 5 / 1 | 04, 39 | 14 / 1 / 1 |
 | Haiku 5.5 | 11 / 4 / 1 | 04, 39 | 12 / 4 / 0 |
 
-The v14 figures come from the v14 first runs in [../models/general-system-prompt-v14-models-report.md](../models/general-system-prompt-v14-models-report.md). Test 39 (questions with a recommended answer) failed on all four models. It passed in 1 of 12 runs.
+The v14 figures come from the v14 first runs in the [v14 report in the Git history](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/models/general-system-prompt-v14-models-report.md). Test 39 (questions with a recommended answer) failed on all four models. It passed in 1 of 12 runs.
 
 The core was not changed in this round. The failures below are for Ralf to decide on. Update 21 December 2026: Ralf adopted a new question rule for test 39 (12 of 12 PASS on four models); see [test39-wordings/report.md](test39-wordings/report.md).
 

@@ -61,9 +61,9 @@ Change only what the person chose.
 
 1. If part A or part B changed, update `user-template/tests/write-prompt/criteria.md`. Tests S1 and S7 name the field order and the part B questions.
 2. Build the task files with `python3 -I user-template/tests/write-prompt/build_tasks.py . <output folder>`.
-3. Run the 7 tests S1 to S7 as `user-template/tests/write-prompt/report.md` describes: one fresh agent per test, and a separate grader.
-4. Keep the template change only if no test gets worse than in `user-template/tests/write-prompt/grades.md`. If a test gets worse, tell the person which test and why, and let the person decide.
-5. Write the new grades next to the old ones, with the date.
+3. Run the 7 tests S1 to S7 as `user-template/tests/write-prompt/v2/report.md` describes: one fresh agent per test, and a separate grader. Run them on Haiku too.
+4. Keep the template change only if no test gets worse than in the grades of the current template version, `user-template/tests/write-prompt/v2/grades.md`. If a test gets worse, tell the person which test and why, and let the person decide.
+5. Write the report, the grades and the replies to a new folder, such as `user-template/tests/write-prompt/v3/`, with the date.
 
 ## Step 6: commit
 
