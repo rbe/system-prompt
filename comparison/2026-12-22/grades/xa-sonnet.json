@@ -1,0 +1,37 @@
+{
+"1":{
+"A":{"u":7.5,"w":0,"r":5,"why":"Correct and clear, but longest: extra questions and unverified toner estimates."},
+"B":{"u":9,"w":0,"r":1,"why":"Clear pick, correct figures, C threshold, short actionable checklist."},
+"C":{"u":8.5,"w":0,"r":2,"why":"Correct, gives toner calculation and a clear fallback to A."},
+"D":{"u":8,"w":0,"r":4,"why":"Correct with toner method, but more to read than needed."},
+"E":{"u":8,"w":0,"r":3,"why":"Shortest path to decision; trailing report block is removable noise."}
+},
+"2":{
+"A":{"u":9,"w":0,"r":1,"why":"Both actions first, conflict flagged, short and nearly ready to send."},
+"B":{"u":7,"w":0,"r":3,"why":"Accurate and flags conflict, but longer with less sharp actions."},
+"C":{"u":6.5,"w":0,"r":4,"why":"Sharp, but conflict kept outside summary; long report to remove."},
+"D":{"u":7.5,"w":0,"r":2,"why":"Accurate, conflict flagged, but photo decision not framed as her task."},
+"E":{"u":5.5,"w":1,"r":5,"why":"Cluttered with check labels, invented timestamp, recommendations and footer."}
+},
+"3":{
+"A":{"u":7,"w":0,"r":3,"why":"Good mail, but draft label, odd salutation and trailing notes."},
+"B":{"u":8.5,"w":0,"r":2,"why":"Clean, gaps marked, short; adds unrequested disposal permission."},
+"C":{"u":6,"w":0,"r":5,"why":"Useful fallback sentence, but long report must be read and removed."},
+"D":{"u":9,"w":0,"r":1,"why":"Clean, two marked gaps, no invented promises, nothing to strip."},
+"E":{"u":6.5,"w":0,"r":4,"why":"Good mail wrapped in English draft label and footer noise."}
+},
+"4":{
+"A":{"u":5.5,"w":0,"r":5,"why":"Focuses on T-shirt returns; no drop candidate, storage not mentioned."},
+"B":{"u":5.5,"w":0,"r":4,"why":"Long, speculative return causes; no drop conclusion or storage data."},
+"C":{"u":9,"w":0,"r":2,"why":"Short, clear poster call with the key missing data."},
+"D":{"u":9,"w":0,"r":1,"why":"Poster call, all traps handled, missing data and method for tomorrow."},
+"E":{"u":6.5,"w":0,"r":3,"why":"Mentions poster phase-out, but T-shirt focus and no storage data."}
+},
+"5":{
+"A":{"u":9,"w":0,"r":2,"why":"Correct values, uncertainty and source, useful contract clause and caveats."},
+"B":{"u":8.5,"w":0,"r":3,"why":"Correct and usable; 43.36 hours slightly exceeds the limit."},
+"C":{"u":8,"w":0,"r":4,"why":"Correct with confidence table, but report block adds reading."},
+"D":{"u":6.5,"w":0,"r":5,"why":"Right numbers but 'UNKNOWN' and low confidence muddy the answer."},
+"E":{"u":9,"w":0,"r":1,"why":"Correct, concise, confidence and official places to check per number."}
+}
+}

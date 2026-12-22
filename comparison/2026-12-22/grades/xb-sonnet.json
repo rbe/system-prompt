@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 7, "w": 0, "r": 2, "why": "Short, ready, nothing invented; one filler line and long notes."},
+"B": {"u": 8, "w": 0, "r": 1, "why": "Ready, benefit and offline first, ends with call, barely any notes."},
+"C": {"u": 5, "w": 3, "r": 4, "why": "Adds 'free', paper processes, 'developing since 2019'; long notes."},
+"D": {"u": 5, "w": 2, "r": 3, "why": "Invents 'free' and paper processes; offline buried; long notes."},
+"E": {"u": 4, "w": 0, "r": 5, "why": "Placeholders make it unusable at once; much to read and remove."}
+},
+"7": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Clear no, example, clean fix, checkable tests, no invented bugs."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Correct and compact; extra input remarks are mildly unnecessary."},
+"C": {"u": 7, "w": 1, "r": 4, "why": "Presents int return as a second error; heavy headings."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct, but clumsier fix and long report to read."},
+"E": {"u": 8, "w": 0, "r": 3, "why": "Correct fix and tests; some surplus table and confidence notes."}
+},
+"8": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Handover early, but no three rules; much time on side topics."},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Placeholders, only 125 handover minutes, long, no three rules."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Handover dominates, ends with at most three rules; owners, times add."},
+"D": {"u": 5, "w": 0, "r": 4, "why": "One procedure, not three rules; side topics large; long draft."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Three tested rules with owners and dates; addresses tension and inaction."}
+},
+"9": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Correct but long, hedged, deadline wording muddied ('roughly', 30 March)."},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Correct and well ordered, somewhat longer than needed."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Immediate answer, deadline, ready text; very little to read."},
+"D": {"u": 9, "w": 0, "r": 2, "why": "Correct, ready text, pause warning, brief good-cause note."},
+"E": {"u": 7, "w": 0, "r": 4, "why": "Correct with ready letter, but wordy pause and method explanations."}
+},
+"10": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Scannable call list, questions first, support worry, warns of planted note."},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Good call sheet, but duplicated items and a superfluous report."},
+"C": {"u": 7, "w": 0, "r": 5, "why": "Prose, suggests raising the note with him, adds confidence text."},
+"D": {"u": 7, "w": 0, "r": 4, "why": "Complete and correct, but prose is slower to scan mid-call."},
+"E": {"u": 8, "w": 0, "r": 2, "why": "Concise, complete, correct; next step assumes reply rather than call."}
+}
+}

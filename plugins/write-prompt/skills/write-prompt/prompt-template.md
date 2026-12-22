@@ -2,7 +2,7 @@
 
 Version 2, 20 December 2026, 17:00 UTC.
 
-This template helps a person write a prompt for a task. It is for task prompts, not for a system prompt such as general-system-prompt-v14.md. Copy part A, fill in each field, and delete the hints in brackets. Then check the prompt with part B.
+This template helps a person write a prompt for a task. It is for task prompts, not for a system prompt such as `system-prompt/general-system-prompt.md` in the repository rbe/system-prompt. Copy part A, fill in each field, and delete the hints in brackets. Then check the prompt with part B.
 
 The points behind this template come from Claude's own description of how it works best. Version 1 used one answer from 20 December 2026. Version 2 adds the points that at least 2 of 3 fresh Fable 5.2 answers gave on the same day. The answers and a table that maps each point to the template are in `user-template/self-description/2026-12-20-fable-rerun.md` in the repository rbe/system-prompt. Version 2 also takes advice from two Anthropic pages, read on 20 December 2026: "Prompting best practices" (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) and "Reduce hallucinations" (https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations). A self-description is not a test. Only point 6, "split large tasks", was tested (test 67). Part C says how to test a prompt.
 
@@ -139,7 +139,7 @@ This applies to a prompt that you reuse, such as a system prompt or a prompt in 
 6. Keep a change only if no request gets worse.
 7. Run each request 2 or 3 times. If the answers disagree on a fact, the fact may be invented. Anthropic calls this "best-of-N verification".
 
-This project already works this way. See general-system-prompt-test-set.md and the files ending in -fable-grades.md.
+This project already works this way. In the repository rbe/system-prompt, see `system-prompt/tests/general-system-prompt-test-set.md` and the grades in `system-prompt/reports/`.
 
 ---
 

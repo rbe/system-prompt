@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Correct with toner condition, but longest; unverified toner prices and extra sections to read."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Clear decision, 68 EUR threshold, useful 70 EUR benchmark from offer B, short checklist."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Correct, good OfficeOne questions and fallback; toner range is a guess, somewhat long."},
+"D": {"u": 7.5, "w": 0, "r": 4, "why": "Correct and thorough, but the toner calculation and checklist are heavy for tomorrow."},
+"E": {"u": 8.5, "w": 0, "r": 2, "why": "Shortest path to signing, exact question for OfficeOne; the report block is surplus."}
+},
+"2": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Addresses Mrs Brandt, signature and decision first, date conflict included, one-minute read."},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Accurate, flags conflict, but long and does not present her photo decision."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Sharp two-action text for her; date conflict only outside it, long report."},
+"D": {"u": 6.5, "w": 0, "r": 3, "why": "Clear and flags conflict and deadline, but generic; photo choice not addressed to her."},
+"E": {"u": 5, "w": 0, "r": 5, "why": "Longest, cluttered with source labels, assumptions and confidence; her actions are diluted."}
+},
+"3": {
+"A": {"u": 6.5, "w": 0, "r": 5, "why": "Date gap marked, but stiff greeting, apology last, draft label and surplus notes."},
+"B": {"u": 8.5, "w": 0, "r": 1, "why": "Warm, complete, date placeholder explained in one line; almost nothing to remove."},
+"C": {"u": 7.5, "w": 0, "r": 3, "why": "Good mail with fallback sentence for unknown date, but a long needless report."},
+"D": {"u": 8.3, "w": 0, "r": 2, "why": "Ready mail with clear placeholders and little overhead; does not say what happens to chair."},
+"E": {"u": 7, "w": 0, "r": 4, "why": "Good mail text, but awkward subject line, English labels and much surrounding text."}
+},
+"4": {
+"A": {"u": 5.5, "w": 0, "r": 4, "why": "Correct analysis, but focuses on T-shirt returns and postpones the poster decision."},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Long, focuses on T-shirt return causes; poster only noted as declining, no drop advice."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Direct poster recommendation, handles all traps, names missing storage and profit, very short."},
+"D": {"u": 8.8, "w": 0, "r": 2, "why": "Poster with strong reasons, alternatives and method for tomorrow, but clearly longer."},
+"E": {"u": 6, "w": 0, "r": 3, "why": "Good reading, suggests refresh or phase out poster, but T-shirt leads; storage missing."}
+},
+"5": {
+"A": {"u": 8.7, "w": 0, "r": 2, "why": "Right numbers, check source, useful contract wording and on-call warning; slightly long."},
+"B": {"u": 8, "w": 1, "r": 4, "why": "Right numbers and wording, but 43.36 hours slightly exceeds the limit."},
+"C": {"u": 8.3, "w": 0, "r": 3, "why": "Exact 43.35 with certainty and sources per number, but surplus report section."},
+"D": {"u": 5.5, "w": 1, "r": 5, "why": "Right numbers undermined: treat wage as UNKNOWN, low confidence, 43.36 rounded up, long."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Exact numbers first, correct rounding, certainty and official source per number, compact."}
+}
+}

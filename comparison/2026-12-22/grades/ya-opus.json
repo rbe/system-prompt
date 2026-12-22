@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "r": 2, "why": "Clear pick, correct figures, 68 EUR threshold; OfficeOne questions only brief."},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Correct, conditional recommendation, good toner questions; slightly dense."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Clear pick plus ready-to-send OfficeOne email and useful margin advice."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct and thorough, but longest, with closing disclaimers and repeated basis."},
+"E": {"u": 8, "w": 0, "r": 4, "why": "Short and correct with key question; report block adds clutter, no Kopp overage question."}
+},
+"2": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Both actions for Mrs Brandt first, date conflict flagged, short status."},
+"B": {"u": 6, "w": 0, "r": 3, "why": "Flags contract and date conflict, but photo decision is buried, not addressed."},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Contract leads, conflict flagged; photo choice not framed as her decision."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Addressed to Mrs Brandt with both actions; date conflict outside summary, long report."},
+"E": {"u": 3, "w": 0, "r": 5, "why": "Cluttered with repeated check tags; far too long for one minute."}
+},
+"3": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Clean mail with date gap; no word on injury risk, English draft label."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Warm, addresses danger; timing question unanswered in mail, only flagged below."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Answers both questions, one marked date gap, acknowledges danger, little to remove."},
+"D": {"u": 6, "w": 1, "r": 4, "why": "Usable mail and fallback sentence, but long report and no danger mention."},
+"E": {"u": 6, "w": 0, "r": 5, "why": "Good mail, but surrounded by much unrequested text and labels to remove."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Correct analysis, notes poster decline and missing margins, but leads with T-shirts."},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Names posters as weak product, but focuses on T-shirt returns; long."},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Directly says drop poster, handles traps, names missing data, very short."},
+"D": {"u": 4, "w": 0, "r": 5, "why": "Long, T-shirt focused, softens poster decline, omits margin and storage space."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Recommends poster, rules out alternatives with reasons, prioritises missing space and margin data."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Exact 2027 numbers, certainty stated, official sources, practical 43-hour advice, compact."},
+"B": {"u": 6, "w": 0, "r": 5, "why": "Right numbers, but low confidence undermines use; sources named."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Right numbers, check source, bonus example and ready contract wording."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Right numbers, contract wording, useful cautions; uncertainty only at the end."},
+"E": {"u": 7, "w": 0, "r": 4, "why": "Exact numbers, certainty and sources, but long with redundant report block."}
+}
+}

@@ -55,7 +55,7 @@ Change only what the person chose.
 2. `plugins/write-prompt/skills/write-prompt/SKILL.md` names the 8 questions of part B, questions 1 and 2, the fields of part A, and the section "Large tasks". Update each name that the change affects.
 3. Run `./scripts/build-plugin.sh`. It copies the template into the skill `write-prompt`. The GitHub check fails if this copy differs from the template.
 4. Raise `version` in `plugins/write-prompt/.claude-plugin/plugin.json`. Claude Code keeps users on the old version until this value changes.
-5. Update the counts in `README.md` and in the plugin descriptions in `.claude-plugin/marketplace.json` and `plugin.json`, if they changed. They say "9 fields" and "8 questions".
+5. Update the counts in `README.md`, `SETUP.md`, `MAINTAINING.md` and in the plugin descriptions in `.claude-plugin/marketplace.json` and `plugin.json`, if they changed. They say "9 fields" and "8 questions".
 
 ## Step 5: test the skill write-prompt again
 
