@@ -69,7 +69,11 @@ The style `general` sets `force-for-plugin: true`. A forced style overrides the 
 
 [user-template/short-template.md](user-template/short-template.md) has 3 fields. A [comparison with plain Claude](comparison/2026-12-22/report.md) tested it on Opus and Sonnet, and the [test of v14.3](system-prompt/reports/v14-3/report.md) on Haiku. It ranked best on all three. It is not part of the plugin `write-prompt`.
 
+[user-template/examples.md](user-template/examples.md) shows six tasks with and without the short template. Its replies are quoted from the comparison. If you change a quotation, compare it with the linked reply. [user-template/work-with-the-answer.md](user-template/work-with-the-answer.md) shows how to check and correct a reply.
+
 ### Tests of the template
+
+[user-template/tests/follow-up/](user-template/tests/follow-up/) holds the test behind the page on working with the answer: 30 replies on Opus, Sonnet and Haiku. A specific correction helped on all three models, a vague one did not. See the [report](user-template/tests/follow-up/report.md).
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
@@ -100,6 +104,9 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
+| `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
+| `user-template/work-with-the-answer.md` | How to check a reply, correct it, or start again. |
+| `user-template/tests/follow-up/` | The test of follow-up messages: rules, scripts, replies, judgements and report. |
 | `user-template/prompt-template.md` | The user prompt template with 9 fields. |
 | `user-template/self-description/` | Claude's answers to the question behind the template, one file per date, each with a table that maps the points to the template. |
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |

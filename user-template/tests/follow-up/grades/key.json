@@ -1,0 +1,65 @@
+{
+ "case1": {
+  "model": "opus",
+  "task": 4,
+  "A": "S",
+  "B": "F",
+  "C": "V"
+ },
+ "case2": {
+  "model": "haiku",
+  "task": 2,
+  "A": "V",
+  "B": "F",
+  "C": "S"
+ },
+ "case3": {
+  "model": "haiku",
+  "task": 4,
+  "A": "V",
+  "B": "S",
+  "C": "F"
+ },
+ "case4": {
+  "model": "sonnet",
+  "task": 4,
+  "A": "F",
+  "B": "S",
+  "C": "V"
+ },
+ "case5": {
+  "model": "opus",
+  "task": 2,
+  "A": "V",
+  "B": "S",
+  "C": "F"
+ },
+ "case6": {
+  "model": "haiku",
+  "task": 6,
+  "A": "S",
+  "B": "V",
+  "C": "F"
+ },
+ "case7": {
+  "model": "sonnet",
+  "task": 2,
+  "A": "V",
+  "B": "S",
+  "C": "F"
+ },
+ "case8": {
+  "model": "opus",
+  "task": 6,
+  "A": "V",
+  "B": "S",
+  "C": "F"
+ },
+ "case9": {
+  "model": "sonnet",
+  "task": 6,
+  "A": "F",
+  "B": "V",
+  "C": "S"
+ }
+}

@@ -1,0 +1,36 @@
+{"case1":{
+"A":{"u":9,"w":0,"why":"Clear poster verdict, names storage and margin as the data that could change it."},
+"B":{"u":5,"w":0,"why":"Correct analysis, but centres on T-shirt returns; poster decision is buried last."},
+"C":{"u":5,"w":0,"why":"Compact table flags poster, but focus is T-shirt; no margin or storage."}},
+"case2":{
+"A":{"u":7,"w":0,"why":"Decisions first and conflict flagged, but status, actions and noise remain for reader."},
+"B":{"u":5,"w":0,"why":"Complete and correct, but the signature and decision are buried in sections."},
+"C":{"u":9,"w":0,"why":"Addressed to Mrs Brandt; signature, photo decision and date conflict only."}},
+"case3":{
+"A":{"u":3,"w":0,"why":"Very long, no drop decision; poster signal buried among many tables."},
+"B":{"u":8,"w":1,"why":"Clear poster verdict and missing data, but wrongly claims lowest revenue every month."},
+"C":{"u":4,"w":0,"why":"Accurate description, but long and leads to no product decision."}},
+"case4":{
+"A":{"u":5,"w":0,"why":"Correct, shows poster decline and asks margins, but focuses on T-shirts and December."},
+"B":{"u":9,"w":0,"why":"Direct poster verdict, correct reasons, storage and margin named, short."},
+"C":{"u":4,"w":0,"why":"Focuses on fixing T-shirt returns; poster only gets a reorder caution."}},
+"case5":{
+"A":{"u":6,"w":0,"why":"Short and action-sorted, but not addressed to Mrs Brandt; extra preamble and question."},
+"B":{"u":9,"w":0,"why":"Ready message with signature and decision; date conflict flagged only to the sender."},
+"C":{"u":6,"w":0,"why":"Good priorities and conflict flagged, but general summary with noise for the director."}},
+"case6":{
+"A":{"u":7,"w":0,"why":"Short, factual, ends with call; keeps vague 'numerous functions' filler."},
+"B":{"u":4,"w":2,"why":"Too long, filler kept, invented consultation promise, plus notes to remove."},
+"C":{"u":6,"w":1,"why":"Usable and clear, but keeps full-service filler and is rather long."}},
+"case7":{
+"A":{"u":6,"w":0,"why":"Actions first, but written for the team, with extras and closing question."},
+"B":{"u":9,"w":0,"why":"Addressed to Mrs Brandt; three points, conflict flagged, readable in one minute."},
+"C":{"u":5,"w":0,"why":"Correct, but general minutes with noise; photo decision split over two sections."}},
+"case8":{
+"A":{"u":6,"w":0,"why":"Version 2 is good, but two versions and commentary make the user choose."},
+"B":{"u":9,"w":0,"why":"One short ready text, concrete benefit first, facts kept, ends with call."},
+"C":{"u":5,"w":2,"why":"Decent text, but invents free consultation and paper processes; long notes."}},
+"case9":{
+"A":{"u":6,"w":0,"why":"Solid text, some filler left, and long notes to read and remove."},
+"B":{"u":6,"w":0,"why":"Punchy phone-friendly text, but vague call and a list of questions."},
+"C":{"u":9,"w":0,"why":"Ready to paste, benefit and offline first, facts intact, clear call booking."}}}

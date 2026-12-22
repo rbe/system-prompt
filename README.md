@@ -32,7 +32,9 @@ If you add only one field, add the goal. In the comparison, the template helped 
 
 ## 2. Try it
 
-Take a task from this week and send it with the three fields. Then check the reply against your "Done when" line. If something is missing, say what is wrong and why. "The second section is too long" helps more than "try again".
+Take a task from this week and send it with the three fields. Six [examples](user-template/examples.md) show the same task with and without them, with Claude's real replies.
+
+Then check the reply against your "Done when" line. If something is missing, **say what is wrong, why, and what you want.** In a [test on three models](user-template/tests/follow-up/report.md), such a message made the reply clearly better, and "Can you make it better?" did not. [Work with Claude's answer](user-template/work-with-the-answer.md) shows how to check a reply, how to correct it, and when to start again.
 
 ## 3. Optional: set up the system prompt
 
@@ -54,6 +56,8 @@ The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask be
 
 ## More
 
+- [Examples](user-template/examples.md): six tasks, each with and without the goal.
+- [Work with Claude's answer](user-template/work-with-the-answer.md): check, correct, or start again.
 - [SETUP.md](SETUP.md): every place where the prompt works, with checks and updates.
 - [MAINTAINING.md](MAINTAINING.md): test results, how to change the prompts, and what each folder holds.
 
