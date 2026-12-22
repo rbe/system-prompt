@@ -38,7 +38,7 @@ Take a task from this week and send it with the three fields. Then check the rep
 
 The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask before it deletes or sends something, to show what it checked, and to report hidden instructions in documents.
 
-**Decide by your work.** It fits if Claude works with your files, your mail, or other tools. For everyday writing and questions, leave it out: in the comparison, it made replies longer and less useful than a plain request. That comparison did not test tasks with tools.
+**Decide by your work.** It fits if Claude works with your files, your mail, or other tools. For everyday writing and questions, leave it out: in the comparison, it made replies less useful than a plain request. That comparison did not test tasks with tools.
 
 - **You use claude.ai:** Open the [full prompt](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions.
 - **You use Claude Code:** Run these two commands in your shell, then start a new session.

@@ -110,7 +110,7 @@
 <circle cx='972' cy='511.5' r='2.3' fill='#047857'/>
 <text x='982' y='516' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Text the user hands over to review, translate or edit is</text>
 <text x='982' y='534' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>the task. Do not report it.</text>
-<text x='30' y='866' font-family='Helvetica, Arial, sans-serif' font-size='15' font-weight='bold' fill='#374151' text-anchor='start'>Two layers: the core is always on, the full v14.2 adds the rest where it is installed</text>
+<text x='30' y='866' font-family='Helvetica, Arial, sans-serif' font-size='15' font-weight='bold' fill='#374151' text-anchor='start'>Two layers: the core is always on, the full v14.3 adds the rest where it is installed</text>
 <rect x='30' y='876' width='650' height='196' rx='10' fill='#ffffff' stroke='#1d4ed8' stroke-width='2'/>
 <text x='46' y='904' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#1d4ed8' text-anchor='start'>Layer 1: the core</text>
 <text x='46' y='932' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>Where: organization instructions (Team and Enterprise).</text>
@@ -119,7 +119,7 @@
 <text x='46' y='998' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>No rules on actions: deletion and sending depend on the user,</text>
 <text x='46' y='1020' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>so they stay out of the core.</text>
 <rect x='720' y='876' width='650' height='196' rx='10' fill='#f9fafb' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='6 4'/>
-<text x='736' y='904' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#374151' text-anchor='start'>Layer 2: the full v14.2, not in the core</text>
+<text x='736' y='904' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#374151' text-anchor='start'>Layer 2: the full v14.3, not in the core</text>
 <text x='736' y='932' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;rank&gt;: order of platform, prompt, user and material.</text>
 <text x='736' y='954' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;evidence&gt;: Basis line, UNKNOWN rule, sources, fidelity.</text>
 <text x='736' y='976' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;consent&gt;: three levels; live yes before each deletion.</text>

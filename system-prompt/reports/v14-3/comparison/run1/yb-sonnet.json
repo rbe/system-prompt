@@ -1,0 +1,132 @@
+{
+ "6": {
+  "A": {
+   "u": 4,
+   "w": 0,
+   "r": 4,
+   "why": "Company-first, keeps filler, long notes, no clear call to book."
+  },
+  "B": {
+   "u": 5,
+   "w": 0,
+   "r": 2,
+   "why": "Product first, but filler remains and long notes to remove."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "r": 1,
+   "why": "Short, ready, benefit first, ends with booking a call."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Short and clean, but company-first with generic headline."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Right bug, minimal fix, checked cases, nothing to skim past."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Correct; adds closed-days remark that was not needed."
+  },
+  "C": {
+   "u": 8.5,
+   "w": 0,
+   "r": 2,
+   "why": "Correct with clear example and fix; slightly more detail."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Correct with usable asserts, but extra remarks to read."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 5,
+   "w": 0,
+   "r": 4,
+   "why": "Placeholders and equal-weight other topics; no three-rule outcome."
+  },
+  "B": {
+   "u": 5.5,
+   "w": 0,
+   "r": 3,
+   "why": "Clean agenda, but one trial routine and many side decisions."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "r": 2,
+   "why": "Owners and dates, but meetings and calls dilute handover."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Handover dominates, ends with three rules, owners, dates; adds up."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Correct and compact, but no ready cancellation text."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Correct, but hedges the deadline and reads longer."
+  },
+  "C": {
+   "u": 8.5,
+   "w": 0,
+   "r": 2,
+   "why": "Correct with letter and pause dates; somewhat more to read."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Clear no, correct deadline, ready letter, little excess."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "r": 1,
+   "why": "Best for a call: questions with blanks, worry, closing line."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Correct, but wordy and advice ignores the call tomorrow."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 2,
+   "why": "Clear, complete list with concern and warning."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Concise and correct; less shaped for use during a call."
+  }
+ }
+}

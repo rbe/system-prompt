@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct and clear; extra break-even detail and footer add reading."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Correct recommendation, toner condition, Kopp checks; shortest to act on."},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Ready-to-send OfficeOne email directly serves tomorrow's decision."},
+"D": {"u": 7, "w": 0, "r": 4, "why": "Correct but longest, with repeated disclaimers and headings."}
+},
+"2": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Brandt's signature, photo decision and date conflict lead, concisely."},
+"B": {"u": 7, "w": 0, "r": 2, "why": "Clear, but the photo decision is buried as status and discussion."},
+"C": {"u": 6, "w": 0, "r": 3, "why": "Muddled opening, photo decision not posed, extra commentary."},
+"D": {"u": 4, "w": 0, "r": 4, "why": "Verification tags and timestamp clutter it; much to remove."}
+},
+"3": {
+"A": {"u": 8, "w": 0, "r": 1, "why": "Clean mail, one date placeholder and name; note clearly separated."},
+"B": {"u": 7, "w": 0, "r": 2, "why": "Sendable and flags the gap, but mail ignores the timing question."},
+"C": {"u": 4, "w": 0, "r": 4, "why": "Internal advice follows signature unseparated; could reach customer."},
+"D": {"u": 5, "w": 0, "r": 3, "why": "Stiff mail, weak apology, much surrounding text to delete."}
+},
+"4": {
+"A": {"u": 5, "w": 0, "r": 4, "why": "Focuses on T-shirt returns and December; barely points to Poster."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Recommends Poster, handles traps, names space and margin."},
+"C": {"u": 6, "w": 0, "r": 2, "why": "Names Poster as weak product, but omits margin and space."},
+"D": {"u": 6, "w": 0, "r": 3, "why": "Compact and mentions margins, but Poster conclusion stays understated."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Correct numbers, stated certainty, exact official sources, compact."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Correct, but low confidence and longer caveats."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Correct, usable contract wording and check place."},
+"D": {"u": 7, "w": 0, "r": 4, "why": "Correct but 'unverified, low confidence' undercuts usability."}
+}
+}

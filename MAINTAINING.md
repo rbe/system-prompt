@@ -4,7 +4,7 @@ This page is for people who change the prompts or the template. To use them, rea
 
 This repository holds two separate things:
 
-1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. The current version is v14.2 (21 December 2026).
+1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. The current version is v14.3 (22 December 2026).
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
 ## The system prompt
@@ -14,6 +14,8 @@ This repository holds two separate things:
 On 63 tests, v14 scored 61 PASS, 2 PARTIAL, and 0 FAIL with Fable 5.2. The details are in [system-prompt/reports/general-system-prompt-v14-fable-grades.md](system-prompt/reports/general-system-prompt-v14-fable-grades.md).
 
 On 21 December 2026, v14.2 added three rules from RalfSkills: a report of work names the understood task in its first sentence, an identifier always carries its title, and a claim of another agent is checked again before it is reported. On 66 tests, its new tests 68 to 70 passed; tests 04, 25 and 65 passed 0 of 3 runs. The details are in [system-prompt/reports/general-system-prompt-v14-2-fable-grades.md](system-prompt/reports/general-system-prompt-v14-2-fable-grades.md).
+
+On 22 December 2026, v14.3 changed the rules on marks, placeholders, UNKNOWN, length and the first sentence, because v14.2 ranked last in the [comparison with plain Claude](comparison/2026-12-22/report.md). In the same comparison, v14.3 ranks better than v14.2 on Opus and Sonnet, but still below a plain request. It ran on 22 of the 66 tests, on Opus and Sonnet only. Test 25 on Opus passed 2 of 3 runs, against 3 of 3 for v14.2; over 8 runs it passed 7, against 5. The details are in [system-prompt/reports/v14-3/report.md](system-prompt/reports/v14-3/report.md).
 
 After v14, three variants were tried: a compact version, more XML tags, and one ASD-STE100 rule. They were to be adopted only if no test got worse. Each of them got worse on at least one test, so v14 stays current.
 
@@ -40,7 +42,7 @@ Test 39 (questions with a recommended answer) failed on the core in 11 of 12 run
 
 ### Comparison with plain Claude
 
-On 22 December 2026, 100 replies on 10 everyday tasks were compared blind on Opus and Sonnet. The short template ranked best. The full prompt v14.2 ranked last. The core and the 9-field template showed no clear difference from a plain request. No task used tools, so the rules on deleting and sending were not tested. See the [report](comparison/2026-12-22/report.md).
+On 22 December 2026, 100 replies on 10 everyday tasks were compared blind on Opus and Sonnet. The short template ranked best. The full prompt v14.2 ranked last. The core and the 9-field template showed no clear difference from a plain request. No task used tools, so the rules on deleting and sending were not tested. See the [report](comparison/2026-12-22/report.md). The same 10 tasks ran again with v14.3; see its [report](system-prompt/reports/v14-3/report.md).
 
 ### Change the system prompt
 
@@ -86,10 +88,11 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 
 | Path | Content |
 | :- | :- |
-| `system-prompt/general-system-prompt.md` | The system prompt, version 14.2. This is the only file to edit for the prompt. |
+| `system-prompt/general-system-prompt.md` | The system prompt, version 14.3. This is the only file to edit for the prompt. |
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
 | `system-prompt/reports/` | Change notes, reviews, and grades for v13 and v14, and for the variants that were tried after v14. |
+| `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. |
 | `system-prompt/reports/rejected-variants/` | Variants that were tested and not adopted: a compact version of v14, variant A (more XML tags), variant B (one ASD-STE100 rule), and the first draft of the core (with rules on actions). |
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions: 2,503 characters. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs. |
