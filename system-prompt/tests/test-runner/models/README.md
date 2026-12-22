@@ -2,6 +2,8 @@
 
 These files record how v14, the core, test 67 and the write-prompt skill were run on Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5. The scripts use fixed paths under `/tmp/r4/`. Change those paths before you use them again.
 
+The scripts are kept as they ran. `collect.py` reads the Fable grades of v14, and `dump.py` writes to `system-prompt/reports/models/`. Both were removed on 22 December 2026 with the other [reports on older versions](../../../reports/README.md#reports-on-older-versions). Remove these two paths before you use the scripts for a new version.
+
 ## Steps
 
 1. Build the task folders. For v14 and the core, the task folders come from the scripts in the parent folder (`setupF.py`, `setupH.py`, `setupI.py`, `inline.py`); test 04 shows the content of `notes.txt` inside `task.md`. For the skill, `user-template/tests/write-prompt/build_tasks.py` writes the task folders.

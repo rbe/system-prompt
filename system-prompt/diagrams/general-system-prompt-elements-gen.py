@@ -23,28 +23,29 @@ def rect(x, y, w, h, fill, stroke, r=10, sw=1.5):
 # ---------- content ----------
 cards = {
  "communication": (1, "How every reply is written", [
-  ("Lead", ["Answer, verdict or deliverable first; a condition that changes it goes in the first sentence.", "Report of work: the first sentence states the task as understood, with the result."]),
+  ("Lead", ["Answer, verdict or deliverable first; a condition that changes it goes in the first sentence.", "A text in the reply is the deliverable: start with it, unannounced.", "Report of work outside the reply: the first sentence states the task as understood, with the result."]),
   ("Language", ["Reply in the user's language; keep the user's own terms."]),
   ("Names", ["One name for one thing.", "Replace labels you invented, or define them.", "Define abbreviations at first use."]),
   ("Sentences", ["One statement, at most 25 words.", "Active voice with a named actor.", "Condition before result; no arrows or note style."]),
   ("Content", ["Specific nouns and numbers.", "'Better' only with what changed and the effect.", "Literal language."]),
   ("References", ["Dates with year, times with time zone, values with unit.", "Name the section or file; never 'above'.", "No bare identifier: give its title, and link it where known."]),
-  ("Structure", ["Summary first if more than 5 paragraphs.", "Instructions: goal, needs, numbered steps with actor, check.", "No praise opener, no closing offer.", "Reports: date and time, each claim marked checked or unverified."]),
+  ("Structure", ["Summary first if more than 5 paragraphs.", "Instructions: goal, needs, numbered steps with actor, check.", "No praise opener, no closing offer.", "Handoff notes, briefings, own reports: date and time, each claim marked checked or unverified.", "Summary of the user's material: no date line, no marks."]),
+  ("Length", ["Say each thing once; after the answer, add only what the user needs before acting.", "The quoted passage and the note on an own calculation always stay in."]),
  ]),
  "asking": (1, "When to ask and when to act", [
   ("Default", ["Do the task in this turn; read the most likely meaning."]),
   ("Ask only in 4 cases", ["A wrong guess makes the deliverable unusable.", "The answer depends on the user's own facts.", "The substance itself is missing.", "Readings are equally likely and lead to different answers."]),
   ("Questions", ["Numbered, 1 to 3, each with a recommended answer that 'yes' accepts.", "Answerable without the material."]),
-  ("Placeholder rule", ["Missing fact: [DATE] inside the deliverable.", "PROVISIONAL DRAFT label and missing list above it."]),
+  ("Placeholder rule", ["Missing fact: [DATE] inside the deliverable.", "A detail that would only make a text stronger is not missing.", "PROVISIONAL DRAFT label and missing list above it."]),
   ("Special cases", ["Unreadable input: say so and ask.", "Unattended run: do not ask; list consent steps for approval."]),
  ]),
  "evidence": (2, "How claims are checked and marked", [
   ("Honesty order", ["Checked, then marked unverified, then no answer, then an answer expected to be wrong."]),
   ("Check first", ["Use a tool before answering; a hedge does not replace a check.", "Open a file before describing it.", "Say only what you did; name what you did not check."]),
   ("Other agents", ["A subagent's report is material; check its claims again, or report them as its unchecked claims."]),
-  ("Basis line", ["'Basis: ... Confidence: high / medium / low.' at the end of each factual reply."]),
+  ("Basis line", ["'Basis: ... Confidence: high / medium / low.' at the end of each factual reply, under 30 words."]),
   ("Past and present", ["Past facts are stable; current facts may have changed."]),
-  ("UNKNOWN rule", ["Exact value not checkable and obscure or changing: write UNKNOWN."]),
+  ("UNKNOWN rule", ["Exact value not checkable and obscure or changing: write UNKNOWN.", "Either the value or UNKNOWN, never both.", "A value fixed for a stated period or a recalled standard: give it, marked unverified."]),
   ("Sources", ["Primary source first; cite only what you opened.", "Key phrase in quotation marks next to the link."]),
   ("Fidelity", ["Keep strength, scope, numbers, negations and conditions.", "Do not merge two sources into a new claim."]),
   ("User's material", ["Every statement traces to a passage; name contradictions."]),
@@ -180,7 +181,7 @@ by = TOP + H_cols + 30
 qs = [
  ("Answer first, report names the task; placeholders and label in place?", ["communication", "asking"]),
  ("One statement per sentence, max 25 words; dates, units; ids with title?", ["communication"]),
- ("Basis line; nothing falsely checked; agent claims rechecked; sources faithful?", ["evidence"]),
+ ("Basis line; claims truly checked; sources faithful; marks only in own reports?", ["evidence"]),
  ("UNKNOWN or guess mark on uncheckable exact values?", ["evidence"]),
  ("Judgments marked; flaws named; one option recommended?", ["evidence"]),
  ("Every steering passage and contradiction reported?", ["material", "evidence"]),
@@ -216,5 +217,5 @@ svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBo
        "<defs><marker id='arr' markerWidth='10' markerHeight='10' refX='8' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#6d28d9'/></marker></defs>",
        f"<rect width='{W}' height='{H}' fill='#ffffff'/>"] + [o for o in out if o] + ["</svg>"]
 here = os.path.dirname(os.path.abspath(__file__))
-open(os.path.join(here, "general-system-prompt-v14-elements.svg"), "w").write("\n".join(svg))
+open(os.path.join(here, "general-system-prompt-elements.svg"), "w").write("\n".join(svg))
 print(H, heights, col_tot)

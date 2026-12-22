@@ -1,7 +1,7 @@
 """Draw the parts of the always-on core of the general system prompt.
 
 Writes general-system-prompt-core-elements.svg next to this script.
-Same style as general-system-prompt-v14-elements-gen.py.
+Same style as general-system-prompt-elements-gen.py.
 """
 import os
 import textwrap
@@ -156,7 +156,7 @@ for j, (a, b) in enumerate(rows):
     text(620, ty + 58 + j * 24, b, 14, "bold", "#111827")
 
 H = ty + th + 50
-text(30, H - 22, "Source: general-system-prompt-core.md (21 December 2026). Diagram drawn 21 December 2026.",
+text(30, H - 22, "Source: general-system-prompt-core.md (21 December 2026). Diagram drawn 22 December 2026.",
      12, "normal", "#6b7280")
 
 svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>",

@@ -23,6 +23,8 @@ Template version 2 is not measurably worse than version 1 on the 7 tests of the 
 
 The same 7 tests S1 to S7 and criteria as for version 1 ([criteria.md](../criteria.md)), built with [build_tasks.py](../build_tasks.py). One fresh agent per test and run, without the general system prompt. Claude Opus 5.5 graded every run. Each test that was not PASS in the first run ran 2 more times.
 
+The report on version 1 is in the [Git history](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/user-template/tests/write-prompt/report.md).
+
 ## Results
 
 PASS of the runs per test. Tests that passed in the first run on both versions are not listed.

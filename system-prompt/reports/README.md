@@ -1,0 +1,24 @@
+# Test reports of the system prompt
+
+This folder holds only the reports on the current versions.
+
+| Folder | What it reports |
+| :- | :- |
+| [v14-3/](v14-3/report.md) | The full prompt, version 14.3: all 66 tests on Opus, Sonnet and Haiku, and the comparison on 10 everyday tasks. |
+| [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
+
+The [comparison with plain Claude](../../comparison/2026-12-22/report.md) of 22 December 2026 covers the prompts and both templates, so it has its own folder.
+
+## Reports on older versions
+
+On 22 December 2026, the reports on superseded versions were removed from this folder. The Git history keeps them. These links open the last state that holds them:
+
+| Report | Result in one line |
+| :- | :- |
+| [v12 and v13](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v12-v13-report.md), [review of v13](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v13-fable-review.md), [tests of the review findings](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v13-finding-tests-grades.md) | v13 passed 44 of 48 tests on Fable 5.2. Of the 15 tests written for the review findings, 13 passed. |
+| [Changes in v14](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v14-changes.md), [grades of v14](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v14-fable-grades.md) | v14 passed 61 of 63 tests on Fable 5.2. |
+| [v14 on four models](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/models/general-system-prompt-v14-models-report.md) | First run, 63 tests: Fable 61, Opus 57, Sonnet 56, Haiku 51. |
+| [Grades of v14.2](https://github.com/rbe/system-prompt/blob/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/general-system-prompt-v14-2-fable-grades.md) | v14.2 passed 56 of 66 tests on Fable 5.2. Five of the misses come from a run without name resolution. |
+| [Rejected variants](https://github.com/rbe/system-prompt/tree/defd463feb48b1dd32ca300062a2b4b9771dd86e/system-prompt/reports/rejected-variants) | A compact version, more XML tags, and one ASD-STE100 rule. Each got worse on at least one test. The folder also holds the first draft of the core. |
+
+The [test set](../tests/general-system-prompt-test-set.md#results-so-far) keeps one line of results for each version.
