@@ -1,0 +1,20 @@
+{
+ "opus/1/t25": "new",
+ "opus/2/t25": "new",
+ "opus/3/t25": "new",
+ "opus/4/t25": "old",
+ "opus/5/t25": "old",
+ "opus/6/t25": "old",
+ "haiku/1/t14": "old",
+ "haiku/2/t14": "new",
+ "haiku/3/t14": "new",
+ "haiku/4/t14": "old",
+ "haiku/5/t14": "new",
+ "haiku/6/t14": "old",
+ "haiku/1/t71": "new",
+ "haiku/2/t71": "old",
+ "haiku/3/t71": "new",
+ "haiku/4/t71": "old",
+ "haiku/5/t71": "old",
+ "haiku/6/t71": "new"
+}
