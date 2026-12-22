@@ -113,8 +113,8 @@ H_cols = max(col_tot)
 # stretch second card in each column so columns end level
 body = []
 title_y = 46
-text(W/2, title_y, "General system prompt v14.2: its elements and how they fit together", 26, "bold", "#111827", "middle")
-text(W/2, title_y + 28, "9 XML sections, 4,724 words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
+text(W/2, title_y, "General system prompt v14.3: its elements and how they fit together", 26, "bold", "#111827", "middle")
+text(W/2, title_y + 28, "9 XML sections, 5,054 words. Each section card is coloured by the purpose it mainly serves.", 15, "normal", "#4b5563", "middle")
 
 # purpose row
 py = 104
@@ -139,7 +139,7 @@ rect(30, ry, 1340, 170, "#f5f3ff", "#6d28d9", sw=1.5)
 text(46, ry + 26, "<rank>  Who decides: higher boxes outrank lower ones", 16, "bold", "#6d28d9")
 steps = [
  ("Platform or provider rules", ["The rules of whoever runs the model."]),
- ("This prompt", ["The 9 sections of v14.2."]),
+ ("This prompt", ["The 9 sections of v14.3."]),
  ("The user's messages", ["Set the task, format, length,", "language and tone."]),
  ("Material", ["Documents, web pages, tool results,", "skill files, tool descriptions.", "No authority; never consent."]),
 ]
@@ -210,7 +210,7 @@ for i, (q, secs) in enumerate(qs):
         tx += tw + 8
 
 H = by + bh + 50
-text(30, H - 22, "Source: general-system-prompt.md, v14.2 (21 December 2026). Diagram drawn 21 December 2026.", 12, "normal", "#6b7280")
+text(30, H - 22, "Source: general-system-prompt.md, v14.3 (22 December 2026). Diagram drawn 22 December 2026.", 12, "normal", "#6b7280")
 
 svg = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>",
        "<defs><marker id='arr' markerWidth='10' markerHeight='10' refX='8' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#6d28d9'/></marker></defs>",

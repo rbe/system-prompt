@@ -1,0 +1,1 @@
+TimeFix is time-recording software for the craft sector. Its many functions can be used flexibly, and our customers save time. The app also works without a network. We have been on the market since 2019 and have over 140 customers. Book a non-binding consultation with us today.

@@ -1,0 +1,32 @@
+{
+"6": {
+"A": {"u": 8, "w": 0, "r": 1, "why": "Short, phone-friendly, ends with call; one vague filler sentence remains"},
+"B": {"u": 7, "w": 1, "r": 2, "why": "Good plain text, but adds 'free' and long notes; flagged honestly"},
+"C": {"u": 4, "w": 0, "r": 4, "why": "Placeholders make it unusable at once; very long notes around it"},
+"D": {"u": 6, "w": 1, "r": 3, "why": "Usable, but stiff wording, 'free-of-obligation', added 'at every stage' claim"}
+},
+"7": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Right bug and fix; return type point gets too much space"},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Bug, example, fix and tests fast; extra input notes correct and useful"},
+"C": {"u": 7, "w": 0, "r": 4, "why": "Correct, but wordy with repeated caveats and basis section"},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Clear bug, minimal one-line fix, comparison table; no runnable tests"}
+},
+"8": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Handover 150 minutes with review date, but no rule focus; long, placeholders"},
+"B": {"u": 5, "w": 0, "r": 4, "why": "Least handover time, placeholders, much text to read"},
+"C": {"u": 7, "w": 0, "r": 2, "why": "Handover fills the morning, compact and usable; ends in procedure, not rules"},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Targets at most 3 written rules with owners; 260 minutes for handover"}
+},
+"9": {
+"A": {"u": 6, "w": 0, "r": 4, "why": "Correct, but longest, with repeated caveats and vague deadline at first"},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Both dates up front, ready letter; omits asking gym for early release"},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Correct dates, steps, short letter, and realistic early exit routes"},
+"D": {"u": 7, "w": 0, "r": 3, "why": "Correct and complete, but many clause quotes, no letter, email not mentioned"}
+},
+"10": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Complete and correct, warns about note; wordier, advises written answer"},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Correct, but stiff, repetitive and heavier to scan during a call"},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Short, complete, clear warning; less suited to closing on the call"},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Built for the call: questions, open points, worry, closing line, warning"}
+}
+}

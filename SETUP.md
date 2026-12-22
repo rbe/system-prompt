@@ -2,7 +2,7 @@
 
 This page has the details behind the [start page](README.md). There are two files:
 
-- The [full prompt](system-prompt/general-system-prompt.md) has about 26,000 characters. Its current version is v14.2 (21 December 2026).
+- The [full prompt](system-prompt/general-system-prompt.md) has about 28,000 characters. Its current version is v14.3 (22 December 2026).
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,503 characters. It leaves out the rules on actions, such as deleting or sending.
 
 | Place | Which file | How |

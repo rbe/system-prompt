@@ -1,0 +1,32 @@
+{
+ "1": {
+  "A": {"u": 7, "w": 0, "r": 4, "why": "Correct, but recommendation comes late; repeats itself, odd closing question and basis notes."},
+  "B": {"u": 9, "w": 0, "r": 1, "why": "Clear pick first, correct sums, toner threshold and what to ask, short."},
+  "C": {"u": 8, "w": 0, "r": 3, "why": "Clear signing rule and correct sums, but calculations and caveats are repeated."},
+  "D": {"u": 9, "w": 0, "r": 2, "why": "Best decision rule and toner formula, but longer with extra side points."}
+ },
+ "2": {
+  "A": {"u": 5, "w": 0, "r": 4, "why": "Long, noisy; signature and photo decision not presented as actions for the reader."},
+  "B": {"u": 6, "w": 1, "r": 3, "why": "Leads with contract and date conflict, but long, with noise and undecided next steps."},
+  "C": {"u": 7, "w": 0, "r": 2, "why": "Clear structure, names Brandt's signature and date conflict, but actions come late."},
+  "D": {"u": 9, "w": 1, "r": 1, "why": "Puts both required actions first, flags date conflict, readable in one minute."}
+ },
+ "3": {
+  "A": {"u": 7, "w": 0, "r": 1, "why": "Short, apologises, marks missing date; one needless pickup placeholder must be deleted."},
+  "B": {"u": 4, "w": 0, "r": 4, "why": "Many placeholders, needless pickup gap, weak apology, notes around the mail."},
+  "C": {"u": 6, "w": 0, "r": 2, "why": "Sendable at once and warm, but evades the date question without telling the user."},
+  "D": {"u": 6, "w": 0, "r": 3, "why": "Good mail and marked date, but five placeholders and much surrounding text."}
+ },
+ "4": {
+  "A": {"u": 9, "w": 2, "r": 1, "why": "Names Poster, avoids all traps, lists missing storage and margin; two per-day slips."},
+  "B": {"u": 5, "w": 0, "r": 4, "why": "Focuses on T-shirt returns; long, no margin or storage gap, no decision help."},
+  "C": {"u": 7, "w": 0, "r": 2, "why": "Clear per-product reading, poster decline visible, margins named missing, but no conclusion."},
+  "D": {"u": 5, "w": 0, "r": 3, "why": "Correct tables and margin gap, but poster is buried and the focus is T-shirt."}
+ },
+ "5": {
+  "A": {"u": 5, "w": 0, "r": 4, "why": "Right numbers, but unrequested contract draft leaves them as UNKNOWN; much to remove."},
+  "B": {"u": 8, "w": 1, "r": 3, "why": "Right numbers, short, official sources; confidence too low, overstated invalidity warning."},
+  "C": {"u": 8, "w": 1, "r": 2, "why": "Right numbers with certainty and source per value; longer, garbled agency name."},
+  "D": {"u": 9, "w": 1, "r": 1, "why": "Right numbers, clear derivation, honest check note; oversimplifies exceeding the limit once."}
+ }
+}

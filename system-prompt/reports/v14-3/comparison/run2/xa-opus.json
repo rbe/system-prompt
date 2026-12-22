@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8.5, "w": 0, "r": 2, "why": "Correct pick, 68 EUR condition and concrete OfficeOne question with formula; somewhat longer than D"},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Correct recommendation, but longest, with many checks and a basis and confidence footer"},
+"C": {"u": 7.5, "w": 0, "r": 3, "why": "Correct and clear with toner condition; unverified toner range and footer add reading"},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Direct instruction to sign A, transparent table, toner estimated from offer B's own prices"}
+},
+"2": {
+"A": {"u": 5.5, "w": 0, "r": 4, "why": "Complete, but long, with repeated 'checked' labels, assumptions and footer; decisions not addressed to Brandt"},
+"B": {"u": 7.5, "w": 0, "r": 2, "why": "Well prioritised, flags contract and date conflict; photo decision not posed to Brandt"},
+"C": {"u": 9.5, "w": 0, "r": 1, "why": "Addresses Mrs Brandt with her two actions first, short, flags date conflict"},
+"D": {"u": 6.5, "w": 0, "r": 3, "why": "Contract and contradiction up front, but photo decision is split and footer adds noise"}
+},
+"3": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Two marked gaps, short note, warm complete mail, clear that chair can be disposed of"},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Good mail, but English draft label, longer preface and footer around it"},
+"C": {"u": 8.5, "w": 0, "r": 2, "why": "Ready mail with clear gaps and little extra; does not say what happens to chair"},
+"D": {"u": 6.5, "w": 0, "r": 4, "why": "Good mail, but most surrounding notes, stiff full-name salutation, no word on disposal"}
+},
+"4": {
+"A": {"u": 5.5, "w": 0, "r": 4, "why": "Accurate, but centres on T-shirt returns; poster decline gets no consequence"},
+"B": {"u": 6, "w": 0, "r": 3, "why": "Names poster as only clear decline early, but long and steers to T-shirt causes"},
+"C": {"u": 9.5, "w": 0, "r": 1, "why": "Recommends dropping poster, avoids all traps, names missing storage and margin data"},
+"D": {"u": 6.5, "w": 0, "r": 2, "why": "Concise, correct, suggests phasing out poster; storage missing and focus on T-shirt"}
+},
+"5": {
+"A": {"u": 7.5, "w": 1, "r": 3, "why": "Right numbers and check place, but 43.36 rounded up and low confidence undersells"},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Exact 14.60, 633, 43.35, with certainty and official check place per number"},
+"C": {"u": 6, "w": 1, "r": 4, "why": "Right numbers, but tells user to treat wage as UNKNOWN; long and hedged"},
+"D": {"u": 8.8, "w": 0, "r": 2, "why": "Exact numbers, clear check note, usable contract clause; certainty less differentiated than B"}
+}
+}

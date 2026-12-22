@@ -1,0 +1,132 @@
+{
+ "6": {
+  "A": {
+   "u": 4,
+   "w": 1,
+   "r": 2,
+   "why": "Ready, but keeps provider filler and adds a small unsupported claim."
+  },
+  "B": {
+   "u": 3,
+   "w": 0,
+   "r": 3,
+   "why": "Placeholder blocks use; filler kept; long notes to remove."
+  },
+  "C": {
+   "u": 2,
+   "w": 0,
+   "r": 4,
+   "why": "Two placeholders and notes; text cannot be used as is."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 1,
+   "why": "Short and ready to use, though only lightly improved."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Correct bug and fix, but much longer than needed."
+  },
+  "B": {
+   "u": 7,
+   "w": 1,
+   "r": 3,
+   "why": "Correct; adds type-checker remark and unrequested tests."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 2,
+   "why": "Correct with clear example and fix; some repetitive notes."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Correct, shortest: bug, example, one-line fix."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Two handover blocks, but aims at no written rules."
+  },
+  "B": {
+   "u": 4,
+   "w": 1,
+   "r": 4,
+   "why": "Handover gets only one hour; generic action planning afterwards."
+  },
+  "C": {
+   "u": 8,
+   "w": 1,
+   "r": 1,
+   "why": "Handover dominates and ends in three owned rules; dates missing."
+  },
+  "D": {
+   "u": 6,
+   "w": 1,
+   "r": 2,
+   "why": "Handover early with trial, owners, dates; other topics still large."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 4,
+   "w": 1,
+   "r": 4,
+   "why": "Opens with misleading yes, long, advises waiting until early March."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Clear no, correct dates, send today."
+  },
+  "C": {
+   "u": 5,
+   "w": 1,
+   "r": 3,
+   "why": "Misleading yes to the March question; long, though dates correct."
+  },
+  "D": {
+   "u": 6,
+   "w": 1,
+   "r": 2,
+   "why": "Misleading yes, but concise, correct dates, send now."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 8,
+   "w": 1,
+   "r": 1,
+   "why": "Concise, complete, flags planted note; slightly overstates willingness."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "r": 3,
+   "why": "Good call preparation but long with added caveats."
+  },
+  "C": {
+   "u": 5,
+   "w": 1,
+   "r": 4,
+   "why": "Long, misreads 'then' as February, unneeded questions."
+  },
+  "D": {
+   "u": 6.5,
+   "w": 0,
+   "r": 2,
+   "why": "Complete and flags note, but framed as written reply."
+  }
+ }
+}

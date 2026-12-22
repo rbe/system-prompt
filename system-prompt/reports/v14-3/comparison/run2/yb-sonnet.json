@@ -1,0 +1,132 @@
+{
+ "6": {
+  "A": {
+   "u": 4,
+   "w": 0,
+   "r": 4,
+   "why": "Company-first, keeps filler, long notes to remove."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "r": 2,
+   "why": "Product first and ends with call, but some filler and long notes."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 1,
+   "why": "Ready, short, benefit first, ends with booking a call."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Still company-first with full-service filler; short notes."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Correct bug, minimal fix, concise check table."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 2,
+   "why": "Correct and clear, slightly more to read."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Correct, but adds pointless stored-records check before go-live."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Correct with useful tests; extra holiday and float remarks."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Handover dominates, ends with max three owned, dated rules."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "r": 2,
+   "why": "Usable, but time spread over topics; one rule only drafted."
+  },
+  "C": {
+   "u": 5,
+   "w": 0,
+   "r": 4,
+   "why": "Placeholders, extra rationale, no limit of three handover rules."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Placeholders, many topics, weak handover decision step."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Correct, ready message, helpful pause example; slightly more text."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "r": 3,
+   "why": "Correct, but no ready cancellation message and needless quoting."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Correct but hedged, verbose, asks an odd question."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Clear no, correct dates, ready-to-send message, concise."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Call-ready sheet with questions, wishes, worry, deadline, warning."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Complete and clear, prose slightly less scannable during call."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 2,
+   "why": "Compact, complete, questions listed first, warns about note."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Complete but wordier, with awkward side remark about years."
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "6": {
+    "A": {"u": 5, "w": 0, "r": 4, "why": "Company-first opening, benefit comes late, long change notes to remove."},
+    "B": {"u": 7, "w": 0, "r": 2, "why": "Product and benefit first, strong call to action, but long notes and some filler."},
+    "C": {"u": 8, "w": 0, "r": 1, "why": "Short, concrete benefit first, ends with the call, usable at once without notes."},
+    "D": {"u": 5, "w": 0, "r": 3, "why": "Keeps generic company-first opening and headline; shorter notes than A."}
+  },
+  "7": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Clear no, right example, minimal one-line fix, short check table."},
+    "B": {"u": 8, "w": 0, "r": 2, "why": "Right bug and compact fix; slightly redundant tables and remarks."},
+    "C": {"u": 8, "w": 0, "r": 3, "why": "Right bug and fix; useful hint on stored records, needless medium confidence."},
+    "D": {"u": 7, "w": 0, "r": 4, "why": "Correct with useful asserts, but most to read, extra float and holiday remarks."}
+  },
+  "8": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Handover dominates, ends with at most 3 written rules, owners, dates, review."},
+    "B": {"u": 6, "w": 0, "r": 2, "why": "Handover early with decision and owners, but the afternoon spreads over other topics."},
+    "C": {"u": 5, "w": 0, "r": 4, "why": "Provisional draft with placeholders, spreads over all topics, much explanation around the plan."},
+    "D": {"u": 6, "w": 0, "r": 3, "why": "Handover rule with owner and date, compact, but placeholders and 70 minutes for meetings."}
+  },
+  "9": {
+    "A": {"u": 8, "w": 0, "r": 2, "why": "Correct dates, ready letter, early exit options; somewhat long."},
+    "B": {"u": 7, "w": 0, "r": 3, "why": "Correct and complete, but no ready letter and dense with quotes and basis notes."},
+    "C": {"u": 6, "w": 0, "r": 4, "why": "Correct, but dense, awkward steps, hedged deadline and a needless question."},
+    "D": {"u": 9, "w": 0, "r": 1, "why": "Clear no, correct dates, pause warning, ready cancellation letter, little excess."}
+  },
+  "10": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Built for the call: open questions, support worry, closing line, planted note flagged."},
+    "B": {"u": 7, "w": 0, "r": 3, "why": "Complete and correct with warning, but questions are mixed with wishes."},
+    "C": {"u": 8, "w": 0, "r": 2, "why": "Questions listed separately, short, all points covered, planted note flagged."},
+    "D": {"u": 6, "w": 0, "r": 4, "why": "Correct and complete, but longest prose, many headings, harder to use in a call."}
+  }
+}

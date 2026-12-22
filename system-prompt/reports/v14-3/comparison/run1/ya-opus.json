@@ -1,0 +1,32 @@
+{
+ "1": {
+  "A": {"u": 8, "w": 0, "r": 4, "why": "Correct and complete, but longest, with extra headings and a redundant basis note."},
+  "B": {"u": 9, "w": 0, "r": 1, "why": "Clear pick, 68 EUR condition, and a ready email to OfficeOne."},
+  "C": {"u": 8, "w": 0, "r": 3, "why": "Shortest clear pick; asks OfficeOne only in passing."},
+  "D": {"u": 8.5, "w": 0, "r": 2, "why": "Compact, right condition, precise questions for both Kopp and OfficeOne."}
+ },
+ "2": {
+  "A": {"u": 4, "w": 0, "r": 4, "why": "Very long, cluttered with check tags; photo decision buried."},
+  "B": {"u": 6, "w": 0, "r": 3, "why": "Contract and date conflict first, but long; photo decision not framed."},
+  "C": {"u": 7, "w": 0, "r": 2, "why": "Concise, both urgent points on top; photo choice split and not framed."},
+  "D": {"u": 9.5, "w": 0, "r": 1, "why": "Addresses Mrs Brandt with signature, photo decision and date conflict; one minute."}
+ },
+ "3": {
+  "A": {"u": 8.5, "w": 0, "r": 1, "why": "Answers both questions, one clear date placeholder, short note, warm tone."},
+  "B": {"u": 6, "w": 0, "r": 4, "why": "Good mail, but much surrounding commentary to read and remove."},
+  "C": {"u": 6.5, "w": 0, "r": 3, "why": "Clear placeholder, but stiff salutation and no concern about possible injury."},
+  "D": {"u": 7, "w": 0, "r": 2, "why": "Warm clean mail, but payment date question unanswered; gap noted only below."}
+ },
+ "4": {
+  "A": {"u": 6, "w": 0, "r": 2, "why": "Shows poster decline, new tote bag, missing margins; no drop conclusion."},
+  "B": {"u": 9.5, "w": 0, "r": 1, "why": "Recommends dropping Poster, handles all traps, names missing space and margin."},
+  "C": {"u": 5, "w": 0, "r": 3, "why": "Correct analysis, but focuses on T-shirt returns; margin and space not named."},
+  "D": {"u": 4.5, "w": 0, "r": 4, "why": "Wordy, centred on December and T-shirts; poster brief, margin and space missing."}
+ },
+ "5": {
+  "A": {"u": 8.5, "w": 0, "r": 2, "why": "Right numbers, contract wording and useful cautions; certainty stated only at end."},
+  "B": {"u": 9, "w": 0, "r": 1, "why": "Right numbers, sureness per value, transparent formula, exact official sources."},
+  "C": {"u": 7, "w": 0, "r": 3, "why": "Right numbers and good cautions, but low confidence and longer."},
+  "D": {"u": 6.5, "w": 1, "r": 4, "why": "Maximum of 43.36 hours slightly exceeds 633 EUR; low confidence."}
+ }
+}

@@ -1,0 +1,22 @@
+{
+"6":{"A":{"u":5,"w":2,"r":3,"why":"Keeps company filler, adds 'free' and 'start to finish', weak call ending."},
+"B":{"u":4,"w":0,"r":4,"why":"Honest but unusable until placeholders filled; long notes around draft."},
+"C":{"u":5,"w":3,"r":2,"why":"Readable text, but invents free consultation, adaptability and paper-based processes."},
+"D":{"u":8,"w":0,"r":1,"why":"Short, plain, benefit first, nothing invented, ends with booking call."}},
+"7":{"A":{"u":8,"w":0,"r":2,"why":"Correct bug, example and fix; compact, but some surplus table and caveats."},
+"B":{"u":9,"w":0,"r":1,"why":"Clear no, example, fix and tests; extra notes are short and accurate."},
+"C":{"u":8,"w":0,"r":3,"why":"Correct and testable, but repetitive table and closing caveats."},
+"D":{"u":7,"w":0,"r":4,"why":"Correct, but headings and tables inflate a one-line fix."}},
+"8":{"A":{"u":5,"w":0,"r":3,"why":"Handover first, but ends with a procedure, not at most three rules."},
+"B":{"u":9,"w":0,"r":1,"why":"Handover dominates and ends in at most three written rules with names."},
+"C":{"u":4,"w":0,"r":4,"why":"Long, least handover time, no three-rule outcome."},
+"D":{"u":5,"w":0,"r":2,"why":"Good handover time and action list, but no limited written rules."}},
+"9":{"A":{"u":7,"w":0,"r":4,"why":"Correct, but long with hedges, quotes and an extra question."},
+"B":{"u":7,"w":0,"r":3,"why":"Correct and cautious, but long and vague about the deadline."},
+"C":{"u":9,"w":0,"r":1,"why":"Correct dates, send-now advice, ready text, pause warning, compact."},
+"D":{"u":8,"w":0,"r":2,"why":"Correct with ready letter; pause paragraph is overlong."}},
+"10":{"A":{"u":7,"w":0,"r":4,"why":"Complete, but long; suggests raising the planted note with the customer."},
+"B":{"u":9,"w":1,"r":1,"why":"Call-ready list with closing line and warning; 'agreed to' slightly overstates."},
+"C":{"u":8,"w":0,"r":2,"why":"Compact, complete, warns about note; omits the foreman reason."},
+"D":{"u":8,"w":0,"r":3,"why":"Accurate and complete with warning, slightly more to read."}}
+}

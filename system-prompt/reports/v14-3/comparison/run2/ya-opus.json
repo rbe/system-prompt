@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct, clear condition for C and good questions; somewhat more side information than needed."},
+"B": {"u": 8.5, "w": 0, "r": 2, "why": "Shortest correct answer with 68 EUR threshold; fewer questions for OfficeOne."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Correct recommendation plus ready-to-send OfficeOne email covering toner, yields and price rises."},
+"D": {"u": 7.5, "w": 0, "r": 4, "why": "Correct and thorough, but longest, with headings and repeated caveats."}
+},
+"2": {
+"A": {"u": 9.5, "w": 0, "r": 1, "why": "Addresses Mrs Brandt directly: sign, decide photos, date conflict; noise kept short."},
+"B": {"u": 7, "w": 0, "r": 2, "why": "Contract and date conflict lead; photo decision is split and not framed as decision."},
+"C": {"u": 6, "w": 0, "r": 3, "why": "Key points present, but wordier, with photo choice buried and process remarks."},
+"D": {"u": 3, "w": 0, "r": 4, "why": "Repeated check tags and length make it unusable for a one-minute reader."}
+},
+"3": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Answers both questions, clear date placeholder, empathetic, very little to remove."},
+"B": {"u": 7.5, "w": 0, "r": 2, "why": "Clean mail, but the payment date question stays unanswered inside it; gap noted below."},
+"C": {"u": 7, "w": 0, "r": 3, "why": "Good mail with placeholder, but much surrounding commentary to read and remove."},
+"D": {"u": 6, "w": 0, "r": 4, "why": "Stiff salutation and awkward injury sentence, plus surrounding commentary to remove."}
+},
+"4": {
+"A": {"u": 5, "w": 0, "r": 4, "why": "Focuses on T-shirt returns, softens Poster decline, never names margin or storage space."},
+"B": {"u": 9.5, "w": 0, "r": 1, "why": "Recommends dropping Poster, explains all traps, names missing storage and margin data."},
+"C": {"u": 6.5, "w": 0, "r": 2, "why": "Clearly calls Posters the weak product, but long and omits margin and storage."},
+"D": {"u": 6, "w": 0, "r": 3, "why": "Compact, notes Poster decline and missing margins, but centres on T-shirts."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Correct figures, exact 43.35 hours, calibrated certainty, formula and precise official sources."},
+"B": {"u": 6.5, "w": 0, "r": 4, "why": "Correct numbers, but low confidence, long, and repeated unverified notes."},
+"C": {"u": 8.5, "w": 0, "r": 2, "why": "Correct, direct, with usable contract wording and one official place to check."},
+"D": {"u": 7, "w": 0, "r": 3, "why": "Correct and fairly short, but low confidence leaves the user unsure."}
+}
+}

@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Firm pick of A, correct figures, 68 EUR toner condition, short checklist before signing."},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Correct and conditional, useful questions, but closing basis and confidence lines add clutter."},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Correct, clear rule for tomorrow and toner formula; slightly more to read."},
+"D": {"u": 7, "w": 0, "r": 4, "why": "Correct and thorough, but longest, with caveats and basis notes to wade through."}
+},
+"2": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Puts Mrs Brandt's signature and photo decision first; flags date conflict; very short."},
+"B": {"u": 6, "w": 0, "r": 3, "why": "Contract and date conflict covered, but photo decision scattered and much meta text."},
+"C": {"u": 7, "w": 0, "r": 2, "why": "Clear priorities, contract and date conflict on top; photo decision not addressed to reader."},
+"D": {"u": 5, "w": 0, "r": 4, "why": "Content right, but repeated checked labels, assumptions and basis notes slow a one-minute reader."}
+},
+"3": {
+"A": {"u": 9, "w": 0, "r": 2, "why": "Warm, marks missing date, almost ready; leaves open what happens to the chair."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Good mail, but English draft label, long notes and footer around it."},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Apology comes late, stiff full-name greeting, much meta text around the mail."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "One short note, two placeholders, warm complete mail that also settles disposal."}
+},
+"4": {
+"A": {"u": 5, "w": 0, "r": 4, "why": "Accurate but long; steers to T-shirt returns, Poster decline secondary, no drop suggestion."},
+"B": {"u": 5, "w": 0, "r": 3, "why": "Accurate, Poster decline visible, but the advice concerns only T-shirt returns."},
+"C": {"u": 6, "w": 0, "r": 2, "why": "Concise, handles traps, suggests refreshing or phasing out Poster; no margin or storage."},
+"D": {"u": 10, "w": 0, "r": 1, "why": "Answers the actual decision: drop Poster, rules out others, names missing storage and margin data."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Right numbers, certainty and official check page per number, practical 43-hour advice."},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Right numbers, but calls wage field UNKNOWN; long and heavily hedged."},
+"C": {"u": 7, "w": 0, "r": 3, "why": "Right numbers, check place given, but low confidence and less contract help."},
+"D": {"u": 9, "w": 0, "r": 2, "why": "Right numbers up front, official check, on-call warning and contract clause; certainty less detailed."}
+}
+}

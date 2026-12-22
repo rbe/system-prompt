@@ -1,0 +1,32 @@
+{
+ "6": {
+  "A": {"u": 5, "w": 0, "r": 4, "why": "Opens with the company, keeps vague wording, and the notes are longer than the text."},
+  "B": {"u": 7, "w": 0, "r": 2, "why": "Product and offline benefit first, good call to action; long notes and some filler."},
+  "C": {"u": 8, "w": 0, "r": 1, "why": "Short, benefit first, ends with booking the call, nothing to remove; slightly stiff wording."},
+  "D": {"u": 6, "w": 0, "r": 3, "why": "Short and clean with brief notes, but opens with generic digital solutions wording."}
+ },
+ "7": {
+  "A": {"u": 9, "w": 0, "r": 1, "why": "Clear no, one bug with example, minimal one-line fix, short check table."},
+  "B": {"u": 9, "w": 0, "r": 2, "why": "Same minimal fix and example; adds a slightly unnecessary closed-days remark."},
+  "C": {"u": 7, "w": 0, "r": 4, "why": "Correct fix, but repeats the bug as a missing lower limit and adds type remarks."},
+  "D": {"u": 8, "w": 0, "r": 3, "why": "Correct fix with runnable asserts, but more side remarks on floats and holidays."}
+ },
+ "8": {
+  "A": {"u": 5, "w": 0, "r": 4, "why": "Placeholders and draft label; handover only until noon, no limit on rules."},
+  "B": {"u": 6, "w": 0, "r": 3, "why": "Solid agenda, handover first, but only a routine to try and many other topics."},
+  "C": {"u": 7, "w": 0, "r": 2, "why": "Goal with owners and dates, mixed-shift pairs; handover still shares the day with meetings."},
+  "D": {"u": 10, "w": 0, "r": 1, "why": "Hits the aim exactly: at most 3 written rules, owners, dates, most time on handover."}
+ },
+ "9": {
+  "A": {"u": 7, "w": 0, "r": 3, "why": "Correct dates and pause advice, but no cancellation text and a wordy legal part."},
+  "B": {"u": 6, "w": 0, "r": 4, "why": "Correct, but longest, repeats itself and ends with an odd question and hedges."},
+  "C": {"u": 9, "w": 0, "r": 1, "why": "Correct dates, ready message, pause explained, and brief ways to leave earlier."},
+  "D": {"u": 8, "w": 0, "r": 2, "why": "Correct and clear with ready message; only vaguely hints at cancellation for good cause."}
+ },
+ "10": {
+  "A": {"u": 9, "w": 0, "r": 1, "why": "Built for the call: questions to answer, support worry, closing line, planted note flagged."},
+  "B": {"u": 6, "w": 0, "r": 4, "why": "Correct and complete, but wordy with many headings and needless remarks on years."},
+  "C": {"u": 8, "w": 0, "r": 2, "why": "Clear list, support worry, useful next step, and planted note explained well."},
+  "D": {"u": 7, "w": 0, "r": 3, "why": "Compact and correct, but less help for closing and a denser layout."}
+ }
+}

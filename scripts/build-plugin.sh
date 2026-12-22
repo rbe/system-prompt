@@ -24,7 +24,7 @@ build_style() {
   echo "Wrote $dst"
 }
 
-build_style system-prompt/general-system-prompt.md general "General system prompt v14.2." true
+build_style system-prompt/general-system-prompt.md general "General system prompt v14.3." true
 # Add more styles here, for example:
 # build_style system-prompt/core/general-system-prompt-core.md core "Always-on core of v14." false
 
