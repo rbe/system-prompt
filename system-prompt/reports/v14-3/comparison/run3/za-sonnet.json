@@ -1,0 +1,22 @@
+{
+"1":{"A":{"u":7.5,"w":0,"r":3,"why":"Correct, clear recommendation, but long with redundant question and basis text."},
+"B":{"u":9,"w":0,"r":1,"why":"Short, correct, one recommendation with toner condition and what to ask."},
+"C":{"u":8,"w":0,"r":2,"why":"Correct and decisive with written-toner condition; some repetition."},
+"D":{"u":7.5,"w":1,"r":4,"why":"Useful toner formula, but longer and wrong B-versus-A break-even claim."}},
+"2":{"A":{"u":5.5,"w":0,"r":4,"why":"Too long for one minute; director's actions and photo decision buried."},
+"B":{"u":6,"w":1,"r":3,"why":"Flags conflict, but long, no director action list, muddies Olga's proposal."},
+"C":{"u":7,"w":0,"r":2,"why":"Compact, lists signature and conflict, but photo decision not put to director."},
+"D":{"u":9,"w":1,"r":1,"why":"Director's two actions first and short; invents decision date of 7 January."}},
+"3":{"A":{"u":6.5,"w":0,"r":2,"why":"Marks date gap cleanly, but adds needless pickup placeholder to remove."},
+"B":{"u":3.5,"w":0,"r":4,"why":"Many placeholders and notes to remove; weak apology for the danger."},
+"C":{"u":7,"w":0,"r":1,"why":"Sendable at once and invents no term, but never flags missing date."},
+"D":{"u":5,"w":0,"r":3,"why":"Good letter, but surrounding notes and many placeholders cost much effort."}},
+"4":{"A":{"u":7.5,"w":2,"r":1,"why":"Recommends Poster and names storage data, despite wrong per-day claims."},
+"B":{"u":4.5,"w":0,"r":4,"why":"Accurate, but focuses on T-shirt; no drop conclusion or storage data."},
+"C":{"u":5,"w":0,"r":2,"why":"Accurate and compact, but doubts Poster decline and misses storage."},
+"D":{"u":4.8,"w":0,"r":3,"why":"Accurate, shows Poster fall, but steers to T-shirt returns only."}},
+"5":{"A":{"u":5.5,"w":0,"r":4,"why":"Right values, but unrequested draft with UNKNOWN blanks confuses."},
+"B":{"u":7,"w":1,"r":3,"why":"Right numbers and sources, but low confidence and overstated invalidity warning."},
+"C":{"u":8.5,"w":1,"r":1,"why":"Right numbers, graded certainty, official places; garbles Minijob-Zentrale's operator name."},
+"D":{"u":8.3,"w":1,"r":2,"why":"Clear and correct with check points; states rate flatly, overstates limit breach."}}
+}

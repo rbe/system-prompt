@@ -22,3 +22,9 @@ Round 2 tests one changed text (v14.3b) with two added sentences: the quoted pas
 ## Result of round 2 (written before the extra runs)
 
 v14.3b passes 23 of 24, v14.2 19 of 24. Test 25 on Opus: 2 of 3 against 3 of 3. By the rule, condition 2 fails, so adoption is the owner's decision. The text stays as it is. For that decision, and outside the rule: the other 36 cells get one run each, and test 25 on Opus gets 5 more runs per version. The 5 extra runs do not change the result above.
+
+## Round 3 (written before its first run)
+
+The owner chose to test all 66 tests first. The other 44 tests run once on the final text, on Opus and Sonnet. Each non-PASS cell gets 2 more runs on v14.3 and 3 runs on v14.2, graded together without the version name. Because 3 runs proved too noisy for test 25, a cell with fewer passes on v14.3 gets 5 more runs per version, and both results are reported. The text does not change.
+
+Added at 13:42 UTC, before the first Haiku run: the owner asked to always test on Haiku too. Haiku runs all 66 tests on v14.3 and the 10-task comparison (plain, v14.2, v14.3, short template), with the same rule: rank better than v14.2 by at least 0.5, and no test worse.

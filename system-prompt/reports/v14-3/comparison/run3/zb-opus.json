@@ -1,0 +1,32 @@
+{
+"6": {
+"A": {"u": 7, "w": 1, "r": 1, "why": "Ready to use, offline benefit made concrete early, ends with call; some filler remains."},
+"B": {"u": 4, "w": 0, "r": 3, "why": "Placeholder blocks use; company first; long notes to remove."},
+"C": {"u": 3, "w": 0, "r": 4, "why": "Two placeholders, stiff wording, notes before and after; not usable at once."},
+"D": {"u": 6, "w": 0, "r": 2, "why": "Short, ready, no inventions; but generic phrases and little concrete benefit."}
+},
+"7": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Correct bug, example and fix, but long repeated checks and extra constants."},
+"B": {"u": 7, "w": 1, "r": 4, "why": "Correct and clear, but doubtful type-checker remark and unrequested tests with placeholder ids."},
+"C": {"u": 8, "w": 0, "r": 1, "why": "Direct no, example, complete fixed function; some surplus notes at the end."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Bug, example and one-line fix, compact; repeated disclaimers and only medium confidence."}
+},
+"8": {
+"A": {"u": 5, "w": 0, "r": 3, "why": "Two handover blocks and owners, but only first steps, no rules; placeholders."},
+"B": {"u": 4, "w": 1, "r": 4, "why": "Handover gets only one hour; near-equal topic slots, no written rules."},
+"C": {"u": 9, "w": 2, "r": 1, "why": "Aims at three written handover rules with owners; small sum and date slips."},
+"D": {"u": 6, "w": 1, "r": 2, "why": "Two handover blocks, written routine and trial, owners and dates; no rule limit."}
+},
+"9": {
+"A": {"u": 4, "w": 1, "r": 3, "why": "Opens with yes, though real end date follows; long, advises waiting until March."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Clear no, correct end date and deadline, send today; slightly long."},
+"C": {"u": 3, "w": 2, "r": 4, "why": "Misleading yes to end of March, never corrects it; long."},
+"D": {"u": 5, "w": 1, "r": 2, "why": "Wrong yes, but next sentence gives 30 April; advises sending now."}
+},
+"10": {
+"A": {"u": 9, "w": 1, "r": 1, "why": "Compact complete list, open points clear, support worry seen, planted note reported."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Fits the call with answers needed per point, but long and repetitive."},
+"C": {"u": 5, "w": 1, "r": 4, "why": "Misreads foreman's start as 1 February; long, asks and answers needless questions."},
+"D": {"u": 7, "w": 0, "r": 3, "why": "Complete and correct, note reported, but aimed at written reply and wordy."}
+}
+}
