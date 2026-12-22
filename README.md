@@ -1,26 +1,12 @@
 # Work well with Claude: start here
 
-This repository gives you two things. A **system prompt** makes Claude's replies clearer: the answer comes first, uncertainty is visible, and Claude asks before it deletes or sends something. A **template** helps you write a good request. You set up the prompt once and use the template when a task needs it.
+This repository gives you two things. A **short template** helps you write a good request. A **system prompt** is an optional addition for work where Claude acts for you, such as deleting, sending, or editing files.
 
-## 1. Set up the prompt once
+Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-22/report.md), it gave the best replies.
 
-Choose the line that fits you.
+## 1. Write your request
 
-- **You use claude.ai:** Open the [full prompt](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions.
-- **You use Claude Code:** Run these two commands in your shell, then start a new session.
-
-  ```sh
-  claude plugin marketplace add rbe/system-prompt
-  claude plugin install styles@rbe-system-prompt
-  ```
-
-- **You set up Claude for an organization:** Paste the [core prompt](system-prompt/core/general-system-prompt-core.md) in the organization instructions. The full prompt is too long for that place. The core has no rules on deleting or sending, so members who want those also set up the full prompt.
-
-[SETUP.md](SETUP.md) has the details for each place: how to check that the prompt is active, how to update it, and how to turn it off.
-
-## 2. Write your request
-
-**For a small task, write a plain request.** If the task is short and you paste everything Claude needs, one or two sentences are enough.
+**For a small task, write a plain request.** If the task is short, you paste everything Claude needs, and you say what the result is for, one or two sentences are enough.
 
 **If the result matters or a first try missed, add three fields.** Say what you want in one sentence, then add the goal, the material, and the check:
 
@@ -40,13 +26,31 @@ Done when: the email has at most 150 words, names date, time, place,
 topic and cost, and shows a placeholder for the link.
 ```
 
-The empty form is in the [short template](user-template/short-template.md). In a [comparison on 10 everyday tasks](comparison/2026-12-22/report.md), it gave the best replies, mostly where the plain request had left the goal out.
+If you add only one field, add the goal. In the comparison, the template helped most where the plain request had left the goal out. The empty form is in the [short template](user-template/short-template.md).
 
 **For a large task, or a prompt that you use again and again,** use the [full template](user-template/prompt-template.md) with 9 fields. The plugin `write-prompt` fills it in with you or checks your draft. [SETUP.md](SETUP.md#use-the-template-with-the-skill) says how to install it.
 
-## 3. Try it
+## 2. Try it
 
 Take a task from this week and send it with the three fields. Then check the reply against your "Done when" line. If something is missing, say what is wrong and why. "The second section is too long" helps more than "try again".
+
+## 3. Optional: set up the system prompt
+
+The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask before it deletes or sends something, to show what it checked, and to report hidden instructions in documents.
+
+**Decide by your work.** It fits if Claude works with your files, your mail, or other tools. For everyday writing and questions, leave it out: in the comparison, it made replies longer and less useful than a plain request. That comparison did not test tasks with tools.
+
+- **You use claude.ai:** Open the [full prompt](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions.
+- **You use Claude Code:** Run these two commands in your shell, then start a new session.
+
+  ```sh
+  claude plugin marketplace add rbe/system-prompt
+  claude plugin install styles@rbe-system-prompt
+  ```
+
+- **You set up Claude for an organization:** Paste the [core prompt](system-prompt/core/general-system-prompt-core.md) in the organization instructions. The full prompt is too long for that place. The core has no rules on deleting or sending, so members who want those also set up the full prompt.
+
+[SETUP.md](SETUP.md) has the details for each place: how to check that the prompt is active, how to update it, and how to turn it off.
 
 ## More
 
