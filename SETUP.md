@@ -1,0 +1,70 @@
+# Set up the prompt: all places and details
+
+This page has the details behind the [start page](README.md). There are two files:
+
+- The [full prompt](system-prompt/general-system-prompt.md) has about 26,000 characters. Its current version is v14.2 (21 December 2026).
+- The [core prompt](system-prompt/core/general-system-prompt-core.md) has 2,503 characters. It leaves out the rules on actions, such as deleting or sending.
+
+| Place | Which file | How |
+| :- | :- | :- |
+| claude.ai, for yourself | Full prompt | [Paste it once](#claudeai-chat-paste-the-prompt-once) |
+| Claude Code, for yourself | Full prompt | [Install the plugin](#claude-code-install-the-plugin) |
+| claude.ai, for an organization | Core prompt | [Paste it in the organization instructions](#organization-instructions-paste-the-always-on-core) |
+| Claude Code, for all users on a machine | Either one | [Use the managed CLAUDE.md](#claude-code-for-all-users-on-a-machine) |
+| Claude API | Full prompt | [Send it as `system`](#claude-api) |
+
+## Claude Code: install the plugin
+
+This repository is a plugin marketplace with two plugins. The plugin `styles` contains the prompt as the output style `general`. In Claude Code its full name is `styles:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+
+Run these two commands in your shell:
+
+```sh
+claude plugin marketplace add rbe/system-prompt
+claude plugin install styles@rbe-system-prompt
+```
+
+If you add the marketplace on claude.ai under Customize > Plugins, the plugin also reaches Claude Code on your machine.
+
+To get a new version of the prompt, run `claude plugin marketplace update rbe-system-prompt`.
+
+If you installed the plugin under its old name `general-system-prompt`, remove it with `claude plugin uninstall general-system-prompt@rbe-system-prompt` and install `styles` as above.
+
+To check that the style is active:
+
+1. Run `claude plugin list` in your shell. The list must show `styles@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
+2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one, `styles:general`.
+3. Or run `/output-style` with no argument. This command needs Claude Code v2.1.269 or later; run `claude --version` to see your version and `claude update` to update. In older versions, use `/config`.
+
+In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
+
+To stop using the prompt, run `claude plugin disable styles@rbe-system-prompt`.
+
+## claude.ai chat: paste the prompt once
+
+claude.ai chat does not load output styles from plugins. Only the personal instructions apply to every chat. Open [system-prompt/general-system-prompt.md](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions. The [support article](https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features) names no character limit for them.
+
+The prompt handles this case itself. Its section `<rank>` says how it ranks when it arrives as user preferences and not as a system prompt.
+
+## Organization instructions: paste the always-on core
+
+An Owner or Primary Owner on a Team or Enterprise plan pastes the core prompt in Organization settings > Organization and access > Organization instructions. The limit is 3,000 characters, so the full prompt does not fit there. These instructions apply in chat, Cowork, and Claude Code. They take precedence over personal instructions, and a change can take up to an hour to apply. Source: [Set organization instructions](https://support.claude.com/en/articles/14546867-set-organization-instructions).
+
+For this place, use the core in [system-prompt/core/general-system-prompt-core.md](system-prompt/core/general-system-prompt-core.md). It has 452 words and 2,503 characters. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending, because these depend on the user. Members who need those rules install the full prompt as well.
+
+The diagram [system-prompt/diagrams/general-system-prompt-core-elements.png](system-prompt/diagrams/general-system-prompt-core-elements.png) shows the core's parts and what it leaves out. The report [system-prompt/reports/core/general-system-prompt-core-report.md](system-prompt/reports/core/general-system-prompt-core-report.md) describes how the core was built and tested.
+
+## Claude API
+
+Send the content of [system-prompt/general-system-prompt.md](system-prompt/general-system-prompt.md) as the `system` parameter.
+
+## Claude Code: for all users on a machine
+
+An administrator puts the text in the managed CLAUDE.md and distributes it, for example with MDM or Ansible. The file is `/Library/Application Support/ClaudeCode/CLAUDE.md` on macOS, `/etc/claude-code/CLAUDE.md` on Linux and WSL, and `C:\Program Files\ClaudeCode\CLAUDE.md` on Windows. The `claudeMd` key in `managed-settings.json` has the same effect. Users cannot exclude this file with `claudeMdExcludes`. Source: [How Claude remembers your project](https://code.claude.com/docs/en/memory).
+
+## Use the template with the skill
+
+The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `styles`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+
+- **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
+- **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.
