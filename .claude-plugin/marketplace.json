@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "rbe-styles",
+      "name": "clear-and-careful",
       "source": "./plugins/styles",
-      "description": "Output styles from the general system prompt. The style rbe-styles:general applies in every Claude Code session"
+      "description": "Output styles from the general system prompt. The style clear-and-careful:general applies in every Claude Code session"
     },
     {
       "name": "write-prompt",
@@ -18,6 +18,6 @@
   ],
   "renames": {
     "general-system-prompt": "styles",
-    "styles": "rbe-styles"
+    "styles": "clear-and-careful"
   }
 }

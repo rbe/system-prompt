@@ -69,10 +69,10 @@ GitHub Actions runs `scripts/update.py` on every pull request. The check fails i
 ### Add an output style
 
 1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
-2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `rbe-styles:<name>`.
+2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `clear-and-careful:<name>`.
 3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py`, and commit.
 
-The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style rbe-styles:<name>`, or put the new style in its own plugin.
+The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style clear-and-careful:<name>`, or put the new style in its own plugin.
 
 ### Rename a plugin
 
@@ -80,7 +80,7 @@ The style `general` sets `force-for-plugin: true`. A forced style overrides the 
 2. Add a line `"<old name>": "<new name>"` to `renames` in `.claude-plugin/marketplace.json`. Claude Code then moves existing installs to the new name. Keep the old lines, because Claude Code follows the chain from the oldest name.
 3. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
 
-The folder `plugins/styles/` kept its name when the plugin became `rbe-styles`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
+The folder `plugins/styles/` kept its name when the plugin became `clear-and-careful`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
 
 ## The user prompt template
 
@@ -134,7 +134,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `rbe-styles` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
+| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
