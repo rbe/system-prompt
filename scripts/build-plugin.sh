@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the output styles of the plugin "styles" from their prompt files,
+# Builds the output styles of the plugin "rbe-styles" from their prompt files,
 # writes the one version into the other components, and copies
 # user-template/prompt-template.md into the plugin write-prompt.
 # scripts/update.py runs this script. Run update.py after a change, not this script alone.
@@ -23,7 +23,7 @@ stamp user-template/short-template.md "s/^Version [0-9.]*\.\$/Version $version./
 
 # build_style <source file> <style name> <description> <force: true|false>
 # Writes plugins/styles/output-styles/<style name>.md. In Claude Code the style
-# appears as styles:<style name>. Only one style may set force to true, because
+# appears as rbe-styles:<style name>. Only one style may set force to true, because
 # a forced style overrides the user's choice and blocks the other styles.
 build_style() {
   dst="$root/plugins/styles/output-styles/$2.md"

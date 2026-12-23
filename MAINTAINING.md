@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.3.2<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.3.3<!-- /gen -->.
 
 ## The system prompt
 
@@ -69,10 +69,18 @@ GitHub Actions runs `scripts/update.py` on every pull request. The check fails i
 ### Add an output style
 
 1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
-2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `styles:<name>`.
+2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `rbe-styles:<name>`.
 3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py`, and commit.
 
-The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style styles:<name>`, or put the new style in its own plugin.
+The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style rbe-styles:<name>`, or put the new style in its own plugin.
+
+### Rename a plugin
+
+1. Change `name` in the plugin's `plugin.json` and in its entry in `.claude-plugin/marketplace.json`. The two names must be the same.
+2. Add a line `"<old name>": "<new name>"` to `renames` in `.claude-plugin/marketplace.json`. Claude Code then moves existing installs to the new name. Keep the old lines, because Claude Code follows the chain from the oldest name.
+3. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
+
+The folder `plugins/styles/` kept its name when the plugin became `rbe-styles`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
 
 ## The user prompt template
 
@@ -126,7 +134,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
+| `plugins/styles/` | The plugin `rbe-styles` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |

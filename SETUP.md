@@ -1,6 +1,6 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.2<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.3<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
 - The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
@@ -15,30 +15,35 @@ This page has the details behind the [start page](README.md). For everyday writi
 
 ## Claude Code: install the plugin
 
-This repository is a plugin marketplace with two plugins. The plugin `styles` contains the prompt as the output style `general`. In Claude Code its full name is `styles:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+This repository is a plugin marketplace with two plugins. The plugin `rbe-styles` contains the prompt as the output style `general`. In Claude Code its full name is `rbe-styles:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
 
 Run these two commands in your shell:
 
 ```sh
 claude plugin marketplace add rbe/system-prompt
-claude plugin install styles@rbe-system-prompt
+claude plugin install rbe-styles@rbe-system-prompt
 ```
 
-If you add the marketplace on claude.ai under Customize > Plugins, the plugin also reaches Claude Code on your machine.
+Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"rbe-styles@synced" from claude.ai not loaded`. The prompt still applies. To remove the message, uninstall one copy:
+
+- Keep the claude.ai copy: run `claude plugin uninstall rbe-styles@rbe-system-prompt`.
+- Keep the installed copy: run `claude plugin disable rbe-styles@synced`. Cloud sessions still use the claude.ai copy.
+
+Source: [Name conflicts](https://code.claude.com/docs/en/plugins/loading#name-conflicts).
 
 To get a new version of the prompt, run `claude plugin marketplace update rbe-system-prompt`.
 
-If you installed the plugin under its old name `general-system-prompt`, remove it with `claude plugin uninstall general-system-prompt@rbe-system-prompt` and install `styles` as above.
+If you installed the plugin under an old name, `styles` or `general-system-prompt`, run `claude plugin marketplace update rbe-system-prompt` and then `claude plugin list`. Claude Code moves the install to `rbe-styles`. If the list still shows the old name, run `claude plugin list` again.
 
 To check that the style is active:
 
-1. Run `claude plugin list` in your shell. The list must show `styles@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
-2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one, `styles:general`.
+1. Run `claude plugin list` in your shell. The list must show `rbe-styles@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
+2. Start a new Claude Code session in the terminal and run `/config`, then select **Output style**. The menu lists the styles and marks the current one, `rbe-styles:general`.
 3. Or run `/output-style` with no argument. This command needs Claude Code v2.1.269 or later; run `claude --version` to see your version and `claude update` to update. In older versions, use `/config`.
 
 In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
 
-To stop using the prompt, run `claude plugin disable styles@rbe-system-prompt`.
+To stop using the prompt, run `claude plugin disable rbe-styles@rbe-system-prompt`.
 
 ## claude.ai chat: paste the prompt once
 
@@ -68,7 +73,7 @@ An administrator puts the text in the managed CLAUDE.md and distributes it, for 
 
 ## Use the template with the skill
 
-The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `styles`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `rbe-styles`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
 
 - **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
 - **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.
