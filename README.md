@@ -64,6 +64,6 @@ The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask be
 ## License
 
 - **Texts and images** are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). These are all Markdown files (the prompts, the template, the skill, the tests, and the reports) and the diagrams (SVG and PNG).
-- **Code** is licensed under the [MIT License](LICENSE-CODE). Code is all Python, shell, JSON, and YAML files.
+- **Code** is licensed under the [MIT License](LICENSE-CODE). Code is all Python, shell, JSON, and YAML files, and the Makefile.
 
 You may use, change, and share both. If you publish a copy or a changed version of a text, name the source, for example: "General system prompt by rbe, https://github.com/rbe/system-prompt, licensed under CC BY 4.0". CC BY 4.0 sets this condition only for sharing with others. If you only paste a prompt into your own instructions, you share nothing.

@@ -9,6 +9,7 @@ This page has the details behind the [start page](README.md). For everyday writi
 | :- | :- | :- |
 | claude.ai, for yourself | Full prompt | [Paste it once](#claudeai-chat-paste-the-prompt-once) |
 | Claude Code, for yourself | Full prompt | [Install the plugin](#claude-code-install-the-plugin) |
+| Claude Code, for yourself | Core prompt | [Copy it to your CLAUDE.md](#claude-code-copy-the-core-to-your-claudemd) |
 | claude.ai, for an organization | Core prompt | [Paste it in the organization instructions](#organization-instructions-paste-the-always-on-core) |
 | Claude Code, for all users on a machine | Either one | [Use the managed CLAUDE.md](#claude-code-for-all-users-on-a-machine) |
 | Claude API | Full prompt | [Send it as `system`](#claude-api) |
@@ -24,6 +25,8 @@ claude plugin marketplace add rbe/system-prompt
 claude plugin install clear-and-careful@rbe-system-prompt
 ```
 
+In a clone of this repository, `make install-plugin` runs the same two commands.
+
 Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"clear-and-careful@synced" from claude.ai not loaded`. The prompt still applies. To remove the message, uninstall one copy:
 
 - Keep the claude.ai copy: run `claude plugin uninstall clear-and-careful@rbe-system-prompt`.
@@ -31,7 +34,14 @@ Or turn on the plugin on claude.ai under Customize > Plugins. It then also reach
 
 Source: [Name conflicts](https://code.claude.com/docs/en/plugins/loading#name-conflicts).
 
-To get a new version of the prompt, run `claude plugin marketplace update rbe-system-prompt`.
+To get a new version of the prompt, run these two commands, then start a new session. The first one only refreshes the list of plugins. The second one updates the plugin.
+
+```sh
+claude plugin marketplace update rbe-system-prompt
+claude plugin update clear-and-careful@rbe-system-prompt
+```
+
+In a clone, `make update-plugin` runs both, and `make uninstall-plugin` removes the plugin.
 
 If you installed the plugin under an old name, `styles` or `general-system-prompt`, run `claude plugin marketplace update rbe-system-prompt` and then `claude plugin list`. Claude Code moves the install to `clear-and-careful`. If the list still shows the old name, run `claude plugin list` again.
 
@@ -44,6 +54,16 @@ To check that the style is active:
 In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
 
 To stop using the prompt, run `claude plugin disable clear-and-careful@rbe-system-prompt`.
+
+## Claude Code: copy the core to your CLAUDE.md
+
+Claude Code reads `~/.claude/CLAUDE.md` in every session on your machine. To put the [core prompt](system-prompt/core/general-system-prompt-core.md) there, run this in a clone of this repository:
+
+```sh
+make install-core-prompt
+```
+
+If the file already exists, the command changes nothing and stops with an error. Then add the text of the core to your file by hand. The copy does not update itself: for a new version, replace the text again. Use either the core or the plugin, because the full prompt already contains the rules of the core.
 
 ## claude.ai chat: paste the prompt once
 
