@@ -6,14 +6,18 @@
   },
   "plugins": [
     {
-      "name": "styles",
+      "name": "clear-and-careful",
       "source": "./plugins/styles",
-      "description": "Output styles from the general system prompt. The style styles:general applies in every Claude Code session"
+      "description": "Output styles from the general system prompt. The style clear-and-careful:general applies in every Claude Code session"
     },
     {
       "name": "write-prompt",
       "source": "./plugins/write-prompt",
       "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions"
     }
-  ]
+  ],
+  "renames": {
+    "general-system-prompt": "styles",
+    "styles": "clear-and-careful"
+  }
 }

@@ -47,7 +47,7 @@ The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask be
 
   ```sh
   claude plugin marketplace add rbe/system-prompt
-  claude plugin install styles@rbe-system-prompt
+  claude plugin install clear-and-careful@rbe-system-prompt
   ```
 
 - **You set up Claude for an organization:** Paste the [core prompt](system-prompt/core/general-system-prompt-core.md) in the organization instructions. The full prompt is too long for that place. The core has no rules on deleting or sending, so members who want those also set up the full prompt.
