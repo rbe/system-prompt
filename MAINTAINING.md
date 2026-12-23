@@ -78,7 +78,8 @@ The style `general` sets `force-for-plugin: true`. A forced style overrides the 
 
 1. Change `name` in the plugin's `plugin.json` and in its entry in `.claude-plugin/marketplace.json`. The two names must be the same.
 2. Add a line `"<old name>": "<new name>"` to `renames` in `.claude-plugin/marketplace.json`. Claude Code then moves existing installs to the new name. Keep the old lines, because Claude Code follows the chain from the oldest name.
-3. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
+3. Change the name in `PLUGIN` in the `Makefile`, and in the commands in `README.md` and `SETUP.md`.
+4. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
 
 The folder `plugins/styles/` kept its name when the plugin became `clear-and-careful`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
 
@@ -121,6 +122,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
+| `Makefile` | Installs the core in the user's CLAUDE.md, and installs, updates or removes the plugin `clear-and-careful`. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
 | `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
