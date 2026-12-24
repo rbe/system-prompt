@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.3.3<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.3.4<!-- /gen -->.
 
 ## The system prompt
 
@@ -57,14 +57,23 @@ Before 14.3.2, the template and the plugin `write-prompt` had their own versions
 
 | What | After a change |
 | :- | :- |
-| Version in all components, output styles, template copy in the skill | `scripts/update.py` writes them. |
+| Version in all components, output styles, template copy in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
 | Numbers in `SETUP.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
 | Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
 | Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |
 | Report tables | `scripts/update.py` writes `tables.md` in each report folder that has a `tables.json`. The format is described in `scripts/report_tables.py`. |
 | Test runs and the text of a report | Someone starts the runs, because they cost many model calls. Until then, the column "Text changed since" under [Test results](#test-results) shows "Yes". `system-prompt/reports/tested.json` records which text the reports cover. |
 
-GitHub Actions runs `scripts/update.py` on every pull request. The check fails if a generated file is stale, if a changed section was not compared with its diagram, or if a component changed and the version did not go up. A missing test does not fail the check.
+GitHub Actions runs `scripts/update.py` and [`make check-plugins`](#test-the-installed-plugin) on every pull request. The check fails if a generated file is stale, if a changed section was not compared with its diagram, or if a component changed and the version did not go up. A missing test does not fail the check.
+
+### Test the installed plugin
+
+The test set gives an agent the prompt as a file. Two other checks test the plugin as a user has it:
+
+- `make check-plugins` checks the manifests, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows what reaches the model. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
+- `make eval-plugin` runs the cases in `plugins/styles/evals/` on Haiku, Sonnet and Opus, three times each, with and without the plugin. It shows how the models behave. It needs a signed-in Claude Code, costs usage, and runs only when someone starts it. For one model, run `make eval-plugin MODELS=haiku`.
+
+`claude plugin eval` never loads a CLAUDE.md, so tests of its rank stay in the test set.
 
 ### Add an output style
 
@@ -122,7 +131,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
-| `Makefile` | Installs the core in the user's CLAUDE.md, and installs, updates or removes the plugin `clear-and-careful`. |
+| `Makefile` | Installs the core in the user's CLAUDE.md, installs, updates or removes the plugin `clear-and-careful`, and tests the plugins. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
 | `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
@@ -136,11 +145,12 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. |
+| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. `evals/` holds the cases for `make eval-plugin`. |
+| `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model. `make check-plugins` runs it. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
 | `scripts/update.py` | Writes every generated file: versions, output styles, numbers in the documents, diagrams and report tables. |
 | `scripts/report_tables.py` | Writes `tables.md` of a test report from its grades. `scripts/update.py` uses it. |
 | `scripts/check-version.sh` | Fails if a component changed and the version did not go up. GitHub Actions runs it. |
-| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the template into the skill `write-prompt`. `scripts/update.py` runs it. |
+| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the licences into both plugins and the template into the skill `write-prompt`. `scripts/update.py` runs it. |
