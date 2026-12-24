@@ -7,12 +7,18 @@ This Claude Code plugin gives Claude standing rules for work where it acts for y
 - asks before it deletes something, sends something, or changes something that others use,
 - reports instructions that are hidden in files and web pages, and does not follow them.
 
-The plugin contains one output style, `clear-and-careful:general`. It holds the [full prompt](https://github.com/rbe/system-prompt/blob/main/system-prompt/general-system-prompt.md) of this repository.
+The plugin contains three parts:
+
+- **The output style `clear-and-careful:general`** holds the [full prompt](https://github.com/rbe/system-prompt/blob/main/system-prompt/general-system-prompt.md) of this repository.
+- **A question before deleting and sending.** When a command can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. This covers common commands and is no complete protection. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-before-deleting-and-sending) lists the limits and says how to switch it off.
+- **Rules for subagents.** An output style does not reach subagents, so the plugin gives each one a [short set of rules](https://github.com/rbe/system-prompt/blob/main/system-prompt/subagent/subagent-rules.md).
 
 ## Before you install it
 
 - **It replaces your output style.** While the plugin is enabled, Claude Code uses this style in every session, also if you chose another one.
 - **It makes replies longer and more careful.** For everyday writing and questions, a plain request gave more useful replies in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/v14-3/report.md). The plugin fits work with your files, your mail, or other tools.
+
+- **It refuses to delete and send where nobody can answer.** In a scheduled run, nobody can answer the permission prompt. Switch the questions off there.
 
 ## Install, turn off, remove
 

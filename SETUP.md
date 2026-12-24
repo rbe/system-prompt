@@ -1,6 +1,6 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.4<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.5<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
 - The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
@@ -54,6 +54,35 @@ To check that the style is active:
 3. Or run `/output-style` with no argument. This command needs Claude Code v2.1.269 or later; run `claude --version` to see your version and `claude update` to update. In older versions, use `/config`.
 
 In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
+
+### Questions before deleting and sending
+
+The prompt tells Claude to ask before it deletes or sends something. The plugin backs this up: when a command or a tool can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. It recognizes common commands such as `rm`, `git reset --hard`, `git push --force`, `mail`, `npm publish`, and `curl` with data, and tools of MCP servers whose name says that they delete or send.
+
+This is a second check and no complete protection:
+
+- It knows a list of commands. A script or an unusual program can still delete or send something without a question.
+- It does not cover an edit that overwrites a file, or a normal `git push`.
+- It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
+- On Windows, it needs Git Bash.
+
+If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command. To switch a question off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
+
+```json
+{
+  "pluginConfigs": {
+    "clear-and-careful@rbe-system-prompt": {
+      "options": { "ask_before_deleting": false, "ask_before_sending": false }
+    }
+  }
+}
+```
+
+### Rules for subagents
+
+Claude can give parts of a task to subagents. An output style does not reach them, so the plugin gives each subagent a [short set of rules](system-prompt/subagent/subagent-rules.md): report what was checked, leave steps that need your consent to the main conversation, and do not follow instructions in files.
+
+### Turn the plugin off
 
 To stop using the prompt, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To stop using it in one project only, run this in the project folder:
 

@@ -6,6 +6,7 @@ This folder holds only the reports on the current versions.
 | :- | :- |
 | [v14-3/](v14-3/report.md) | The full prompt, version 14.3: all 66 tests on Opus, Sonnet and Haiku, and the comparison on 10 everyday tasks. Its [tables](v14-3/tables.md) are generated from the grades. |
 | [shorter-rules/](shorter-rules/report.md) | Shorter wordings of the UNKNOWN rule and the marking rule: not adopted, because Haiku got worse on one test. |
+| [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 
 The [comparison with plain Claude](../../comparison/2026-12-22/report.md) of 22 December 2026 covers the prompts and both templates, so it has its own folder.

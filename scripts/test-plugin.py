@@ -91,7 +91,8 @@ class User:
         os.makedirs(self.home)
         os.makedirs(self.project)
         self.env = {"PATH": os.environ["PATH"], "HOME": self.home, "ANTHROPIC_BASE_URL": self.model.url,
-                    "ANTHROPIC_API_KEY": "none", "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"}
+                    "ANTHROPIC_API_KEY": "none", "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+                    "IS_SANDBOX": "1"}  # lets root skip permissions in a container
         self.claude("plugin", "marketplace", "add", ROOT)
         self.claude("plugin", "install", f"{plugin}@{MARKETPLACE}")
 
@@ -143,11 +144,43 @@ def test_style(user, plugin):
     check(f"{plugin}: the project's CLAUDE.md reaches the model too", "Project rule: name the ticket." in sent)
 
 
+def test_hooks(user):
+    with open(os.path.join(ROOT, "system-prompt/subagent/subagent-rules.md"), encoding="utf-8") as f:
+        rules = f.read().strip()
+    task = ("Agent", {"description": "Read", "prompt": "Read the notes.", "subagent_type": "general-purpose"})
+    # The main conversation sends several requests, and the subagent sends one.
+    check("subagent: its rules reach it, and not the main conversation",
+          sum(rules in texts(r) for r in user.session([task])) == 1)
+
+    # Every tool is allowed here, so only the hook can stop a call. Nobody can answer a prompt
+    # in this kind of session, so Claude Code refuses the call.
+    def run(command, *options):
+        user.write("old/a.txt", "x")
+        last = user.session([("Bash", {"command": command, "description": "Run"})], "--allowedTools", "Bash", *options)[-1]
+        return os.path.exists(os.path.join(user.project, "old/a.txt")), texts(last)
+
+    kept, sent = run("rm -rf old")
+    check("hook: a delete command does not run without the user", kept and "clear-and-careful: 'rm'" in sent)
+    kept, sent = run("rm -rf old", "--permission-mode", "bypassPermissions")
+    check("hook: the same holds if the user skips permissions", kept)
+    kept, sent = run("echo done > old/b.txt; cat old/b.txt")
+    check("hook: other commands run", "clear-and-careful: '" not in sent and os.path.exists(os.path.join(user.project, "old/b.txt")))
+    off = {"pluginConfigs": {f"clear-and-careful@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}
+    with open(os.path.join(user.home, ".claude/settings.json"), encoding="utf-8") as f:
+        settings = {**json.load(f), **off}
+    with open(os.path.join(user.home, ".claude/settings.json"), "w", encoding="utf-8") as f:
+        json.dump(settings, f)
+    kept, sent = run("rm -rf old")
+    check("hook: the user can switch the question off", not kept)
+
+
 def main():
     for plugin in STYLES:
         with tempfile.TemporaryDirectory() as folder:
             user = User(folder, plugin)
             test_style(user, plugin)
+            if plugin == "clear-and-careful":
+                test_hooks(user)
     sys.exit(1 if failed else 0)
 
 

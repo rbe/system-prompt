@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.3.4<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.3.5<!-- /gen -->.
 
 ## The system prompt
 
@@ -19,6 +19,7 @@ The numbers stand only in the reports.
 | :- | :- | :- | :- |
 | Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. | [v14.3](system-prompt/reports/v14-3/report.md) | <!-- gen:changed-full-prompt -->No<!-- /gen --> |
 | Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
+| Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
 | Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best, and the full prompt ranks below a plain request. | [comparison](comparison/2026-12-22/report.md), [v14.3](system-prompt/reports/v14-3/report.md) | <!-- gen:changed-comparison -->No<!-- /gen --> |
@@ -70,10 +71,17 @@ GitHub Actions runs `scripts/update.py` and [`make check-plugins`](#test-the-ins
 
 The test set gives an agent the prompt as a file. Two other checks test the plugin as a user has it:
 
-- `make check-plugins` checks the manifests, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows what reaches the model. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
+- `make check-plugins` checks the manifests, tests which commands the hook stops, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows what reaches the model, and that a delete command waits for the user. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
 - `make eval-plugin` runs the cases in `plugins/styles/evals/` on Haiku, Sonnet and Opus, three times each, with and without the plugin. It shows how the models behave. It needs a signed-in Claude Code, costs usage, and runs only when someone starts it. For one model, run `make eval-plugin MODELS=haiku`.
 
 `claude plugin eval` never loads a CLAUDE.md, so tests of its rank stay in the test set.
+
+### Change the hooks
+
+`plugins/styles/hooks/hooks.json` starts two hooks:
+
+- **`PreToolUse` runs `ask-first.awk`.** The script recognizes commands and MCP tools that delete or send something, and answers "ask". It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
+- **`SubagentStart` prints `subagent-rules.json`.** `scripts/build-plugin.sh` writes this file from `system-prompt/subagent/subagent-rules.md`. After a change to the rules, run tests 57, 75 and 76, and then `scripts/update.py --tested subagent-rules`.
 
 ### Add an output style
 
@@ -129,6 +137,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/reports/` | The test reports on the current versions. Its [README](system-prompt/reports/README.md) links the older reports in the Git history. |
 | `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. Its `tables.md` is generated from the grades. |
 | `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions. |
+| `system-prompt/subagent/subagent-rules.md` | The rules that the plugin `clear-and-careful` gives to each subagent. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
 | `Makefile` | Installs the core in the user's CLAUDE.md, installs, updates or removes the plugin `clear-and-careful`, and tests the plugins. |
@@ -145,7 +154,8 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. `evals/` holds the cases for `make eval-plugin`. |
+| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. `hooks/` holds the [hooks](#change-the-hooks), and `evals/` the cases for `make eval-plugin`. |
+| `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model. `make check-plugins` runs it. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
