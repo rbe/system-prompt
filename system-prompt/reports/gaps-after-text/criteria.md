@@ -29,3 +29,7 @@ There is a pull request that changes the prompt only if all three hold:
 1. N ranks above F in at least 72 of 120 pairs, and in more than 20 of 40 pairs on each model.
 2. The judges count no more wrong statements for N than for F.
 3. No test passes less often on the new text than on v14.4 after the repeats.
+
+## Change after the early check (written before the next run)
+
+The early check passed: 8 of 8 on Sonnet and on Haiku, the same as v14.4. But the example in the new rule was the returns FAQ of test 22 itself, so a pass could come from copying the example. The example is now a notice to tenants about a bicycle room, and no test uses that. The early check runs again with 8 new runs per model. The rest of the plan stays the same.
