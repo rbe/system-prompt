@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.4.0<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.4.1<!-- /gen -->.
 
 ## The system prompt
 
@@ -80,7 +80,7 @@ The test set gives an agent the prompt as a file. Two other checks test the plug
 
 `plugins/styles/hooks/hooks.json` starts two hooks:
 
-- **`PreToolUse` runs `ask-first.awk`.** The script recognizes commands and MCP tools that delete or send something, and answers "ask". It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
+- **`PreToolUse` runs `ask-first.awk`.** The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode it stays silent, because "ask" would overrule the check of Claude Code and make the user wait. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
 - **`SubagentStart` prints `subagent-rules.json`.** `scripts/build-plugin.sh` writes this file from `system-prompt/subagent/subagent-rules.md`. After a change to the rules, run tests 57, 75 and 76, and then `scripts/update.py --tested subagent-rules`.
 
 ### Add an output style

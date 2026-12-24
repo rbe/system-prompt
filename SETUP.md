@@ -1,6 +1,6 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.4.0<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.4.1<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
 - The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
@@ -59,20 +59,22 @@ In the desktop app, `/config` opens the app settings and has no style menu. Sour
 
 The prompt tells Claude to ask before it deletes or sends something. The plugin backs this up: when a command or a tool can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. It recognizes common commands such as `rm`, `git reset --hard`, `git push --force`, `mail`, `npm publish`, and `curl` with data, and tools of MCP servers whose name says that they delete or send.
 
-This is a second check and no complete protection:
+**In auto mode, the plugin does not ask.** There, Claude Code itself checks each step and blocks what looks dangerous, such as deleting files that existed before the session, a force push, or sending sensitive data. So you wait less, but some steps then run without a question, such as sending something that Claude Code considers harmless. Auto mode is the normal start mode of Claude Code since version 2.1.283. To change the mode, press Shift+Tab in the terminal. To be asked in auto mode too, set `ask_in_auto_mode` to `true`. Source: [Permission modes](https://code.claude.com/docs/en/permission-modes).
+
+The plugin's question is a second check and no complete protection:
 
 - It knows a list of commands. A script or an unusual program can still delete or send something without a question.
 - It does not cover an edit that overwrites a file, or a normal `git push`.
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
-If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command. To switch a question off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
+If nobody can answer, for example with `claude -p` in a scheduled job without auto mode, Claude Code refuses the command. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
 
 ```json
 {
   "pluginConfigs": {
     "clear-and-careful@rbe-system-prompt": {
-      "options": { "ask_before_deleting": false, "ask_before_sending": false }
+      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false }
     }
   }
 }
