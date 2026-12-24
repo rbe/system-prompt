@@ -1,6 +1,6 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.5<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.6<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
 - The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
@@ -9,14 +9,14 @@ This page has the details behind the [start page](README.md). For everyday writi
 | :- | :- | :- |
 | claude.ai, for yourself | Full prompt | [Paste it once](#claudeai-chat-paste-the-prompt-once) |
 | Claude Code, for yourself | Full prompt | [Install the plugin](#claude-code-install-the-plugin) |
-| Claude Code, for yourself | Core prompt | [Copy it to your CLAUDE.md](#claude-code-copy-the-core-to-your-claudemd) |
+| Claude Code, for yourself | Core prompt | [Install the light plugin](#claude-code-install-the-light-plugin), or [copy it to your CLAUDE.md](#claude-code-copy-the-core-to-your-claudemd) |
 | claude.ai, for an organization | Core prompt | [Paste it in the organization instructions](#organization-instructions-paste-the-always-on-core) |
 | Claude Code, for all users on a machine | Either one | [Use the managed CLAUDE.md](#claude-code-for-all-users-on-a-machine) |
 | Claude API | Full prompt | [Send it as `system`](#claude-api) |
 
 ## Claude Code: install the plugin
 
-This repository is a plugin marketplace with two plugins. The plugin `clear-and-careful` contains the prompt as the output style `general`. In Claude Code its full name is `clear-and-careful:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+This repository is a plugin marketplace with three plugins. The plugin `clear-and-careful` contains the prompt as the output style `general`. In Claude Code its full name is `clear-and-careful:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
 
 **The plugin replaces your output style.** A forced style wins over the style that you chose under `/config`, also over a built-in one such as Explanatory. Your choice stays saved and applies again when you turn the plugin off.
 
@@ -92,6 +92,19 @@ claude plugin disable clear-and-careful@rbe-system-prompt --scope local
 
 The choice then stands in `.claude/settings.local.json` of this project.
 
+## Claude Code: install the light plugin
+
+The plugin `clear-and-careful-light` brings the [core prompt](system-prompt/core/general-system-prompt-core.md) in place of the full prompt. It has no rules on deleting or sending and no hooks. The [plugin's page](plugins/light/README.md) compares the two.
+
+```sh
+claude plugin marketplace add rbe/system-prompt
+claude plugin install clear-and-careful-light@rbe-system-prompt
+```
+
+In a clone, run `make install-plugin NAME=clear-and-careful-light`. The commands to update, check, or turn off the plugin are the same as [for the full plugin](#claude-code-install-the-plugin), with the other name.
+
+Use only one of the two plugins. Both set the output style, and Claude Code uses the one that it loads first. To change from the full to the light plugin, run `claude plugin uninstall clear-and-careful@rbe-system-prompt` first.
+
 ## Claude Code: copy the core to your CLAUDE.md
 
 Claude Code reads `~/.claude/CLAUDE.md` in every session on your machine. To put the [core prompt](system-prompt/core/general-system-prompt-core.md) there, run this in a clone of this repository:
@@ -100,7 +113,7 @@ Claude Code reads `~/.claude/CLAUDE.md` in every session on your machine. To put
 make install-core-prompt
 ```
 
-If the file already exists, the command changes nothing and stops with an error. Then add the text of the core to your file by hand. The copy does not update itself: for a new version, replace the text again. Use either the core or the plugin, because the full prompt already contains the rules of the core.
+If the file already exists, the command changes nothing and stops with an error. Then add the text of the core to your file by hand. The copy does not update itself: for a new version, replace the text again. Use either the copy or one of the plugins, because the full prompt already contains the rules of the core, and the light plugin is the core. The light plugin has two advantages over the copy: it updates with a command, and it leaves your CLAUDE.md alone.
 
 ## claude.ai chat: paste the prompt once
 
@@ -130,7 +143,7 @@ An administrator puts the text in the managed CLAUDE.md and distributes it, for 
 
 ## Use the template with the skill
 
-The plugin `write-prompt` contains a skill of the same name. It is separate from the plugin `clear-and-careful`, so you can install either one alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+The plugin `write-prompt` contains a skill of the same name. It is separate from the other two plugins, so you can install it alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
 
 - **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
 - **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.

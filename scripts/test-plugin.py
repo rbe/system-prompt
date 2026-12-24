@@ -21,7 +21,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 MARKETPLACE = "rbe-system-prompt"
-STYLES = {"clear-and-careful": "plugins/styles/output-styles/general.md"}
+STYLES = {
+    "clear-and-careful": "plugins/styles/output-styles/general.md",
+    "clear-and-careful-light": "plugins/light/output-styles/core.md",
+}
 
 
 class Model:

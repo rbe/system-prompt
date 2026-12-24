@@ -2,7 +2,9 @@ CLAUDE_DIR := $(HOME)/.claude
 USER_CLAUDE_MD := $(CLAUDE_DIR)/CLAUDE.md
 CORE_PROMPT := system-prompt/core/general-system-prompt-core.md
 MARKETPLACE := rbe-system-prompt
-PLUGIN := clear-and-careful@$(MARKETPLACE)
+# For the short version: make install-plugin NAME=clear-and-careful-light
+NAME := clear-and-careful
+PLUGIN := $(NAME)@$(MARKETPLACE)
 
 MODELS := haiku sonnet opus
 

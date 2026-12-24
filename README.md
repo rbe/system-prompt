@@ -50,6 +50,8 @@ The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask be
   claude plugin install clear-and-careful@rbe-system-prompt
   ```
 
+  For the short [core prompt](system-prompt/core/general-system-prompt-core.md) without the rules on deleting and sending, install `clear-and-careful-light` instead.
+
 - **You set up Claude for an organization:** Paste the [core prompt](system-prompt/core/general-system-prompt-core.md) in the organization instructions. The full prompt is too long for that place. The core has no rules on deleting or sending, so members who want those also set up the full prompt.
 
 [SETUP.md](SETUP.md) has the details for each place: how to check that the prompt is active, how to update it, and how to turn it off.

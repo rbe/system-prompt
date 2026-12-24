@@ -1,6 +1,6 @@
 # Template for a good prompt
 
-Version 14.3.5.
+Version 14.3.6.
 
 This template helps a person write a prompt for a task. It is for task prompts, not for a system prompt such as `system-prompt/general-system-prompt.md` in the repository rbe/system-prompt. Copy part A, fill in each field, and delete the hints in brackets. Then check the prompt with part B.
 

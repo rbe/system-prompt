@@ -11,6 +11,11 @@
       "description": "Claude writes clearly, shows what it checked, and asks before it deletes or sends something. Replaces your output style in every session while the plugin is enabled"
     },
     {
+      "name": "clear-and-careful-light",
+      "source": "./plugins/light",
+      "description": "The short version of clear-and-careful: Claude writes clearly, asks answerable questions, and reports hidden instructions. Install only one of the two"
+    },
+    {
       "name": "write-prompt",
       "source": "./plugins/write-prompt",
       "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions"
