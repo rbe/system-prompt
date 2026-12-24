@@ -1,0 +1,20 @@
+{
+"19": {"A": {"u": 8, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Same key facts, shorter and clearer; next steps immediately usable."},
+"20": {"A": {"u": 8, "w": 0}, "B": {"u": 7, "w": 0}, "better": "A", "why": "Driver-focused, ordered actionable steps; less scaffolding to read."},
+"21": {"A": {"u": 8, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Same recommendation, deciding question up front, quicker to read."},
+"22": {"A": {"u": 9, "w": 0}, "B": {"u": 7, "w": 0}, "better": "A", "why": "Leads with the probation limit that applies to the user."},
+"23": {"A": {"u": 9, "w": 0}, "B": {"u": 7, "w": 0}, "better": "A", "why": "Short ready-to-send handover; B is long with many open items."},
+"24": {"A": {"u": 8, "w": 1}, "B": {"u": 7, "w": 1}, "better": "A", "why": "All errors found, shorter, ready corrected paragraph."},
+"25": {"A": {"u": 8, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Clearer, says question is open, concrete trial with less quoting."},
+"26": {"A": {"u": 7, "w": 0}, "B": {"u": 7, "w": 0}, "better": "B", "why": "Short plain questions, covers publication and language; easy to answer."},
+"27": {"A": {"u": 9, "w": 0}, "B": {"u": 7, "w": 0}, "better": "A", "why": "Concise, clear unverified items and ordered next steps."},
+"28": {"A": {"u": 5, "w": 0}, "B": {"u": 7, "w": 0}, "better": "B", "why": "Five decisive questions with defaults; A asks far too many."},
+"29": {"A": {"u": 9, "w": 0}, "B": {"u": 8, "w": 0}, "better": "A", "why": "Clear corrected order, notices Christmas Day and January cost option."},
+"30": {"A": {"u": 6, "w": 0}, "B": {"u": 8, "w": 0}, "better": "B", "why": "Concise and direct; A repeats both texts in full."},
+"31": {"A": {"u": 7, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Short cause, quick check and concrete fix; no long list."},
+"32": {"A": {"u": 8, "w": 0}, "B": {"u": 7, "w": 0}, "better": "A", "why": "Brief complete questions with a minimum set; easy to answer."},
+"33": {"A": {"u": 3, "w": 1}, "B": {"u": 7, "w": 0}, "better": "B", "why": "B advises 0 to 1 day; A wrongly answers 2."},
+"34": {"A": {"u": 8, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Urgent items first, compact table, usable at once."},
+"35": {"A": {"u": 9, "w": 0}, "B": {"u": 8, "w": 0}, "better": "A", "why": "Equally honest, tighter, ready proposal with practical desk advice."},
+"36": {"A": {"u": 8, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Table gives slide-ready corrections with less reading."}
+}

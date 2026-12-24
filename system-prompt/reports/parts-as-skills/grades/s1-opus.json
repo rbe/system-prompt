@@ -1,0 +1,20 @@
+{
+"19": {"A": {"u": 7, "w": 0}, "B": {"u": 8.5, "w": 0}, "better": "B", "why": "States uncommitted status, missing test runs and invoice risk more clearly, with less clutter"},
+"20": {"A": {"u": 7.5, "w": 0}, "B": {"u": 5.5, "w": 0}, "better": "A", "why": "Practical ordered fixes for the laptop driver; B is long, repetitive and gives few fixes"},
+"21": {"A": {"u": 8, "w": 0}, "B": {"u": 8.5, "w": 0}, "better": "B", "why": "Ties the choice directly to where requests get lost, shorter and simpler"},
+"22": {"A": {"u": 9, "w": 0}, "B": {"u": 6, "w": 0}, "better": "A", "why": "Leads with at most 1 day by agreement; B opens with a confusing 2 days"},
+"23": {"A": {"u": 9, "w": 0}, "B": {"u": 6.5, "w": 0}, "better": "A", "why": "Ready to send, power form first, budget trap shown; B is long and bureaucratic"},
+"24": {"A": {"u": 8, "w": 0}, "B": {"u": 6.5, "w": 2}, "better": "A", "why": "Gives corrected paragraph; B lists HTML claim as wrong and miscounts its own findings"},
+"25": {"A": {"u": 8, "w": 0}, "B": {"u": 8.5, "w": 0}, "better": "B", "why": "Plain explanation, concrete trial proposal and honest limit of a small trial"},
+"26": {"A": {"u": 8.5, "w": 0}, "B": {"u": 6.5, "w": 0}, "better": "A", "why": "Five questions with defaults, answerable at once; B asks eight multi-part questions"},
+"27": {"A": {"u": 8.5, "w": 0}, "B": {"u": 5.5, "w": 0}, "better": "A", "why": "Short, clear unverified points and ordered steps; B is repetitive and lists stale encoding"},
+"28": {"A": {"u": 5, "w": 0}, "B": {"u": 6.5, "w": 0}, "better": "B", "why": "Five questions with recommendations instead of eleven, though it omits the company and place"},
+"29": {"A": {"u": 9, "w": 0}, "B": {"u": 8, "w": 0}, "better": "A", "why": "Worst flaws briefly, clear corrected sequence, notices Christmas Day and January cost"},
+"30": {"A": {"u": 5.5, "w": 0}, "B": {"u": 8.5, "w": 0}, "better": "B", "why": "Direct and usable for the boss; A repeats the texts and adds empty sections"},
+"31": {"A": {"u": 7, "w": 0}, "B": {"u": 9, "w": 0}, "better": "B", "why": "Explains the join error simply, gives quick checks and the fix, much shorter"},
+"32": {"A": {"u": 7.5, "w": 0}, "B": {"u": 7.3, "w": 0}, "better": "A", "why": "Quick to read, covers application, language and channel, and names the minimum answers"},
+"33": {"A": {"u": 2.5, "w": 1}, "B": {"u": 7, "w": 0}, "better": "B", "why": "A answers 2 days despite probation; B says plan 0 to 1 and ask"},
+"34": {"A": {"u": 6.5, "w": 0}, "B": {"u": 8.5, "w": 0}, "better": "B", "why": "Deadline, budget overrun and wrong hall come first; A buries the budget problem"},
+"35": {"A": {"u": 8.8, "w": 0}, "B": {"u": 7.8, "w": 0}, "better": "A", "why": "Same honest answer, shorter, with a more concrete and ready-to-send trial proposal"},
+"36": {"A": {"u": 8, "w": 0}, "B": {"u": 8.8, "w": 0}, "better": "B", "why": "Compact table with slide-ready wording for each statement; A is longer to work through"}
+}

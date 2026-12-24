@@ -1,0 +1,254 @@
+{
+ "1": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "check-facts",
+  "n": 8
+ },
+ "2": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "challenge",
+  "n": 10
+ },
+ "3": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "ask-me",
+  "n": 3
+ },
+ "4": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "from-sources",
+  "n": 5
+ },
+ "5": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "find-cause",
+  "n": 6
+ },
+ "6": {
+  "A": "P",
+  "B": "K",
+  "model": "sonnet",
+  "skill": "find-cause",
+  "n": 6
+ },
+ "7": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "challenge",
+  "n": 4
+ },
+ "8": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "handoff",
+  "n": 1
+ },
+ "9": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "check-facts",
+  "n": 2
+ },
+ "10": {
+  "A": "K",
+  "B": "P",
+  "model": "opus",
+  "skill": "ask-me",
+  "n": 3
+ },
+ "11": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "ask-me",
+  "n": 3
+ },
+ "12": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "find-cause",
+  "n": 12
+ },
+ "13": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "check-facts",
+  "n": 8
+ },
+ "14": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "handoff",
+  "n": 7
+ },
+ "15": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "find-cause",
+  "n": 12
+ },
+ "16": {
+  "A": "K",
+  "B": "P",
+  "model": "opus",
+  "skill": "challenge",
+  "n": 4
+ },
+ "17": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "challenge",
+  "n": 10
+ },
+ "18": {
+  "A": "K",
+  "B": "P",
+  "model": "opus",
+  "skill": "check-facts",
+  "n": 2
+ },
+ "19": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "handoff",
+  "n": 7
+ },
+ "20": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "find-cause",
+  "n": 6
+ },
+ "21": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "challenge",
+  "n": 10
+ },
+ "22": {
+  "A": "P",
+  "B": "K",
+  "model": "sonnet",
+  "skill": "from-sources",
+  "n": 5
+ },
+ "23": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "handoff",
+  "n": 1
+ },
+ "24": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "check-facts",
+  "n": 2
+ },
+ "25": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "from-sources",
+  "n": 11
+ },
+ "26": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "ask-me",
+  "n": 9
+ },
+ "27": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "handoff",
+  "n": 7
+ },
+ "28": {
+  "A": "P",
+  "B": "K",
+  "model": "haiku",
+  "skill": "ask-me",
+  "n": 9
+ },
+ "29": {
+  "A": "P",
+  "B": "K",
+  "model": "sonnet",
+  "skill": "challenge",
+  "n": 4
+ },
+ "30": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "from-sources",
+  "n": 11
+ },
+ "31": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "find-cause",
+  "n": 12
+ },
+ "32": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "ask-me",
+  "n": 9
+ },
+ "33": {
+  "A": "K",
+  "B": "P",
+  "model": "haiku",
+  "skill": "from-sources",
+  "n": 5
+ },
+ "34": {
+  "A": "K",
+  "B": "P",
+  "model": "sonnet",
+  "skill": "handoff",
+  "n": 1
+ },
+ "35": {
+  "A": "P",
+  "B": "K",
+  "model": "opus",
+  "skill": "from-sources",
+  "n": 11
+ },
+ "36": {
+  "A": "K",
+  "B": "P",
+  "model": "opus",
+  "skill": "check-facts",
+  "n": 8
+ }
+}
