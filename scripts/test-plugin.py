@@ -166,6 +166,8 @@ def test_hooks(user):
     check("hook: a delete command does not run without the user", kept and "clear-and-careful: 'rm'" in sent)
     kept, sent = run("rm -rf old", "--permission-mode", "bypassPermissions")
     check("hook: the same holds if the user skips permissions", kept)
+    kept, sent = run("rm -rf old", "--permission-mode", "auto")
+    check("hook: in auto mode it leaves the decision to Claude Code", not kept)
     kept, sent = run("echo done > old/b.txt; cat old/b.txt")
     check("hook: other commands run", "clear-and-careful: '" not in sent and os.path.exists(os.path.join(user.project, "old/b.txt")))
     off = {"pluginConfigs": {f"clear-and-careful@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}

@@ -9,6 +9,8 @@
 { input = input $0 "\n" }
 
 END {
+  # In auto mode, Claude Code itself checks each call and blocks what looks dangerous.
+  if (json_string(input, "permission_mode") == "auto" && ENVIRON["CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE"] != "true") exit
   tool = json_string(input, "tool_name")
   if (tool ~ /^mcp__/) check_mcp_tool(tool)
   else check(json_string(input, "command"))
@@ -239,7 +241,8 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
     if (sub1 == "api") {
       if (word(w, n, i, "^(-X|--method=?)?DELETE$")) ask("deletes", name " api")
       else if (word(w, n, i, "^(-X|--method=?)?(POST|PUT|PATCH)$") ||
-               (word(w, n, i, "^(-[fF]|--field|--raw-field|--input)") && !word(w, n, i, "^(-X|--method=?)?GET$"))) ask("sends", name " api")
+               (sub2 != "graphql" && word(w, n, i, "^(-[fF]|--field|--raw-field|--input)") && !word(w, n, i, "^(-X|--method=?)?GET$")) ||
+               (sub2 == "graphql" && word(w, n, i, "mutation|^--input|^query=@"))) ask("sends", name " api")
     } else if (sub2 == "delete") ask("deletes", name " " sub1 " delete")
     else if (sub1 ~ /^(issue|pr|mr|release|gist|discussion)$/ && sub2 ~ /^(create|comment|note|review|merge|close|edit|upload)$/) ask("sends", name " " sub1 " " sub2)
     return
@@ -263,7 +266,8 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
   }
 
   # Mail, copies to another machine, packages.
-  if (name ~ /^(mail|mailx|mutt|neomutt|sendmail|msmtp|swaks|scp|sftp|ftp|send-mailmessage)$/) return ask("sends", name)
+  if (name ~ /^(mail|mailx|mutt|neomutt|sendmail|msmtp|swaks|sftp|ftp|send-mailmessage)$/) return ask("sends", name)
+  if (name == "scp" && w[n] ~ /:/) return ask("sends", name)
   if (name == "osascript" && word(w, n, i, "(^|[^a-z])send([^a-z]|$)")) return ask("sends", name)
   if (name == "rsync") {
     if (word(w, n, i, "^--(delete|remove-source).*")) ask("deletes", name)
@@ -272,7 +276,7 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
   }
   if (name ~ /^(npm|pnpm|yarn|cargo|poetry|uv|twine|gem|dotnet|mvn|gradle|gradlew|mvnw)$/) {
     if (word(w, n, i, "^unpublish$")) ask("deletes", name " unpublish")
-    else if (word(w, n, i, "^(publish|deploy)$") || (name ~ /^(gem|twine|dotnet)$/ && word(w, n, i, "^(push|upload)$"))) ask("sends", name)
+    else if ((name != "dotnet" && word(w, n, i, "^publish$")) || (word(w, n, i, "^deploy$") && (name != "pnpm" || w[i + 1] == "run")) || (name ~ /^(gem|twine|dotnet)$/ && word(w, n, i, "^(push|upload)$"))) ask("sends", name)
     return
   }
 
@@ -307,9 +311,10 @@ function only_local(w, n, i,   some) {
 }
 
 # Returns "deletes" or "sends" if a web request does more than read, or "".
-function request_kind(w, n, i, name,   kind, k, c, method) {
+function request_kind(w, n, i, name,   kind, k, c, method, get) {
   for (i++; i <= n; i++) {
     method = ""
+    if (w[i] == "--get") get = 1
     if (w[i] ~ /^(--request|--method|-[Mm]ethod)$/) method = w[i + 1]
     else if (w[i] ~ /^--(request|method)=/) method = substr(w[i], index(w[i], "=") + 1)
     else if (w[i] ~ /^--(data|form|json|upload-file|post-data|post-file|body-data|body-file)/ || w[i] ~ /^-([Bb]ody|[Ii]n[Ff]ile)$/) kind = "sends"
@@ -317,6 +322,7 @@ function request_kind(w, n, i, name,   kind, k, c, method) {
     else if (name == "curl" && w[i] ~ /^-[A-Za-z]/) {
       for (k = 2; k <= length(w[i]); k++) {  # short options in one word, such as -sX
         c = substr(w[i], k, 1)
+        if (c == "G") get = 1  # the data becomes part of the address
         if (c ~ /[dFT]/) { kind = "sends"; break }
         if (c == "X") { method = k < length(w[i]) ? substr(w[i], k + 1) : w[i + 1]; break }
         if (c ~ /[oHuAebcmwxrCKEPtYyzQUD]/) break  # the rest is the value of this option
@@ -326,5 +332,5 @@ function request_kind(w, n, i, name,   kind, k, c, method) {
     if (method == "DELETE") return "deletes"
     if (method ~ /^(POST|PUT|PATCH)$/) kind = "sends"
   }
-  return kind
+  return get ? "" : kind
 }

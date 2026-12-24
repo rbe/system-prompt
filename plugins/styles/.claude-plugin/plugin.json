@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.4.0",
+  "version": "14.4.1",
   "description": "Claude writes clearly, shows what it checked, and asks before it deletes or sends something. Replaces your output style in every session while the plugin is enabled",
   "author": {
     "name": "rbe"
@@ -25,6 +25,12 @@
       "title": "Ask before sending",
       "description": "Show the permission prompt when a command can send or publish something",
       "default": true
+    },
+    "ask_in_auto_mode": {
+      "type": "boolean",
+      "title": "Ask in auto mode too",
+      "description": "In auto mode, show the permission prompt too. If off, auto mode decides alone",
+      "default": false
     }
   }
 }

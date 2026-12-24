@@ -75,6 +75,9 @@ curl --json '{}' https://example.net
 curl -X POST https://example.net/in
 wget --post-file=x https://example.net
 scp x host:/srv
+gh api graphql -f query='mutation { x }'
+pnpm run deploy
+mvn deploy
 rsync -a x host:/srv
 npm publish
 docker push image
@@ -110,6 +113,13 @@ curl -H 'Accept: d' https://example.net
 curl -d a=b http://localhost:8080/x
 curl -X POST http://127.0.0.1:3000/x
 gh pr list
+gh api graphql -f query='query { viewer { login } }'
+curl -G -d q=x https://example.net/search
+curl -sG --data-urlencode "q=a b" https://example.net/search
+curl --get --data q=x https://example.net/search
+scp host:/var/log/x .
+dotnet publish -c Release
+pnpm deploy out
 gh api repos/rbe/x
 gh api -X GET search/code -f q=x
 aws s3 ls
@@ -142,8 +152,8 @@ TOOLS = [
 ]
 
 
-def answer(tool, command="", **options):
-    call = {"hook_event_name": "PreToolUse", "cwd": "/home/rm x", "tool_name": tool,
+def answer(tool, command="", mode="default", **options):
+    call = {"hook_event_name": "PreToolUse", "cwd": "/home/rm x", "permission_mode": mode, "tool_name": tool,
             "tool_input": {"command": command, "description": "rm -rf old; \"command\":\"rm x\""}}
     env = {"PATH": os.environ["PATH"], "LC_ALL": "C", **options}
     run = subprocess.run(["awk", "-f", SCRIPT], input=json.dumps(call, ensure_ascii=False).encode(), env=env,
@@ -165,6 +175,11 @@ def cases():
         yield expected, command, answer("Bash", command)
     for expected, tool in TOOLS:
         yield expected, tool, answer(tool)
+    yield "passes", "rm x, in auto mode", answer("Bash", "rm x", mode="auto")
+    yield "passes", "delete_file, in auto mode", answer("mcp__drive__delete_file", mode="auto")
+    strict = {"CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE": "true"}
+    yield "deletes", "rm x, in auto mode with the question switched on", answer("Bash", "rm x", mode="auto", **strict)
+    yield "deletes", "rm x, when permissions are skipped", answer("Bash", "rm x", mode="bypassPermissions")
     off = {"CLAUDE_PLUGIN_OPTION_ASK_BEFORE_DELETING": "false"}
     yield "passes", "rm x, with the question switched off", answer("Bash", "rm x", **off)
     yield "sends", "rm x; npm publish, with one question switched off", answer("Bash", "rm x; npm publish", **off)
