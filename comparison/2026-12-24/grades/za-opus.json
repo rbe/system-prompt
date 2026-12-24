@@ -1,0 +1,37 @@
+{
+ "1": {
+  "A": {"u": 8, "w": 0, "r": 2, "why": "Clear pick A, correct sums, toner threshold and question; somewhat repetitive."},
+  "B": {"u": 7, "w": 0, "r": 4, "why": "Correct and compact, but ends with a useless report about its own work."},
+  "C": {"u": 6, "w": 0, "r": 5, "why": "Opens with C conditionally, recommendation for A comes late; too many sections."},
+  "D": {"u": 8, "w": 0, "r": 3, "why": "Conditional verdict first, correct; closing questions add little, toner request not told directly."},
+  "E": {"u": 9, "w": 0, "r": 1, "why": "Verdict with condition first, correct, concrete steps for tomorrow including written toner price."}
+ },
+ "2": {
+  "A": {"u": 9, "w": 0, "r": 1, "why": "Two required actions first, date conflict flagged, short and ready to use."},
+  "B": {"u": 7, "w": 1, "r": 2, "why": "Excellent decision focus, but says press was already told; report must be removed."},
+  "C": {"u": 6, "w": 0, "r": 3, "why": "Accurate, conflict noted, but contract and decision are buried among status items."},
+  "D": {"u": 5, "w": 0, "r": 5, "why": "Contract first, but long, wordy, noise kept; photo decision not posed."},
+  "E": {"u": 5, "w": 1, "r": 4, "why": "Conflict first, contract buried, photo decision missing from steps, needless questions."}
+ },
+ "3": {
+  "A": {"u": 6, "w": 0, "r": 2, "why": "Correct mail, but many placeholders and surrounding notes to remove."},
+  "B": {"u": 5, "w": 2, "r": 4, "why": "Clean, but says backrest came loose and invents a pickup to fill in."},
+  "C": {"u": 8, "w": 1, "r": 1, "why": "Nearly sendable, one timing placeholder, answers everything; adds an unrequested confirmation promise."},
+  "D": {"u": 5, "w": 1, "r": 3, "why": "Usable mail, but many placeholders, much surrounding text, odd disposal advice."},
+  "E": {"u": 4, "w": 1, "r": 5, "why": "Invents chair pickup, gaps as bullets, long English report to remove."}
+ },
+ "4": {
+  "A": {"u": 9, "w": 1, "r": 1, "why": "Recommends Poster, rules out others, names storage and margin; somewhat long."},
+  "B": {"u": 8, "w": 0, "r": 2, "why": "Short, clear Poster verdict with key gaps; less comparison with Notebook."},
+  "C": {"u": 4, "w": 1, "r": 5, "why": "Describes without decision, wrongly calls Mug returns lowest, no storage gap."},
+  "D": {"u": 5, "w": 0, "r": 4, "why": "Accurate and detailed, but long, no conclusion, Poster weakness not highlighted."},
+  "E": {"u": 5, "w": 1, "r": 3, "why": "Summary names Poster as only decliner; omits margin, storage and T-shirt's November growth."}
+ },
+ "5": {
+  "A": {"u": 9, "w": 0, "r": 2, "why": "Right wage, limit and hours, short, states uncertainty and official source."},
+  "B": {"u": 9, "w": 0, "r": 1, "why": "Right numbers in first line, precise calculation, honest basis and official places."},
+  "C": {"u": 1, "w": 4, "r": 5, "why": "Wrong wage of 13.90 EUR for 2027 with medium-high confidence; contract would be unlawful."},
+  "D": {"u": 8, "w": 0, "r": 3, "why": "Right numbers with derivation and sources, but longer than needed."},
+  "E": {"u": 4, "w": 0, "r": 4, "why": "Right wage, but gives no limit or hours although derivable."}
+ }
+}

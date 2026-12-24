@@ -1,0 +1,7 @@
+{
+  "versions": {},
+  "comparisons": [
+    {"title": "Comparison on 10 everyday tasks with version 14.4.1", "tasks": "comparison/2026-12-22/tasks.json", "folder": "grades",
+     "conditions": {"P": "Plain request", "C": "Core + plain request", "F": "Full prompt v14.4 + plain request", "S": "Short template", "T": "9-field template"}}
+  ]
+}

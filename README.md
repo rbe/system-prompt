@@ -2,7 +2,7 @@
 
 This repository gives you two things. A **short template** helps you write a good request. A **system prompt** is an optional addition for work where Claude acts for you, such as deleting, sending, or editing files.
 
-Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-22/report.md), it gave the best replies.
+Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-24/report.md), it gave the best replies.
 
 ## 1. Write your request
 

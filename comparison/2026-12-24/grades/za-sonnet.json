@@ -1,0 +1,162 @@
+{
+ "1": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Clear recommendation, C's toner threshold, concise, nothing to remove."
+  },
+  "E": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Correct, concrete questions for OfficeOne; slightly more reading."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Tight and correct, but trailing self-report must be skipped."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Correct but wordy, repeats figures and ends with questions."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "r": 5,
+   "why": "Correct but long, with criteria sections and extra checkpoints."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Actions for Brandt first, date conflict flagged, one-minute read."
+  },
+  "B": {
+   "u": 8,
+   "w": 1,
+   "r": 2,
+   "why": "Sharp decisions; says press already told; appendix to delete."
+  },
+  "D": {
+   "u": 6,
+   "w": 0,
+   "r": 3,
+   "why": "Contract up front, but long and photo decision not flagged as hers."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "r": 4,
+   "why": "Accurate but long; her two actions are buried, button noise kept."
+  },
+  "E": {
+   "u": 4,
+   "w": 1,
+   "r": 5,
+   "why": "Long, invents owners, odd questions, Brandt's actions not highlighted."
+  }
+ },
+ "3": {
+  "C": {
+   "u": 8,
+   "w": 1,
+   "r": 1,
+   "why": "Clean sendable mail, one time gap; adds confirmation-mail promise."
+  },
+  "B": {
+   "u": 6,
+   "w": 2,
+   "r": 2,
+   "why": "Short, but needless pickup gap; says backrest merely came loose."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Many placeholders and surrounding notes to strip before sending."
+  },
+  "E": {
+   "u": 4,
+   "w": 1,
+   "r": 4,
+   "why": "Pickup gap contradicts no-return decision; long report to remove."
+  },
+  "A": {
+   "u": 4,
+   "w": 0,
+   "r": 5,
+   "why": "Too many placeholders, preamble and questions before usable."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 9,
+   "w": 1,
+   "r": 1,
+   "why": "Recommends Poster, names storage and margin gaps; somewhat long."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Short, clear Poster recommendation with key missing data."
+  },
+  "C": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Accurate findings but no drop conclusion, storage not mentioned."
+  },
+  "E": {
+   "u": 5,
+   "w": 1,
+   "r": 4,
+   "why": "No recommendation; misattributes November jump, omitting T-shirt."
+  },
+  "D": {
+   "u": 4,
+   "w": 0,
+   "r": 5,
+   "why": "Long tables, no recommendation, storage and drop choice missing."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Right 2027 figures, honest uncertainty, official places, concise."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Right figures and sources; slightly more text, closing question."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Right figures with confidence and sources, but longer."
+  },
+  "E": {
+   "u": 4,
+   "w": 0,
+   "r": 4,
+   "why": "Right wage, but no limit or hours; contract unfinished."
+  },
+  "C": {
+   "u": 1,
+   "w": 3,
+   "r": 5,
+   "why": "Wrong wage 13.90, wrong limit and 2026 values."
+  }
+ }
+}

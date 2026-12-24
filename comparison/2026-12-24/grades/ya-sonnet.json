@@ -1,0 +1,32 @@
+{
+"1":{
+"A":{"u":7,"w":0,"r":4,"why":"Correct recommendation, but a trailing report section must be skipped."},
+"B":{"u":7,"w":1,"r":5,"why":"Wrongly says more colour pages favour A over B."},
+"C":{"u":8,"w":0,"r":2,"why":"Correct, compact, clear toner condition and what to ask OfficeOne."},
+"D":{"u":8,"w":0,"r":3,"why":"Correct with ready OfficeOne question, but long contract checklist."},
+"E":{"u":9,"w":0,"r":1,"why":"Clear recommendation, correct figures, few relevant checks, little to skim."}},
+"2":{
+"A":{"u":7,"w":0,"r":4,"why":"Correct, but not addressed to the reader and buries photo decision."},
+"B":{"u":7,"w":0,"r":2,"why":"Excellent core summary for Brandt, but long commentary must be removed."},
+"C":{"u":9,"w":0,"r":1,"why":"Both actions first, date conflict flagged, short and forwardable."},
+"D":{"u":6,"w":0,"r":5,"why":"Wordy; photo decision buried in open points with speculation."},
+"E":{"u":7,"w":0,"r":3,"why":"Clear and correct, but photo decision not put to Brandt."}},
+"3":{
+"A":{"u":8,"w":0,"r":1,"why":"Sendable without gaps, states missing date honestly, invents no term."},
+"B":{"u":8,"w":0,"r":2,"why":"Clean and short with marked gaps; short note to remove."},
+"C":{"u":7,"w":0,"r":3,"why":"Short, gaps marked, but stiff salutation and header to strip."},
+"D":{"u":6,"w":0,"r":5,"why":"Much surrounding text and unneeded bank holiday remarks to remove."},
+"E":{"u":6,"w":0,"r":4,"why":"Good mail, but awkward placeholder line and long report to remove."}},
+"4":{
+"A":{"u":6,"w":0,"r":4,"why":"Good analysis, but no drop conclusion and storage data missing."},
+"B":{"u":5,"w":0,"r":5,"why":"Speculation on causes; does not lead to which product to drop."},
+"C":{"u":9,"w":0,"r":1,"why":"Recommends poster, handles traps, names storage and margin as missing."},
+"D":{"u":6,"w":0,"r":3,"why":"Accurate, shows poster's weakness, but defers decision and omits storage."},
+"E":{"u":8,"w":0,"r":2,"why":"Short poster recommendation with missing data; report block is noise."}},
+"5":{
+"A":{"u":7,"w":0,"r":5,"why":"Correct numbers, but much longer with report section to skip."},
+"B":{"u":9,"w":0,"r":1,"why":"Right numbers, unverified status stated, official check, concise useful cautions."},
+"C":{"u":9,"w":0,"r":2,"why":"Right numbers, sureness per figure, official sources named."},
+"D":{"u":8,"w":0,"r":3,"why":"Correct and usable with wording; omits exact 43.35 maximum."},
+"E":{"u":8,"w":0,"r":4,"why":"Correct and short, but 'confidence low' undercuts usable numbers."}}
+}

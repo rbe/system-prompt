@@ -10,7 +10,7 @@ This folder holds only the reports on the current versions.
 | [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 
-The [comparison with plain Claude](../../comparison/2026-12-22/report.md) of 22 December 2026 covers the prompts and both templates, so it has its own folder.
+The [comparison with plain Claude](../../comparison/2026-12-24/report.md) of 24 December 2026 covers the prompts and both templates, so it has its own folder.
 
 ## Reports on older versions
 

@@ -1,4 +1,5 @@
 """Print the average rank, the usefulness and the wrong statements per condition of a comparison.
+If the conditions include P (the plain request), also print the difference in rank from P.
 
 Usage: python3 -I tally.py <tasks.json> <key.json> <folder with the judgements>
 Example: python3 -I tally.py 2026-12-22/tasks.json 2026-12-22/key.json 2026-12-22/grades
@@ -56,6 +57,22 @@ def main(tasks_file, key_file, folder):
     show("all")
     for n in kind:
         show(f"task {n} {kind[n]}", n=n)
+    if "P" in conditions:
+        show_difference(rows, conditions, kind)
+
+
+def show_difference(rows, conditions, tasks):
+    """Print how far each condition ranks from P, and on how many tasks it ranks better or worse."""
+    print("rank minus rank of P / tasks better / tasks worse")
+    for model in dict.fromkeys(r["model"] for r in rows):
+        cells = []
+        for c in conditions:
+            if c == "P":
+                continue
+            diffs = [sum((r["condition"] == c) * r["r"] - (r["condition"] == "P") * r["r"]
+                         for r in rows if r["model"] == model and r["n"] == n) / len(JUDGES) for n in tasks]
+            cells.append(f"{c}: {sum(diffs) / len(diffs):+.2f}/{sum(d < 0 for d in diffs)}/{sum(d > 0 for d in diffs)}")
+        print(f"{model:34}", *cells)
 
 
 if __name__ == "__main__":

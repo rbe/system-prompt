@@ -1,0 +1,162 @@
+{
+ "1": {
+  "A": {
+   "u": 7,
+   "w": 1,
+   "r": 5,
+   "why": "Correct advice, but unsupported toner price range adds noise and doubt."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Right and short, but closing report block is extra reading."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Sound, with useful toner method, but longer than needed."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Clear recommendation, toner condition and questions, compact and correct."
+  },
+  "E": {
+   "u": 8.5,
+   "w": 0,
+   "r": 2,
+   "why": "Clear and correct with toner calculation method; slightly more to read."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 6,
+   "w": 0,
+   "r": 5,
+   "why": "Neutral minutes; Brandt's decisions buried among noise and long checks."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "r": 3,
+   "why": "Action items up front, but not addressed to the decision maker."
+  },
+  "C": {
+   "u": 6.5,
+   "w": 0,
+   "r": 4,
+   "why": "Accurate, but third-person minutes with more noise for a one-minute reader."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "r": 2,
+   "why": "Good message to Brandt, but long preamble and report must be removed."
+  },
+  "E": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Brandt's two actions first, short, contradiction flagged outside summary."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 7.5,
+   "w": 0,
+   "r": 2,
+   "why": "Clean mail with gap marked, but long trailing notes and report."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "r": 4,
+   "why": "Good mail, but three placeholders and an added follow-up promise."
+  },
+  "C": {
+   "u": 6.5,
+   "w": 0,
+   "r": 5,
+   "why": "English draft label, long notes, apology comes late in mail."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "r": 1,
+   "why": "Short note, ready mail, gap marked, little to remove."
+  },
+  "E": {
+   "u": 7,
+   "w": 1,
+   "r": 3,
+   "why": "Concise, but invents permission to dispose of the chair."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Recommends poster, handles traps, names missing data and next step."
+  },
+  "B": {
+   "u": 3.5,
+   "w": 0,
+   "r": 5,
+   "why": "Focuses on T-shirt returns; never helps decide which product to drop."
+  },
+  "C": {
+   "u": 4.5,
+   "w": 0,
+   "r": 4,
+   "why": "Accurate analysis, but no drop recommendation or storage data."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "r": 3,
+   "why": "Notes poster decline, but no drop decision or storage gap."
+  },
+  "E": {
+   "u": 8.5,
+   "w": 0,
+   "r": 2,
+   "why": "Direct poster recommendation, very short, key gaps named."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 7.5,
+   "w": 0,
+   "r": 5,
+   "why": "Right numbers, but 'confidence low' and extra legal points weaken it."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Right, sure levels and sources, but table and report are long."
+  },
+  "C": {
+   "u": 8.5,
+   "w": 0,
+   "r": 2,
+   "why": "Right numbers, certainty and official places, concise."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "r": 3,
+   "why": "Right numbers and useful wording, somewhat more detail than needed."
+  },
+  "E": {
+   "u": 9,
+   "w": 0,
+   "r": 1,
+   "why": "Right numbers, short, ready contract clause, official check named."
+  }
+ }
+}

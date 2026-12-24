@@ -2,6 +2,8 @@
 
 22 December 2026.
 
+> **24 December 2026:** a [new comparison](../2026-12-24/report.md) covers version 14.4.1 and Haiku.
+>
 > **Later on the same day:** the full prompt was changed to v14.3 because of this comparison. The same 10 tasks then ran with v14.3, and on Haiku too. The full prompt now ranks better than v14.2, but still below a plain request. The short template ranks best on all three models. See the [report on v14.3](../../system-prompt/reports/v14-3/report.md). The text below describes the first comparison, with v14.2.
 
 ## Result

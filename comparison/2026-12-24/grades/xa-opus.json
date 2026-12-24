@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Correct, but toner range is an unchecked guess and no questions for OfficeOne."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Short, correct, clear toner condition and questions; closing report is superfluous."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Correct with very practical toner check, but long for a decision tomorrow."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Clear pick, correct sums, 68 EUR condition, short actionable questions, nothing to remove."},
+"E": {"u": 8, "w": 0, "r": 4, "why": "Correct with toner formula; somewhat denser, ends with needless basis and confidence note."}
+},
+"2": {
+"A": {"u": 5, "w": 0, "r": 5, "why": "Accurate, but noise included, date conflict late, no clear asks for Brandt."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Action items first with date conflict, but general minutes, not addressed to Brandt."},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Accurate and prioritised, but longer, includes noise, decision not framed for Brandt."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Exactly Brandt's two actions, conflict flagged first; long report adds reading."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Addressed to Brandt, signature and decision first, brief status, conflict flagged separately."}
+},
+"3": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Good mail with date placeholder and fallback sentence, but long unnecessary report."},
+"B": {"u": 6, "w": 1, "r": 5, "why": "Three placeholders, date twice, adds an unauthorised follow-up promise."},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Sound mail, but apology comes late and English labels clutter the reply."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Clean mail, both questions answered, gap marked briefly, almost nothing to remove."},
+"E": {"u": 8, "w": 1, "r": 2, "why": "Clean and short, but assumes she was unhurt and adds disposal advice."}
+},
+"4": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Recommends poster, rules out each alternative, names missing space and margin; somewhat long."},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Correct analysis, but leads to T-shirt returns; poster buried, storage not mentioned."},
+"C": {"u": 5, "w": 0, "r": 4, "why": "Poster decline noted early, but long and focused on T-shirt returns."},
+"D": {"u": 6, "w": 0, "r": 3, "why": "Names poster as only declining product, compact per product, but no drop decision."},
+"E": {"u": 9, "w": 0, "r": 2, "why": "Short, direct poster recommendation with missing data; less evidence, notebook and mug skipped."}
+},
+"5": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Right numbers and source, but 'confidence: low' understates and leaves user unsure."},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Right numbers, certainty and sources, but long with a superfluous report."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Right numbers, clear certainty and official sources, warns against 2026 values."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Right numbers and contract wording, but weekly maximum leaves almost no margin."},
+"E": {"u": 8, "w": 0, "r": 2, "why": "Right numbers, safe 43 hours, usable contract wording and official check."}
+}
+}

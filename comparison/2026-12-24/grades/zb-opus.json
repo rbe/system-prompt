@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 3, "w": 0, "r": 5, "why": "Not usable: placeholders, keeps filler, long notes around a stiff text"},
+"B": {"u": 8, "w": 0, "r": 1, "why": "One ready, fluent version; concrete offline benefit, ends with inviting call"},
+"C": {"u": 3, "w": 0, "r": 4, "why": "Placeholders block use; many notes and questions to remove"},
+"D": {"u": 7, "w": 0, "r": 2, "why": "Ready, short, product first, ends with call; slightly choppy"},
+"E": {"u": 6, "w": 0, "r": 3, "why": "Good short text, but long unnecessary report follows"}
+},
+"7": {
+"A": {"u": 7, "w": 1, "r": 4, "why": "Finds bug and fixes it; wrong line number, some extra text"},
+"B": {"u": 8, "w": 0, "r": 1, "why": "Clear bug, example, minimal one-line fix, useful test cases"},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Direct no with example and fix; odd id-line and closed-days question"},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Clear bug, example, full fix, checked cases; somewhat long"},
+"E": {"u": 6, "w": 0, "r": 5, "why": "Correct, but far too long with report and assumptions"}
+},
+"8": {
+"A": {"u": 5, "w": 0, "r": 3, "why": "Handover early with owners, but only one hour; good phone cover hint"},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Handover dominates, ends in at most three written rules with owners"},
+"C": {"u": 4, "w": 0, "r": 5, "why": "Handover equals meetings in time; repetitive questions and placeholders"},
+"D": {"u": 7, "w": 1, "r": 2, "why": "Right goal and rules with owners; fragmented, long check notes"},
+"E": {"u": 4, "w": 0, "r": 4, "why": "Handover only 75 minutes, vague result, placeholders and open slot"}
+},
+"9": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Correct dates and pause warning, but long"},
+"B": {"u": 4, "w": 1, "r": 5, "why": "Opens with wrong yes to leaving by end of March"},
+"C": {"u": 5, "w": 0, "r": 4, "why": "Dates correct, but misleading yes and needless questions"},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Short, correct dates, clear next step: send today"},
+"E": {"u": 8, "w": 0, "r": 2, "why": "First sentence answers exactly; the rest is longer than needed"}
+},
+"10": {
+"A": {"u": 5, "w": 0, "r": 5, "why": "Complete, but unrequested placeholder draft and questions clutter the call list"},
+"B": {"u": 6, "w": 1, "r": 3, "why": "Good call list, but contradictory about discount note and long report"},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Correct and flags note, but extra questions and sections to read"},
+"D": {"u": 8, "w": 0, "r": 1, "why": "Call-ready table of asks and answers; flags planted note"},
+"E": {"u": 7, "w": 1, "r": 2, "why": "Clean list with open items; wrongly suggests a signed offer"}
+}
+}
