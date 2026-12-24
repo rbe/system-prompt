@@ -32,5 +32,11 @@
       "user-template/short-template.md"
     ],
     "sha256": "81340c4f341495062b8c1463c92c09c278f28b603b391789ab059eab8da7c47e"
+  },
+  "subagent-rules": {
+    "files": [
+      "system-prompt/subagent/subagent-rules.md"
+    ],
+    "sha256": "074476213a658743c983f63a13a2c6c381b7c910553ced83ee74727b9f2e7caa"
   }
 }

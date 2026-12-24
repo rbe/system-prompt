@@ -1,6 +1,6 @@
 #!/bin/sh
 # Builds the output styles of the plugin "clear-and-careful" from their prompt files,
-# writes the one version into the other components, and copies the licences into both plugins
+# writes the rules for subagents into its hook, writes the one version into the other components, and copies the licences into both plugins
 # and user-template/prompt-template.md into the plugin write-prompt.
 # scripts/update.py runs this script. Run update.py after a change, not this script alone.
 set -eu
@@ -43,6 +43,15 @@ build_style() {
 build_style system-prompt/general-system-prompt.md general "General system prompt v$prompt_version." true
 # Add more styles here, for example:
 # build_style system-prompt/core/general-system-prompt-core.md core "Always-on core of v14." false
+
+# The hook SubagentStart prints this file. Claude Code expects the text inside JSON.
+rules_dst="$root/plugins/styles/hooks/subagent-rules.json"
+{
+  printf '{"hookSpecificOutput":{"hookEventName":"SubagentStart","additionalContext":"'
+  awk '{ gsub(/[\\"]/, "\\\\&"); printf "%s\\n", $0 }' "$root/system-prompt/subagent/subagent-rules.md"
+  printf '"}}\n'
+} > "$rules_dst"
+echo "Wrote $rules_dst"
 
 # An installed plugin holds only its own folder, so the licence texts must be inside it.
 for plugin in styles write-prompt; do
