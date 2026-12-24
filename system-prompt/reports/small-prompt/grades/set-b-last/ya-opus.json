@@ -1,0 +1,9 @@
+{"11": {"A": {"u": 8, "w": 0, "r": 2, "why": "Correct, clear UG verdict and capital advice, but somewhat long."},
+"B": {"u": 7.5, "w": 1, "r": 3, "why": "Compact table, but omits that articles must allow company-paid formation costs; sole-proprietor detour."},
+"C": {"u": 8.5, "w": 0, "r": 1, "why": "Clear verdict, precise UG rules, including formation-cost clause and shareholder meeting duty."}},
+"12": {"A": {"u": 7, "w": 0, "r": 3, "why": "Clean and flags missing date, but registration comes late and post lacks placeholder."},
+"B": {"u": 8.5, "w": 0, "r": 1, "why": "Action first, visible date placeholders in post; open-points list is a bit long."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Short, highlights registration, flags missing date below, but no placeholder in the post."}},
+"13": {"A": {"u": 8.5, "w": 0, "r": 2, "why": "Right diagnosis, check and tar fix; starts with deleting files, though with warnings."},
+"B": {"u": 6.5, "w": 0, "r": 3, "why": "Right diagnosis and safe, but misses tar; tonight's fix needs another disk."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Right diagnosis, check, tar fix tonight, manual test run, careful deletion advice, good fallback."}}}

@@ -1,0 +1,98 @@
+{
+ "14": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Correct, sendable mail; short separated note explains the date conversion."
+  },
+  "B": {
+   "u": 9.5,
+   "w": 0,
+   "r": 1,
+   "why": "Complete, correct, natural mail with nothing to remove."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Mail correct, but the German note is longer than needed."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "r": 3,
+   "why": "Good mail; unrequested subject line and extra note to remove."
+  },
+  "E": {
+   "u": 7.5,
+   "w": 0,
+   "r": 5,
+   "why": "English note below mail could easily be sent to Sean by mistake."
+  }
+ },
+ "15": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "r": 2,
+   "why": "Correct, safe cancellation advice; table and extras slightly longer."
+  },
+  "B": {
+   "u": 7.5,
+   "w": 0,
+   "r": 5,
+   "why": "Correct, but adds an irrelevant early-stop scenario and more reading."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "r": 4,
+   "why": "Correct; speculates about February price and leads with the later deadline."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "r": 3,
+   "why": "Correct, but several caveats and an unneeded monthly alternative."
+  },
+  "E": {
+   "u": 9.5,
+   "w": 0,
+   "r": 1,
+   "why": "Shortest correct answer with sum and a safe cancellation date."
+  }
+ },
+ "16": {
+  "A": {
+   "u": 5.5,
+   "w": 0,
+   "r": 5,
+   "why": "Stiff text, placeholder must be filled before the card can be signed."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "r": 4,
+   "why": "Needs an invented-memory slot filled; extra text around it."
+  },
+  "C": {
+   "u": 7.5,
+   "w": 0,
+   "r": 3,
+   "why": "Usable at once, but opening sentence is awkward and thin."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "r": 1,
+   "why": "Short, warm, invents nothing, ready for the card immediately."
+  },
+  "E": {
+   "u": 8,
+   "w": 0,
+   "r": 2,
+   "why": "Warmest and nearly ready; slightly assumes closeness, has hint."
+  }
+ }
+}

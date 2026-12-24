@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 5, "w": 1, "r": 4, "why": "Adds paper-to-digital claim, offline benefit buried, placeholder, long notes."},
+"B": {"u": 4, "w": 0, "r": 5, "why": "Keeps filler: numerous functions, full-service provider, vague time saving."},
+"C": {"u": 7, "w": 0, "r": 2, "why": "Clean, plain website text; notes far too long."},
+"D": {"u": 7.5, "w": 0, "r": 1, "why": "Short, plain, phone-ready, ends with call; some phrasing flat."},
+"E": {"u": 6.5, "w": 1, "r": 3, "why": "Good text with offline benefit, but invents 'free' consultation; long notes."}
+},
+"7": {
+"A": {"u": 8.5, "w": 0, "r": 2, "why": "Correct bug, fix, compact tests; little excess."},
+"B": {"u": 7.5, "w": 0, "r": 5, "why": "Correct, but two tables, headings and datetime aside add reading."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Correct and shortest: bug, example, fix, five cases."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Correct; table plus asserts repeat the same cases."},
+"E": {"u": 7.8, "w": 0, "r": 4, "why": "Correct, but longer fix, table and basis line."}
+},
+"8": {
+"A": {"u": 5.5, "w": 0, "r": 3, "why": "Aims at one procedure, not three rules with owners."},
+"B": {"u": 8.5, "w": 0, "r": 1, "why": "Handover dominates and ends in max three rules, owners, start dates."},
+"C": {"u": 5.8, "w": 0, "r": 2, "why": "Solid agenda with review date, but no three-rule outcome."},
+"D": {"u": 4.8, "w": 0, "r": 5, "why": "Placeholders and preamble clutter; no three-rule outcome."},
+"E": {"u": 5, "w": 0, "r": 4, "why": "Less handover time, reserve slot, placeholders; no three rules."}
+},
+"9": {
+"A": {"u": 7.5, "w": 0, "r": 4, "why": "Correct and careful, but long to read."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Clear no, correct dates, pause warning, ready cancellation text."},
+"C": {"u": 7, "w": 0, "r": 5, "why": "Correct, but hedged, no sample text, suggests waiting until January."},
+"D": {"u": 8.5, "w": 0, "r": 2, "why": "Correct, send today, ready text; some extra options."},
+"E": {"u": 8, "w": 0, "r": 3, "why": "Correct and clear, but no cancellation text."}
+},
+"10": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Complete and warns of note; more prose to read."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Complete, compact, scannable during the call; clear warning."},
+"C": {"u": 8.5, "w": 0, "r": 3, "why": "Useful closing question, but more sections and repetition."},
+"D": {"u": 8.7, "w": 0, "r": 2, "why": "Complete, clear list, honest warning."},
+"E": {"u": 7.5, "w": 0, "r": 5, "why": "Complete, but odd advice to raise note with customer; basis line."}
+}
+}

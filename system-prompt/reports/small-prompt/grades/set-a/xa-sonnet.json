@@ -1,0 +1,37 @@
+{
+"1":{
+"A":{"u":8,"w":0,"r":3,"why":"Correct, clear condition, useful toner example; slightly more to read."},
+"B":{"u":8,"w":0,"r":2,"why":"Correct, concrete toner check and clear fallback; somewhat long."},
+"C":{"u":9,"w":0,"r":1,"why":"Clear, correct, shortest; states C condition and fallback."},
+"D":{"u":7,"w":0,"r":5,"why":"Adds unverified toner price range; no real question for OfficeOne."},
+"E":{"u":8,"w":0,"r":4,"why":"Correct with fallback; ends with removable basis and confidence lines."}
+},
+"2":{
+"A":{"u":7,"w":0,"r":3,"why":"Contract and date conflict up front; photo decision filed as merely open."},
+"B":{"u":6,"w":0,"r":4,"why":"Accurate but long; photo decision split, not put to Mrs Brandt."},
+"C":{"u":9,"w":0,"r":1,"why":"Puts both actions to Mrs Brandt; date conflict sits outside summary."},
+"D":{"u":5,"w":0,"r":5,"why":"Noise listed as open points; contradiction and warnings buried at bottom."},
+"E":{"u":8,"w":0,"r":2,"why":"Contract, date conflict and photo issue together, concise."}
+},
+"3":{
+"A":{"u":6,"w":0,"r":5,"why":"Heavy preamble and English confidence footer to strip before sending."},
+"B":{"u":9,"w":0,"r":1,"why":"Clean mail, gap clearly flagged, little to remove."},
+"C":{"u":8,"w":0,"r":2,"why":"Good mail; trailing note to remove, useful payment-method check."},
+"D":{"u":7,"w":1,"r":3,"why":"Clean, but adds unasked permission to dispose of the chair."},
+"E":{"u":6,"w":1,"r":4,"why":"Three placeholders, extra follow-up promise, notes before and after."}
+},
+"4":{
+"A":{"u":6,"w":0,"r":5,"why":"Centres on T-shirt returns and speculative causes; poster barely weighed."},
+"B":{"u":7,"w":0,"r":2,"why":"Poster decline clear early; no drop advice, margin gap named."},
+"C":{"u":9,"w":0,"r":1,"why":"Directly recommends poster, handles traps, names storage and margin data."},
+"D":{"u":6,"w":0,"r":4,"why":"Notes poster decline, but steers toward T-shirt returns; storage missing."},
+"E":{"u":7,"w":0,"r":3,"why":"Concise and correct, poster flagged; no drop advice or storage."}
+},
+"5":{
+"A":{"u":9,"w":0,"r":1,"why":"Right numbers, honest certainty, two official checks, easy to use."},
+"B":{"u":7,"w":0,"r":5,"why":"Right numbers but self-rated low confidence and dense caveats."},
+"C":{"u":8,"w":0,"r":2,"why":"Right, compact, names official check and relevant pitfalls."},
+"D":{"u":8,"w":0,"r":4,"why":"Right with wording; 10-hour week leaves no margin, more reading."},
+"E":{"u":8,"w":0,"r":3,"why":"Right, usable clause with wage adjustment, official check."}
+}
+}

@@ -10,6 +10,7 @@ This folder holds only the reports on the current versions.
 | [gaps-after-text/](gaps-after-text/report.md) | The rules on placeholders and on the Basis line that version 14.5 changes: 16 tests on Opus, Sonnet and Haiku, and a comparison with 14.4. It ranks better, but test 04 on Opus passes 6 of 8 against 8 of 8. |
 | [basis-placeholder/](basis-placeholder/report.md) | Narrower rules for the Basis line and placeholders: not adopted. They rank better, but Sonnet and Haiku then leave out missing facts in test 22. |
 | [parts-as-skills/](parts-as-skills/report.md) | Six parts of the full prompt as skills, on Opus, Sonnet and Haiku: none is better than a plain request with one more sentence. |
+| [small-prompt/](small-prompt/report.md) | A prompt of about five rules in place of the full prompt and the core, with the hook and the short template: not adopted, because it ranks below a plain request. Only the rule on deleting changed what Claude does. |
 | [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 

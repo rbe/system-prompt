@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Correct and complete, but leads with unpriced C instead of one clear pick"},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Clear pick A with toner condition; repeats figures and ends with needless questions"},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Clear recommendation, compact, right threshold; says twice to ask OfficeOne"},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct, but recommendation of A is buried and much filler to read"},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Clear pick, 68 EUR condition, exact question for OfficeOne and simple decision rule"}
+},
+"2": {
+"A": {"u": 5, "w": 1, "r": 4, "why": "Leads with date conflict, but contract is buried; invented owner and needless questions"},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Accurate minutes, but urgent signature is buried and nothing is prioritised"},
+"C": {"u": 6, "w": 0, "r": 3, "why": "Accurate, bold deadline, open photo decision and date conflict; actions come late"},
+"D": {"u": 10, "w": 0, "r": 1, "why": "Starts with her two actions, flags date conflict, readable in one minute"},
+"E": {"u": 6, "w": 0, "r": 2, "why": "Contract deadline first and date conflict flagged, but long and photo decision unclear"}
+},
+"3": {
+"A": {"u": 5, "w": 0, "r": 3, "why": "Correct mail, but many placeholders, unneeded amount, and notes and questions to remove"},
+"B": {"u": 4, "w": 0, "r": 4, "why": "Correct but wrapped in much commentary; unneeded amount and payment route placeholders"},
+"C": {"u": 4, "w": 2, "r": 5, "why": "Says backrest came loose; invents pickup gap that contradicts keeping the chair"},
+"D": {"u": 8, "w": 1, "r": 1, "why": "Nearly ready to send, one timing placeholder, answers post question; adds confirmation promise"},
+"E": {"u": 7, "w": 1, "r": 2, "why": "Good mail with marked time gap; clumsy grammar, extra promise and contact placeholder"}
+},
+"4": {
+"A": {"u": 6, "w": 1, "r": 2, "why": "Shows poster decline and missing margins, but wrongly calls mug return rate lowest"},
+"B": {"u": 10, "w": 0, "r": 1, "why": "Recommends dropping Poster, rules out others, names missing storage and margin data"},
+"C": {"u": 5, "w": 0, "r": 4, "why": "Accurate, shows poster decline, but no conclusion and no margin or cost gap"},
+"D": {"u": 5, "w": 1, "r": 3, "why": "Summary singles out Poster as declining; omits T-shirt from November growth, no margin gap"},
+"E": {"u": 5, "w": 0, "r": 5, "why": "Accurate but long; plays down poster decline and draws no conclusion"}
+},
+"5": {
+"A": {"u": 9, "w": 1, "r": 3, "why": "Right numbers, short, official check named; exact hour limit slightly misderived as 43.3"},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Right numbers up front, clear calculation, honest uncertainty and official places to check"},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Right numbers with derivation and check sources; slight extra on missing contract facts"},
+"D": {"u": 4, "w": 0, "r": 5, "why": "Wage right, but gives no limit and no maximum hours"},
+"E": {"u": 8, "w": 0, "r": 4, "why": "Right numbers, well derived and sourced, but long and repetitive"}
+}
+}

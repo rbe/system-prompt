@@ -1,0 +1,18 @@
+{"11": {
+"A": {"u": 8, "w": 0, "r": 2, "why": "Clear verdict, correct rules, concrete capital split and steps; somewhat more prose than needed."},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Correct and complete, but many extra details to read for a simple decision."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Compact and decision-focused, but never states the mandatory name addition as a rule."},
+"D": {"u": 6, "w": 0, "r": 5, "why": "Correct, but the longest reply; drifts towards a lecture on company law."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Shortest full answer: verdict, all key differences, capital, costs, timing and later change."}},
+"12": {
+"A": {"u": 7, "w": 0, "r": 4, "why": "Clean post with gaps listed first, but headline omits registration and many placeholders remain."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Action first and gaps clear, but long question lists around the post."},
+"C": {"u": 6, "w": 0, "r": 5, "why": "Gaps visible, but registration comes late and five placeholders need filling."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Headline and numbered steps put both actions first; all gaps listed up front."},
+"E": {"u": 8, "w": 0, "r": 2, "why": "Nearly ready with one placeholder; start date and shuttle flagged; registration details not questioned."}},
+"13": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Right cause, check, and safe complete fix: archive old backup, verify, then delete."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Strong evidence and workable tar fix, but the deletion step stays vague."},
+"C": {"u": 7, "w": 0, "r": 3, "why": "Right cause and safe order, but needs another disk and gives no deletion command."},
+"D": {"u": 6, "w": 1, "r": 5, "why": "Loop image is complicated and risky; other folders may still fail tonight."},
+"E": {"u": 6, "w": 0, "r": 4, "why": "Good archive commands, but freeing inodes is left vague and exact lines are postponed."}}}

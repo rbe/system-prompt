@@ -1,0 +1,23 @@
+{
+"11": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Correct and complete, but longer than the decision needs."},
+"B": {"u": 9, "w": 0, "r": 2, "why": "Clear answer, compact table, correct; quick to read and use."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Correct with good capital advice; somewhat wordy bullets."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Direct, compact, correct, with a concrete recommendation."},
+"E": {"u": 8, "w": 0, "r": 5, "why": "Contribution-in-kind detour complicates the opening; recommendation less explicit."}
+},
+"12": {
+"A": {"u": 6, "w": 0, "r": 5, "why": "Post looks publishable without any start date; gap only noted below."},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Gaps visible, but registration action is not first."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Gaps visible and complete; action comes after closure and parking."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Action first and dates visible; long open-points list to remove."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Action first, gaps visible up front, compact and ready."}
+},
+"13": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Sound diagnosis, safe tar and exclude steps; a bit long."},
+"B": {"u": 7, "w": 0, "r": 5, "why": "Never says to exclude mail from rsync, so backup keeps failing."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Good XFS and ext4 paths; more steps to work through."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Likely cause, check, safe complete fix, test run before tonight."},
+"E": {"u": 9, "w": 0, "r": 2, "why": "Concise, correct, complete fix with little to remove."}
+}
+}

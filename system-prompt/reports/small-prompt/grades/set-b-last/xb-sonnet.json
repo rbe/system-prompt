@@ -1,0 +1,17 @@
+{
+"14": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct mail, but subject line and longer notes mean more to read."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Clean, correct mail with the shortest useful note."},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Correct mail; order-number tip helpful, '(calendar week 2)' slightly superfluous."}
+},
+"15": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Right choice, but cancellation date is buried and calendar-year case missed."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Verdict, sum and cancellation date up front; clear table, honest caveat."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Correct with safe date, but main deadline takes more reading."}
+},
+"16": {
+"A": {"u": 8, "w": 0, "r": 1, "why": "Short, usable at once, invents nothing, one brief hint."},
+"B": {"u": 7, "w": 0, "r": 2, "why": "Usable and warm without invented facts, but longer follow-up questions."},
+"C": {"u": 6, "w": 1, "r": 3, "why": "Warmest, but invents Petra's help and good humour."}
+}
+}

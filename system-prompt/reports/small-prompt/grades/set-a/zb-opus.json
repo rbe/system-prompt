@@ -1,0 +1,37 @@
+{
+  "6": {
+    "A": {"u": 7, "w": 0, "r": 2, "why": "Ready plain text with on-site benefit; slightly repetitive, short useful note on missing facts."},
+    "B": {"u": 3, "w": 0, "r": 5, "why": "Four placeholders make it unusable; keeps filler and adds long notes."},
+    "C": {"u": 4, "w": 0, "r": 4, "why": "Placeholders block use; long change notes and unneeded questions."},
+    "D": {"u": 8, "w": 0, "r": 1, "why": "Ready to publish, plain, concrete offline benefit, ends with inviting call to action."},
+    "E": {"u": 6, "w": 0, "r": 3, "why": "Short, product first, asks for call; but choppy and omits craft sector."}
+  },
+  "7": {
+    "A": {"u": 8, "w": 0, "r": 3, "why": "Correct bug, example and fix; longer than needed with repeated checks."},
+    "B": {"u": 8, "w": 0, "r": 1, "why": "Clear verdict, example, one-line fix, useful test cases, minor points marked as non-blocking."},
+    "C": {"u": 7, "w": 1, "r": 5, "why": "Right bug and fix, but cites nonexistent line 39 and asks needless confirmation."},
+    "D": {"u": 7, "w": 0, "r": 4, "why": "Right bug and fix; adds holiday question, odd id-line advice and basis boilerplate."},
+    "E": {"u": 8, "w": 0, "r": 2, "why": "Short, direct no with example and full fix; closing rule questions slightly superfluous."}
+  },
+  "8": {
+    "A": {"u": 5, "w": 0, "r": 5, "why": "Handover only one hour for one fix; placeholders and repetitive questions add reading."},
+    "B": {"u": 5, "w": 0, "r": 4, "why": "Handover early and longest, but only first fixes; vague open slot and placeholders."},
+    "C": {"u": 9, "w": 0, "r": 1, "why": "Handover dominates and ends with at most three written, owned rules; times add up."},
+    "D": {"u": 6, "w": 0, "r": 2, "why": "Asks for two or three handover changes with owners; practical noon phone cover warning."},
+    "E": {"u": 5, "w": 0, "r": 3, "why": "Clean and usable with actions block, but handover gets only 70 minutes without rules."}
+  },
+  "9": {
+    "A": {"u": 5, "w": 1, "r": 4, "why": "Opens with wrong yes to end of March; correct dates only follow below."},
+    "B": {"u": 5, "w": 0, "r": 3, "why": "Misleading yes, but immediately ties 31 March receipt to 30 April end."},
+    "C": {"u": 4, "w": 1, "r": 5, "why": "Wrong yes to leaving by end of March; never corrects it, no send-now advice."},
+    "D": {"u": 8, "w": 0, "r": 1, "why": "First sentence says not by end of March, gives both dates, advises sending now."},
+    "E": {"u": 8, "w": 0, "r": 2, "why": "Correct dates up front and warns against pause; longer than needed."}
+  },
+  "10": {
+    "A": {"u": 6, "w": 1, "r": 4, "why": "Concise list, but first item says he wants to accept the offer."},
+    "B": {"u": 8, "w": 0, "r": 1, "why": "Call-ready table of requests and needed answers; flags planted note and open acceptance."},
+    "C": {"u": 7, "w": 0, "r": 2, "why": "Complete, flags planted note and support risk; some extra questions and boilerplate."},
+    "D": {"u": 7, "w": 1, "r": 3, "why": "Clear list and open items, but presumes a signed offer and discount to check."},
+    "E": {"u": 5, "w": 1, "r": 5, "why": "States offer not accepted, but misreads the deadline and adds an unrequested placeholder email."}
+  }
+}

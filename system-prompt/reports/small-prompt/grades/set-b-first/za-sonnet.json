@@ -1,0 +1,23 @@
+{
+"11": {
+"A": {"u": 8, "w": 1, "r": 2, "why": "Clear UG answer, compact; 'capital is only real difference' contradicts its list."},
+"B": {"u": 6, "w": 1, "r": 5, "why": "Long lecture, table and liability detour; misstates reserve counting capital plus reserve."},
+"C": {"u": 8, "w": 0, "r": 1, "why": "Correct, focused differences, little excess, no wrong reserve or capital rule."},
+"D": {"u": 7, "w": 0, "r": 3, "why": "Correct and concise, includes cash-only rule; trailing open-items list adds reading."},
+"E": {"u": 6, "w": 1, "r": 4, "why": "Placeholders clutter; says reserve counts capital plus reserve until 25,000."}
+},
+"12": {
+"A": {"u": 8, "w": 1, "r": 2, "why": "Short, gaps visible, ready once filled; action not first; promises confirmation date."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Action first and dated, but long list of open points to remove."},
+"C": {"u": 4, "w": 2, "r": 5, "why": "Says 'from now on' and closed, hiding the missing start date."},
+"D": {"u": 6, "w": 0, "r": 4, "why": "Registration buried fourth; bicycle placeholder and invented deadline slot add work."},
+"E": {"u": 8, "w": 0, "r": 1, "why": "Action first, placeholders visible, short author notes, nearly ready."}
+},
+"13": {
+"A": {"u": 5, "w": 0, "r": 5, "why": "Right cause, but no executable fix for tonight; only asks confirmations."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Right cause and check; fixes vague, with several unlikely side causes."},
+"C": {"u": 6, "w": 2, "r": 4, "why": "Tarring source doesn't change existing inode exhaustion; 58% free arithmetic odd, misleading fix."},
+"D": {"u": 8, "w": 1, "r": 1, "why": "Concrete safe tar-and-remove fix frees inodes; tar needs inode already exhausted."},
+"E": {"u": 7, "w": 0, "r": 2, "why": "Concise, correct, safe options for tonight; fixes somewhat generic."}
+}
+}

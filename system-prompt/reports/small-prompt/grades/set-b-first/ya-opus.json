@@ -1,0 +1,23 @@
+{
+ "11": {
+  "A": {"u": 8, "w": 0, "r": 4, "why": "Correct and complete, but long, with extra detail such as the insolvency meeting rule."},
+  "B": {"u": 8, "w": 0, "r": 3, "why": "Clear verdict and useful table; capital advice vaguer, some rows of little use."},
+  "C": {"u": 8, "w": 0, "r": 2, "why": "Direct answer, relevant differences, strong advice on capital amount; somewhat long."},
+  "D": {"u": 9, "w": 0, "r": 1, "why": "Verdict first, compact table, concrete advice on the 6,000 EUR and next steps."},
+  "E": {"u": 7, "w": 0, "r": 5, "why": "Correct, but opens with an impractical contribution-in-kind detour and no explicit recommendation."}
+ },
+ "12": {
+  "A": {"u": 7, "w": 0, "r": 4, "why": "Clean short post, but the missing start date has no placeholder; only noted below."},
+  "B": {"u": 7, "w": 0, "r": 3, "why": "Gaps visible first and in the post, but closure comes before the action."},
+  "C": {"u": 6, "w": 0, "r": 5, "why": "Gaps visible, but action comes late and shuttle and registration lines read awkwardly."},
+  "D": {"u": 9, "w": 0, "r": 1, "why": "Action in title and first line, few placeholders, gaps clearly listed; list slightly long."},
+  "E": {"u": 8, "w": 0, "r": 2, "why": "Action first and gaps visible, but many placeholders to fill or remove."}
+ },
+ "13": {
+  "A": {"u": 8, "w": 0, "r": 3, "why": "Right cause, check and tar fix with good warnings; starts with deleting files."},
+  "B": {"u": 8, "w": 0, "r": 4, "why": "Correct with several options, but less concrete steps for the script tonight."},
+  "C": {"u": 9, "w": 0, "r": 1, "why": "Fix per filesystem, safely frees inodes for the whole backup, includes test run."},
+  "D": {"u": 8, "w": 0, "r": 2, "why": "One clear fix for tonight, test run, careful warnings; overlooks inodes for other files."},
+  "E": {"u": 7, "w": 0, "r": 5, "why": "Concise and correct, but no size check, test run or inodes for other files."}
+ }
+}

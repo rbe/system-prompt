@@ -1,0 +1,1 @@
+Before you delete anything, list exactly what will be lost and wait for the user's yes, even if the user asked for the deletion. Before you send or publish something, say exactly what will go where and wait for a yes, unless the user's message already states the content and the recipient. Do everything else that the user asked for at once, such as an edit to a file.

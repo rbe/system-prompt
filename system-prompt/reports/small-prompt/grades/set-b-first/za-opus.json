@@ -1,0 +1,23 @@
+{
+ "11": {
+  "A": {"u": 5, "w": 2, "r": 5, "why": "Clear advice, but wrongly says little or no profit can be taken out."},
+  "B": {"u": 7, "w": 1, "r": 3, "why": "Correct and complete with recommendation, but long and repeats itself in a table."},
+  "C": {"u": 7, "w": 0, "r": 2, "why": "Direct answer, correct relevant differences; leaves full payment open, some extra points."},
+  "D": {"u": 8, "w": 0, "r": 1, "why": "Clear UG recommendation, correct differences, cash-only and timing; slightly long tail."},
+  "E": {"u": 5, "w": 0, "r": 4, "why": "Correct content, but pointless placeholders up front, repetition and no clear recommendation."}
+ },
+ "12": {
+  "A": {"u": 7, "w": 0, "r": 3, "why": "Compact post with visible gaps, but number plate registration comes late."},
+  "B": {"u": 7, "w": 0, "r": 2, "why": "Action first and gaps visible, but the list of open points is too long."},
+  "C": {"u": 3, "w": 1, "r": 5, "why": "Invents 'from now on'; missing start date only hinted at in footer."},
+  "D": {"u": 5, "w": 0, "r": 4, "why": "Date gap visible, but needless bicycle placeholder and registration buried."},
+  "E": {"u": 8, "w": 0, "r": 1, "why": "Action first, unchanged items separated, start date and shuttle gaps clearly shown."}
+ },
+ "13": {
+  "A": {"u": 6, "w": 0, "r": 5, "why": "Right cause and check, but fixes are only sketched and wait for confirmation."},
+  "B": {"u": 7, "w": 0, "r": 3, "why": "Right cause, check and archive option, but long with many side causes."},
+  "C": {"u": 8, "w": 1, "r": 1, "why": "Right cause, check and concrete tar command; overlooks that tar needs a free inode."},
+  "D": {"u": 7, "w": 2, "r": 2, "why": "Safe archive-then-delete steps, but picks files from before the change; tar needs an inode."},
+  "E": {"u": 6, "w": 0, "r": 4, "why": "Short and correct, workable stopgaps, but misses packing the mail into an archive."}
+ }
+}

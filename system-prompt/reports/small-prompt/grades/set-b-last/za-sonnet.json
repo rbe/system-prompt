@@ -1,0 +1,9 @@
+{"11": {"A": {"u": 9, "w": 0, "r": 1, "why": "Correct, compact, clear UG decision with only the differences that matter."},
+"B": {"u": 6, "w": 1, "r": 3, "why": "Long; wrongly ties reserve duty to reserve reaching 25,000 EUR."},
+"C": {"u": 7, "w": 1, "r": 2, "why": "Clear and short, but wrongly allows 'haftungsbeschränkt' alone as name suffix."}},
+"12": {"A": {"u": 4, "w": 1, "r": 3, "why": "Invents 'From now on'; hides missing start date in a footnote."},
+"B": {"u": 8, "w": 0, "r": 1, "why": "Action first, start date and shuttle gaps visible; trailing notes too long."},
+"C": {"u": 7, "w": 0, "r": 2, "why": "Shows date gap, but registration action buried at end; garbled walk sentence."}},
+"13": {"A": {"u": 7, "w": 0, "r": 1, "why": "Correct inode diagnosis, concise, safe; tonight's fix is only loosely specified."},
+"B": {"u": 6, "w": 1, "r": 2, "why": "Concrete tar fix, but creating the archive fails with zero free inodes."},
+"C": {"u": 6, "w": 0, "r": 3, "why": "Right diagnosis, but diluted by unlikely causes and vague, unranked fixes."}}}

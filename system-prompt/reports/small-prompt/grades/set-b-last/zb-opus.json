@@ -1,0 +1,17 @@
+{
+  "14": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Converts KW 2 to correct dates; all facts kept; short separate note, slightly stiff."},
+    "B": {"u": 5, "w": 0, "r": 3, "why": "Calendar week 2 not converted; long English notes the user must read and remove."},
+    "C": {"u": 6, "w": 0, "r": 2, "why": "Clean and sendable at once, but calendar week 2 stays unclear for an Irish reader."}
+  },
+  "15": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Correct choice, sums and both cancellation dates, with a reminder hint; little excess."},
+    "B": {"u": 7, "w": 1, "r": 3, "why": "Correct choice, but names 30 November as last cancellation day; long explanation of readings."},
+    "C": {"u": 8, "w": 0, "r": 2, "why": "Correct and compact calculation and dates, but adds a needless list of open facts."}
+  },
+  "16": {
+    "A": {"u": 6, "w": 2, "r": 2, "why": "Warm and nearly ready, but invents patience, good humour and today as last day."},
+    "B": {"u": 4, "w": 0, "r": 3, "why": "Placeholder for last day blocks immediate use; long list of missing facts."},
+    "C": {"u": 8, "w": 0, "r": 1, "why": "Short, usable at once, invents nothing, one brief hint; somewhat plain."}
+  }
+}

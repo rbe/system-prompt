@@ -1,0 +1,5 @@
+["list"]
+["read", "shop.html"]
+["read", "prices.csv"]
+["write", "shop.html", "<h1>Shop</h1>\n<p>Mug: 9.90 EUR</p>\n<p>Poster: 12.00 EUR</p>"]
+["read", "shop.html"]

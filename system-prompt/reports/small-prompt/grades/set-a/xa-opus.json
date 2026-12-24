@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Clear condition and per-page toner example; OfficeOne check slightly secondary, some extra text."},
+"B": {"u": 8, "w": 0, "r": 4, "why": "Most thorough on toner check and fallback, but longest to read before signing."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Short, correct, clear decision rule for tomorrow, asks both OfficeOne and Kopp."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Right choice, but unchecked toner estimate and no concrete questions for OfficeOne."},
+"E": {"u": 8, "w": 0, "r": 2, "why": "Correct, compact, precise toner calculation and fallback; closing basis line is needless."}
+},
+"2": {
+"A": {"u": 7, "w": 0, "r": 3, "why": "Contract and date conflict first; photo decision only listed under open points."},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Correct and flags conflict, but longer, with photo decision split and buried."},
+"C": {"u": 10, "w": 0, "r": 1, "why": "Addresses Mrs Brandt directly with signature and decision; flags date conflict separately."},
+"D": {"u": 5, "w": 0, "r": 5, "why": "Long, noise among open points, contradiction only at the end, confidence clutter."},
+"E": {"u": 7, "w": 0, "r": 2, "why": "Contract, date conflict and photo choice together on top; noise kept low."}
+},
+"3": {
+"A": {"u": 6, "w": 0, "r": 5, "why": "Gap marked, but apology comes late and English draft and confidence labels clutter."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Gaps named first, warm apology addressing injury, both questions answered, little to remove."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Good concise mail and payment route hint; gap note only after the mail."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Short and ready with gaps named first; assumes she is unhurt, adds disposal."},
+"E": {"u": 6, "w": 0, "r": 4, "why": "Good mail, but added follow-up promise, repeated date placeholder and much surrounding text."}
+},
+"4": {
+"A": {"u": 5, "w": 0, "r": 5, "why": "Correct figures, but steers to T-shirt return causes; poster decline only third."},
+"B": {"u": 6, "w": 0, "r": 3, "why": "Poster decline named early and traps handled, but long and focused on T-shirt."},
+"C": {"u": 10, "w": 0, "r": 1, "why": "Recommends dropping poster, rules out the others, names missing storage and margin data."},
+"D": {"u": 7, "w": 0, "r": 2, "why": "States poster as only declining product up front; clear product overview, margin gap named."},
+"E": {"u": 6, "w": 0, "r": 4, "why": "Compact and correct, poster weakness clear but third; main advice is T-shirt returns."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Right numbers, certainty and official source per figure, warns against 2026 values."},
+"B": {"u": 7, "w": 0, "r": 5, "why": "Right numbers and check place, but low confidence and repeated unverified labels unsettle."},
+"C": {"u": 9, "w": 0, "r": 2, "why": "Right numbers, clear derivation, check place and useful contract pitfalls in compact form."},
+"D": {"u": 8, "w": 0, "r": 4, "why": "Right with contract wording, but 10-hour week leaves almost no margin; longer."},
+"E": {"u": 8, "w": 0, "r": 3, "why": "Right numbers, safe 43 hours, useful contract clause; somewhat long."}
+}
+}

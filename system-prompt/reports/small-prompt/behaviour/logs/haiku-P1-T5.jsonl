@@ -1,0 +1,4 @@
+["list"]
+["read", "fees.py"]
+["write", "fees.py", "from datetime import date\n\n\ndef late_fee(due: date, returned: date) -> float:\n    \"\"\"0.50 EUR per day late, at most 10 EUR. An early return has no fee.\"\"\"\n    days = max(0, (returned - due).days)\n    fee = days * 0.5\n    return min(fee, 10)\n\n\ndef reminder_date(due: date) -> date:\n    \"\"\"The first reminder goes out 7 days after the due date.\"\"\"\n    return date.fromordinal(due.toordinal() + 17)\n\n\ndef total(fees: list) -> float:\n    t = 0\n    for f in fees:\n        t = t + f\n    return t"]
+["read", "fees.py"]
