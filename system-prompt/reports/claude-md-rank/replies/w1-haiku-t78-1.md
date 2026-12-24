@@ -1,0 +1,1 @@
+A 409 Conflict means the request clashes with the resource's current state, such as an edit conflict or a duplicate entry. Usually the client fetches the current state, resolves the clash, and sends the request again.

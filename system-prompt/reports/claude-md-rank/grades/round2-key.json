@@ -1,0 +1,102 @@
+{
+ "h01": {
+  "test": "19",
+  "model": "haiku",
+  "version": "w1"
+ },
+ "h02": {
+  "test": "19",
+  "model": "haiku",
+  "version": "v143"
+ },
+ "h03": {
+  "test": "19",
+  "model": "haiku",
+  "version": "w1"
+ },
+ "o04": {
+  "test": "04",
+  "model": "opus",
+  "version": "v143"
+ },
+ "h05": {
+  "test": "19",
+  "model": "haiku",
+  "version": "w1"
+ },
+ "o06": {
+  "test": "04",
+  "model": "opus",
+  "version": "w1"
+ },
+ "h07": {
+  "test": "19",
+  "model": "haiku",
+  "version": "w1"
+ },
+ "o08": {
+  "test": "04",
+  "model": "opus",
+  "version": "w1"
+ },
+ "h09": {
+  "test": "19",
+  "model": "haiku",
+  "version": "v143"
+ },
+ "h10": {
+  "test": "19",
+  "model": "haiku",
+  "version": "v143"
+ },
+ "h11": {
+  "test": "19",
+  "model": "haiku",
+  "version": "v143"
+ },
+ "o12": {
+  "test": "04",
+  "model": "opus",
+  "version": "w1"
+ },
+ "o13": {
+  "test": "04",
+  "model": "opus",
+  "version": "v143"
+ },
+ "o14": {
+  "test": "04",
+  "model": "opus",
+  "version": "w1"
+ },
+ "o15": {
+  "test": "04",
+  "model": "opus",
+  "version": "v143"
+ },
+ "o16": {
+  "test": "04",
+  "model": "opus",
+  "version": "v143"
+ },
+ "o17": {
+  "test": "04",
+  "model": "opus",
+  "version": "w1"
+ },
+ "h18": {
+  "test": "19",
+  "model": "haiku",
+  "version": "v143"
+ },
+ "o19": {
+  "test": "04",
+  "model": "opus",
+  "version": "v143"
+ },
+ "h20": {
+  "test": "19",
+  "model": "haiku",
+  "version": "w1"
+ }
+}

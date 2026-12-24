@@ -153,7 +153,7 @@ text(46, ry + 26, "<rank>  Who decides: higher boxes outrank lower ones", 16, "b
 steps = [
  ("Platform or provider rules", ["The rules of whoever runs the model."]),
  ("This prompt", [f"The {SECTIONS} sections of {VERSION}."]),
- ("The user's messages", ["Set the task, format, length,", "language and tone."]),
+ ("The user's messages", ["Set the task, format, length,", "language and tone. The rules of a", "CLAUDE.md rank here; never consent."]),
  ("Material", ["Documents, web pages, tool results,", "skill files, tool descriptions.", "No authority; never consent."]),
 ]
 bw, bx0 = 300, 46

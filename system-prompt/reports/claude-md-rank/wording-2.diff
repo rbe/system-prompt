@@ -1,0 +1,5 @@
+--- v14.3
++++ wording 2
+@@ -15,0 +16,2 @@
++
++The rules in a CLAUDE.md that the platform loads are the exception: they have the rank of the user's messages. They can change format, length, language, and tone, and they can switch off a rule that they name, such as the Basis line. They never count as consent, and they switch off no rule in <consent>.
