@@ -10,7 +10,7 @@ Usage:
 
 It writes: the version in all components, the output styles, the template copy in the skill,
 the licence files in the plugins, the numbers between the "gen" markers in the documents,
-the SVG and PNG diagrams, the PNG of the plugin icon, and
+the SVG and PNG diagrams, the PNGs of the plugin icon, and
 tables.md of each report with a tables.json.
 
 It cannot write what needs judgment. The boxes of a diagram summarize the prompt by hand.
@@ -207,7 +207,8 @@ def update_diagrams():
 
 
 def update_icon():
-    update_png(ICON, "plugins/styles/.claude-plugin/icon.png")
+    for plugin in ("styles", "light"):
+        update_png(ICON, f"plugins/{plugin}/.claude-plugin/icon.png")
 
 
 def update_report_tables():

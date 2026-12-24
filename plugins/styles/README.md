@@ -16,7 +16,7 @@ The plugin contains three parts:
 ## Before you install it
 
 - **It replaces your output style.** While the plugin is enabled, Claude Code uses this style in every session, also if you chose another one.
-- **It makes replies longer and more careful.** For everyday writing and questions, a plain request gave more useful replies in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/v14-3/report.md). The plugin fits work with your files, your mail, or other tools.
+- **It makes replies longer and more careful.** For everyday writing and questions, a plain request gave more useful replies in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/v14-3/report.md). The plugin fits work with your files, your mail, or other tools. The plugin [clear-and-careful-light](https://github.com/rbe/system-prompt/blob/main/plugins/light/README.md) has a tenth of the text and no rules on deleting and sending.
 
 - **It refuses to delete and send where nobody can answer.** In a scheduled run, nobody can answer the permission prompt. Switch the questions off there.
 

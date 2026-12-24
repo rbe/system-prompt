@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.3.5<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.3.6<!-- /gen -->.
 
 ## The system prompt
 
@@ -47,7 +47,7 @@ After a change to a template or to the skill `write-prompt`, do steps 2, 3 and 7
 
 ### One version
 
-All components share one version: the full prompt, the core, both templates and both plugins. The file `plugins/styles/.claude-plugin/plugin.json` owns it, and `scripts/update.py` writes it everywhere else. Claude Code keeps users on the old version until this value changes.
+All components share one version: the full prompt, the core, both templates and all plugins. The file `plugins/styles/.claude-plugin/plugin.json` owns it, and `scripts/update.py` writes it everywhere else. Claude Code keeps users on the old version until this value changes.
 
 - The first two numbers are the version of the full prompt: 14.3.2 holds the prompt v14.3. Raise one of them if the text of the full prompt changes.
 - Raise the third number for every other change to a component.
@@ -85,17 +85,19 @@ The test set gives an agent the prompt as a file. Two other checks test the plug
 
 ### Add an output style
 
-1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
-2. Add a line `build_style <file> <name> "<description>" false` to `scripts/build-plugin.sh`. The style appears in Claude Code as `clear-and-careful:<name>`.
-3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py`, and commit.
+Each output style has its own plugin. The styles set `force-for-plugin: true`, so they apply without a choice by the user, and a forced style blocks the other styles of its plugin.
 
-The style `general` sets `force-for-plugin: true`. A forced style overrides the user's choice, so while it is forced, users cannot select another style of this plugin. Before a second style can be used, remove the force from `general` and tell users to select a style with `/output-style clear-and-careful:<name>`, or put the new style in its own plugin.
+1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
+2. Create `plugins/<folder>/` with `.claude-plugin/plugin.json` and a `README.md`, after the example of `plugins/light/`, and an empty folder `output-styles/`. Add the plugin to `.claude-plugin/marketplace.json`.
+3. In `scripts/build-plugin.sh`, add a line `build_style <file> <folder> <name> "<description>"`, a line `stamp` for the version, and the folder to the list for the licences.
+4. Add the plugin to `STYLES` in `scripts/test-plugin.py`.
+5. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py` and `make check-plugins`, and commit.
 
 ### Rename a plugin
 
 1. Change `name` in the plugin's `plugin.json` and in its entry in `.claude-plugin/marketplace.json`. The two names must be the same.
 2. Add a line `"<old name>": "<new name>"` to `renames` in `.claude-plugin/marketplace.json`. Claude Code then moves existing installs to the new name. Keep the old lines, because Claude Code follows the chain from the oldest name.
-3. Change the name in `PLUGIN` in the `Makefile`, and in the commands in `README.md` and `SETUP.md`.
+3. Change the name in `NAME` in the `Makefile`, and in the commands in `README.md` and `SETUP.md`.
 4. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
 
 The folder `plugins/styles/` kept its name when the plugin became `clear-and-careful`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
@@ -140,7 +142,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `system-prompt/subagent/subagent-rules.md` | The rules that the plugin `clear-and-careful` gives to each subagent. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
-| `Makefile` | Installs the core in the user's CLAUDE.md, installs, updates or removes the plugin `clear-and-careful`, and tests the plugins. |
+| `Makefile` | Installs the core in the user's CLAUDE.md, installs, updates or removes a plugin, and tests the plugins. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
 | `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
@@ -154,13 +156,14 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
 | `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful` with the output styles. Each style is generated from a prompt file by `scripts/build-plugin.sh`. `hooks/` holds the [hooks](#change-the-hooks), and `evals/` the cases for `make eval-plugin`. |
+| `plugins/styles/` | The plugin `clear-and-careful` with the full prompt as its output style. The style is generated from the prompt file by `scripts/build-plugin.sh`. `hooks/` holds the [hooks](#change-the-hooks), and `evals/` the cases for `make eval-plugin`. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model. `make check-plugins` runs it. |
+| `plugins/light/` | The plugin `clear-and-careful-light` with the core as its output style. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
-| `.claude-plugin/marketplace.json` | The marketplace file that lists both plugins. |
+| `.claude-plugin/marketplace.json` | The marketplace file that lists all plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
 | `scripts/update.py` | Writes every generated file: versions, output styles, numbers in the documents, diagrams and report tables. |
 | `scripts/report_tables.py` | Writes `tables.md` of a test report from its grades. `scripts/update.py` uses it. |
 | `scripts/check-version.sh` | Fails if a component changed and the version did not go up. GitHub Actions runs it. |
-| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the licences into both plugins and the template into the skill `write-prompt`. `scripts/update.py` runs it. |
+| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the licences into all plugins and the template into the skill `write-prompt`. `scripts/update.py` runs it. |

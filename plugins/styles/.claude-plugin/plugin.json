@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.3.5",
+  "version": "14.3.6",
   "description": "Claude writes clearly, shows what it checked, and asks before it deletes or sends something. Replaces your output style in every session while the plugin is enabled",
   "author": {
     "name": "rbe"
