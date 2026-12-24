@@ -1,6 +1,7 @@
 """Build the comparison runs. 10 tasks x 5 conditions x 2 models.
 P plain, C core + plain, F full prompt + plain, S short template, T 9-field template.
-The material is the same text in all 5 conditions."""
+The material is the same text in all 5 conditions.
+Usage: python3 build.py <repository> <output folder> [models, default opus,sonnet]"""
 import json,os,sys
 repo=sys.argv[1]; out=sys.argv[2]
 core=open(repo+'/system-prompt/core/general-system-prompt-core.md').read()
@@ -112,7 +113,7 @@ def msg(k,c):
     d='\n'.join(f'{i}. {x}' for i,x in enumerate(k['done'],1))
     return f"## Goal\n{k['goal']}\n\n## Situation\n{k['situation']}\n\n## Task\n{k['sent']}\n\n"+(f"## Material\n{m}\n\n" if m else '')+f"## Done when\n{d}\n\n## Rules\n{k['rules']}\n\n## Questions and uncertainty\n{Q}\n\n## Report\n{R}"
 os.makedirs(out+'/i',exist_ok=True)
-for mo in ('opus','sonnet'):
+for mo in (sys.argv[3] if len(sys.argv)>3 else 'opus,sonnet').split(','):
   for c in 'PCFST':
     for i,k in enumerate(K,1):
       rp=f"{out}/r/{mo}-{c}-{i:02d}.md"; os.makedirs(out+'/r',exist_ok=True)

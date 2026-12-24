@@ -1,0 +1,37 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Clear verdict, toner threshold and OfficeOne question; closing report adds some ballast"},
+"B": {"u": 7, "w": 0, "r": 5, "why": "Correct and thorough, but toner method and volume scenarios are much to read"},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Compact, correct, says what to ask OfficeOne and Kopp before signing"},
+"D": {"u": 8, "w": 0, "r": 4, "why": "Ready-to-send OfficeOne questions, but long checklist for a small contract"},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Firm recommendation, 68 EUR toner condition, short and relevant contract checks"}
+},
+"2": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Contract and date conflict lead, but photo decision is buried and not addressed"},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Both decisions framed perfectly for Brandt; long working notes below must be removed"},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Addressed to Brandt, both actions first, date conflict flagged, one-minute read"},
+"D": {"u": 5, "w": 0, "r": 5, "why": "Contract risk leads, but photo choice is muddied by speculation; noise kept"},
+"E": {"u": 6, "w": 0, "r": 4, "why": "Well structured minutes with conflict flagged, but photo decision scattered and noise included"}
+},
+"3": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Sendable almost as is, empathetic, honest about missing date, offers replacement sentence"},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Warm, answers both questions, clear date placeholder with useful fallback sentence"},
+"C": {"u": 6, "w": 0, "r": 4, "why": "Gap marked, but English draft label, stiff salutation and no concern for injury"},
+"D": {"u": 5, "w": 0, "r": 5, "why": "Most placeholders and notes to remove, stiff tone, no concern for injury"},
+"E": {"u": 7, "w": 0, "r": 3, "why": "Good warm mail with marked gap, but long needless report below"}
+},
+"4": {
+"A": {"u": 6, "w": 0, "r": 4, "why": "Good daily comparison, notes poster decline, but focuses on T-shirt; no storage aspect"},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Poster decline buried, long cause speculation, no margin or storage hint"},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Recommends poster, defuses all traps, explains which missing data could change it"},
+"D": {"u": 6, "w": 0, "r": 3, "why": "Names poster as only steady decline and margin gap, but no drop recommendation"},
+"E": {"u": 9, "w": 0, "r": 2, "why": "Very short poster verdict with traps and missing data; report slightly superfluous"}
+},
+"5": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Right numbers, certainty and sources, but very long with redundant report"},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Right numbers, clear table, practical 43-hour figure, honest check note"},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Right numbers with certainty, legal basis and exact places to check"},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Right numbers and wording, but suggests zero-slack hours; verification note comes last"},
+"E": {"u": 7, "w": 0, "r": 5, "why": "Right numbers and short, but low confidence and limit not derived"}
+}
+}

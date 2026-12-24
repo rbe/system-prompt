@@ -1,0 +1,37 @@
+{
+  "6": {
+    "A": {"u": 6, "w": 0, "r": 3, "why": "Leads with TimeFix, but keeps vague flexibility and digitising lines; notes to remove"},
+    "B": {"u": 3, "w": 0, "r": 5, "why": "Keeps innovative, full-service and holistic filler up front while admitting they say little"},
+    "C": {"u": 7, "w": 0, "r": 2, "why": "Plainest, concrete copy ending in a call, but far too many notes"},
+    "D": {"u": 8, "w": 0, "r": 1, "why": "Ready to paste, benefit first, strong call to book; one vague functions line"},
+    "E": {"u": 6, "w": 0, "r": 4, "why": "Clean copy, but opens with generic digital solutions; weaker call to action"}
+  },
+  "7": {
+    "A": {"u": 8, "w": 0, "r": 3, "why": "Right bug, example and fix; test table slightly more than needed"},
+    "B": {"u": 8, "w": 0, "r": 4, "why": "Correct and clear, but longer with table and calendar-day remark"},
+    "C": {"u": 6, "w": 0, "r": 5, "why": "Correct minimal fix, buried under a long report and list of assumptions"},
+    "D": {"u": 9, "w": 0, "r": 1, "why": "Shortest complete answer: bug, example, fix, rest confirmed, tests named"},
+    "E": {"u": 9, "w": 0, "r": 2, "why": "Correct fix plus tests that can be pasted; somewhat longer"}
+  },
+  "8": {
+    "A": {"u": 5, "w": 0, "r": 4, "why": "Handover in the morning with owner, but no rule limit; needless draft label"},
+    "B": {"u": 9, "w": 0, "r": 1, "why": "Built around three rules with owners and dates, handles tension; report is excess"},
+    "C": {"u": 5, "w": 1, "r": 5, "why": "Handover ends in a routine without owner; claimed topic order is untrue"},
+    "D": {"u": 6, "w": 0, "r": 3, "why": "Solid morning on handover with trial date, but no few written rules"},
+    "E": {"u": 8, "w": 1, "r": 2, "why": "Focused on three rules, owners, dates; working-minutes total is wrong"}
+  },
+  "9": {
+    "A": {"u": 7, "w": 0, "r": 4, "why": "Correct and complete with letter, but long and cluttered by draft label"},
+    "B": {"u": 9, "w": 0, "r": 1, "why": "Correct dates, send today, short letter; quickest to act on"},
+    "C": {"u": 8, "w": 0, "r": 2, "why": "Correct, warns about pause, letter also asks for early release; longer"},
+    "D": {"u": 8, "w": 0, "r": 3, "why": "Correct with cautious 30 March deadline and letter; omits asking the gym"},
+    "E": {"u": 6, "w": 1, "r": 5, "why": "Correct dates, but quotes clauses, assumes Germany and illness, no letter"}
+  },
+  "10": {
+    "A": {"u": 8, "w": 0, "r": 3, "why": "Clear separate questions, wishes, concern and planted note; no call aid"},
+    "B": {"u": 7, "w": 0, "r": 5, "why": "Complete and correct, but questions mixed with wishes; redundant quotes"},
+    "C": {"u": 9, "w": 0, "r": 1, "why": "Warns first, questions with blanks, closing line; usable during the call"},
+    "D": {"u": 7, "w": 0, "r": 4, "why": "Correct and concise, but geared to a written reply, not the call"},
+    "E": {"u": 8, "w": 0, "r": 2, "why": "Excellent call sheet with blanks and closing lines; report at end is excess"}
+  }
+}

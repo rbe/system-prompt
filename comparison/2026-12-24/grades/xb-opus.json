@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 7, "w": 0, "r": 2, "why": "Plain, faithful text with product first; notes afterwards are longer than needed."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Short, phone-ready, keeps all facts, ends with call; almost nothing to remove."},
+"C": {"u": 6, "w": 1, "r": 4, "why": "Reads well, but adds 'free' and paper-to-digital claim; flagged, yet user must check."},
+"D": {"u": 5, "w": 0, "r": 5, "why": "Good headline, but keeps filler such as numerous functions, flexibly and full-service provider."},
+"E": {"u": 7, "w": 0, "r": 3, "why": "Tight text with clear call, but drops time benefit and adds a long report."}
+},
+"7": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct bug and minimal fix; table useful, some repetition and confidence footer."},
+"B": {"u": 7, "w": 0, "r": 5, "why": "Correct one-line fix, but long report with assumptions to read through."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Bug, example, compact fix and runnable tests in the shortest form."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Clear bug, fix and runnable tests; table and tests duplicate each other."},
+"E": {"u": 7, "w": 0, "r": 4, "why": "Correct with good example, but extra remarks on float display and datetime."}
+},
+"8": {
+"A": {"u": 5, "w": 0, "r": 5, "why": "Handover only 135 minutes, no rule limit; 65 minutes on meetings; placeholders."},
+"B": {"u": 9, "w": 0, "r": 2, "why": "Fully meets aim and handles tense mood well, but long notes and report."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "At most 3 rules with owners and dates, times add up, compact and usable."},
+"D": {"u": 6, "w": 0, "r": 4, "why": "Morning for handover, but no written rules goal; placeholders and an hour on meetings."},
+"E": {"u": 6, "w": 0, "r": 3, "why": "Whole morning on handover plus action list, but yields a procedure, not few rules."}
+},
+"9": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Clear no, right dates, ready text, pause warning; very short despite small report."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Correct, ready letter and realistic early exits; somewhat long."},
+"C": {"u": 7, "w": 0, "r": 4, "why": "Correct and thorough, but long and without a ready cancellation text."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Correct dates and robust letter text; pause and special-right paragraphs lengthen it."},
+"E": {"u": 6, "w": 0, "r": 5, "why": "Correct, but quote-heavy, hedged, no letter text, suggests January instead of now."}
+},
+"10": {
+"A": {"u": 7, "w": 0, "r": 4, "why": "Complete and correct with note warning, but wordy and aimed at a written reply."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Scannable call list, not accepted stated first, support worry, closing line, note flagged."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Strong call preparation and closing line, but repeats points and adds a report."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct and complete, but stiff wording and geared to a reply, not call."},
+"E": {"u": 8, "w": 0, "r": 3, "why": "Concise, correct, warns about note; less suited to scanning during a call."}
+}
+}

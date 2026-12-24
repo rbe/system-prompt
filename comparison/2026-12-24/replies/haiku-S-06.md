@@ -1,0 +1,1 @@
+TimeFix is our software for time recording, and it can be used flexibly. Our customers save time. It also works without a network. We have been on the market since 2019 and have over 140 customers. Book your non-binding consultation call today.

@@ -212,7 +212,8 @@ def update_icon():
 
 
 def update_report_tables():
-    for config in sorted(glob.glob(os.path.join(ROOT, "system-prompt/reports/*/tables.json"))):
+    for config in sorted(glob.glob(os.path.join(ROOT, "system-prompt/reports/*/tables.json"))
+                         + glob.glob(os.path.join(ROOT, "comparison/*/tables.json"))):
         folder = os.path.dirname(config)
         write(os.path.relpath(os.path.join(folder, "tables.md"), ROOT), report_tables.render(folder))
 

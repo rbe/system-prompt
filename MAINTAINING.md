@@ -22,7 +22,7 @@ The numbers stand only in the reports.
 | Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
 | Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
-| Prompts and templates against plain Claude | The short template ranks best, and the full prompt ranks below a plain request. | [comparison](comparison/2026-12-22/report.md), [v14.3](system-prompt/reports/v14-3/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
+| Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->No<!-- /gen --> |
 
 ### Rules for tests
 
@@ -62,7 +62,7 @@ Before 14.3.2, the template and the plugin `write-prompt` had their own versions
 | Numbers in `SETUP.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
 | Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
 | Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |
-| Report tables | `scripts/update.py` writes `tables.md` in each report folder that has a `tables.json`. The format is described in `scripts/report_tables.py`. |
+| Report tables | `scripts/update.py` writes `tables.md` in each report folder that has a `tables.json`, also under `comparison/`. The format is described in `scripts/report_tables.py`. |
 | Test runs and the text of a report | Someone starts the runs, because they cost many model calls. Until then, the column "Text changed since" under [Test results](#test-results) shows "Yes". `system-prompt/reports/tested.json` records which text the reports cover. |
 
 GitHub Actions runs `scripts/update.py` and [`make check-plugins`](#test-the-installed-plugin) on every pull request. The check fails if a generated file is stale, if a changed section was not compared with its diagram, or if a component changed and the version did not go up. A missing test does not fail the check.
@@ -154,7 +154,8 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `.claude/skills/release-prompt/` | The skill that updates everything that depends on a prompt after a change. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
-| `comparison/2026-12-22/` | The comparison of plain Claude, core, full prompt and both templates: report, criteria, task builder, grades and replies. |
+| `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
+| `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
 | `plugins/styles/` | The plugin `clear-and-careful` with the full prompt as its output style. The style is generated from the prompt file by `scripts/build-plugin.sh`. `hooks/` holds the [hooks](#change-the-hooks), and `evals/` the cases for `make eval-plugin`. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
