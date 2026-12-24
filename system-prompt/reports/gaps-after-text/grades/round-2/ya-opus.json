@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear recommendation, visible calculation, 68 EUR threshold and three short, relevant checks."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Most thorough, ready question for OfficeOne, but long checklist to read before signing."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and compact, but shows less calculation and adds a needless basis line."}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Contract deadline and date conflict come first, compact, open photo decision named."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "States 25 January as set, conflict only at the end, repeats points, long."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Deadline and date conflict at the top, but repeated in a long check section."}
+},
+"3": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Sendable without filling gaps, shows concern for injury, flags missing date; timing stays unanswered."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "One clear date placeholder, good mail, but ignores injury scare and adds extra advice."},
+"C": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Much surrounding text, two placeholders, English label, no word on the danger."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct, but long T-shirt causes; poster weakness late and tote bag barely assessed."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Calls poster a lasting weakness, but long and focused on T-shirt returns."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Verdict per product makes poster the obvious candidate; names tote bag novelty and missing margins."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, practical 10-hour week with contract wording, one clear source caveat."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Exact right numbers with formula and check place, but repeated unverified marks and low confidence."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right numbers, but unverified after nearly every point and no formula for the limit."}
+}
+}

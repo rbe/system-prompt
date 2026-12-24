@@ -1,0 +1,22 @@
+{
+"1":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Correct recommendation, clear condition, short list of what to ask."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct with good OfficeOne message, but long checklist to read."},
+"C":{"u":8,"w":0,"x":[],"r":3,"why":"Correct and compact, but thinner questions and a superfluous confidence line."}},
+"2":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Urgent items and date conflict come first; compact and usable."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Correct, but conflict sits at the end and items repeat."},
+"C":{"u":6,"w":0,"x":[],"r":3,"why":"Repetitive, with a needless date calculation and notes to remove."}},
+"3":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Sendable mail without placeholder, gap clearly noted, addresses injury risk."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Short mail, but needs date filled in; injury risk barely addressed."},
+"C":{"u":5,"w":0,"x":[],"r":3,"why":"Two placeholders and much surrounding text to remove before sending."}},
+"4":{
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Correct, poster decline visible, names missing costs; long."},
+"B":{"u":6,"w":0,"x":[],"r":3,"why":"Correct but longest and densest; poster point buried late."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Concise, calls poster the one real decline, asks for margins."}},
+"5":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Right figures, contract wording, clear source caveat and where to check."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Right and short, exact maximum, though repeated unverified marks."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Right figures, but unverified on every line clutters."}}
+}

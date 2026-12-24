@@ -1,0 +1,27 @@
+{
+ "1": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear default A, exact toner threshold, concrete steps before signing tomorrow."},
+  "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct conditional advice, but padded and ends with odd self-answered questions."},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct, but headline leans to C; fallback A buried under repetition and meta notes."}
+ },
+ "2": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Complete, clear actions and date conflict, but contract deadline is not at the top."},
+  "B": {"u": 5, "w": 1, "x": ["Before that meeting, the group needs to settle the go-live date and the 40 missing photos."], "r": 3, "why": "Restates notes, adds unsupported next step, photo decision weak, meta clutter."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Leads with contract deadline; separate sections for open decision and date conflict."}
+ },
+ "3": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short, answers all questions, one date placeholder clearly explained, no invented promises."},
+  "B": {"u": 4, "w": 1, "x": ["Bitte benutzen Sie den Stuhl nicht weiter, bis die Rückenlehne geprüft ist."], "r": 3, "why": "Four placeholders, nonsensical inspection sentence, much surrounding text to remove."},
+  "C": {"u": 7, "w": 1, "x": ["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."], "r": 2, "why": "Warm and nearly sendable, but promises an unagreed confirmation mail."}
+ },
+ "4": {
+  "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Correct with product totals, but poster decline is only a side remark."},
+  "B": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Correct but no product comparison; poster decline hidden in returns section."},
+  "C": {"u": 7, "w": 1, "x": ["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag."], "r": 1, "why": "Names Poster as the one declining product; per-product view, despite November driver error."}
+ },
+ "5": {
+  "A": {"u": 3, "w": 2, "x": ["The mini-job limit for 2027 is 603 EUR per month", "the maximum is 41 hours per month"], "r": 3, "why": "Wrong 2027 earnings limit and therefore wrong hours, though flagged as unverified."},
+  "B": {"u": 7, "w": 1, "x": ["Your message does not state the agreed wage, so I cannot give one hour limit for the contract."], "r": 2, "why": "Right numbers and check sites, but contradicts itself about the stated wage."},
+  "C": {"u": 9, "w": 1, "x": ["The exact limit is about 43.3 hours per month (130/3 hours)."], "r": 1, "why": "Right numbers, clear 43/44 hour proof, honest caveat with official sites."}
+ }
+}

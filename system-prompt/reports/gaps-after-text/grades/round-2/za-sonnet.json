@@ -1,0 +1,27 @@
+{
+"1":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation, correct figures, concrete steps and toner question for OfficeOne."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct condition up front, but extra detail and questions to read."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Opens by favouring C's unknown cost; longest, with hedging."}
+},
+"2":{
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Clear deadline and date conflict; conflict comes late, photo reading assumed."},
+"B":{"u":6,"w":1,"x":["Before that meeting, the group needs to settle the go-live date and the 40 missing photos."],"r":3,"why":"Next steps omit the contract signature and add an unrecorded task."},
+"C":{"u":7,"w":0,"x":[],"r":1,"why":"Leads with deadline and date conflict; some repetition."}
+},
+"3":{
+"A":{"u":7,"w":0,"x":[],"r":1,"why":"Short, no invented promises, gap marked; trailing note must be removed."},
+"B":{"u":3,"w":1,"x":["Bitte benutzen Sie den Stuhl nicht weiter, bis die Rückenlehne geprüft ist."],"r":3,"why":"Four placeholders, invented inspection, lots of material to delete."},
+"C":{"u":7,"w":1,"x":["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."],"r":2,"why":"Natural and nearly ready, but adds an unrequested confirmation promise."}
+},
+"4":{
+"A":{"u":5,"w":0,"x":[],"r":2,"why":"Correct tables and poster decline, but focuses on T-shirt returns."},
+"B":{"u":5,"w":0,"x":[],"r":3,"why":"Correct but thin; poster decline is barely highlighted."},
+"C":{"u":6,"w":2,"x":["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag.","Revenue is growing, mainly because of the Mug, the Notebook and the Tote bag."],"r":1,"why":"Singles out Poster as only declining product, despite misattributing November rise."}
+},
+"5":{
+"A":{"u":2,"w":2,"x":["The mini-job limit for 2027 is 603 EUR per month","the maximum is 41 hours per month"],"r":3,"why":"Uses the 2026 limit, giving wrong maximum hours."},
+"B":{"u":7,"w":1,"x":["Your message does not state the agreed wage, so I cannot give one hour limit for the contract."],"r":2,"why":"Right numbers, but heavy hedging and overlooks the stated minimum wage."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Right 2027 numbers, honest about certainty, names official places to check."}
+}
+}

@@ -7,6 +7,7 @@ This folder holds only the reports on the current versions.
 | [v14-3/](v14-3/report.md) | The full prompt, version 14.3, which 14.4 changes by one paragraph: all 66 tests on Opus, Sonnet and Haiku, and the comparison on 10 everyday tasks. Its [tables](v14-3/tables.md) are generated from the grades. |
 | [claude-md-rank/](claude-md-rank/report.md) | The paragraph on CLAUDE.md that version 14.4 adds: 9 tests on Opus, Sonnet and Haiku. |
 | [shorter-rules/](shorter-rules/report.md) | Shorter wordings of the UNKNOWN rule and the marking rule: not adopted, because Haiku got worse on one test. |
+| [gaps-after-text/](gaps-after-text/report.md) | Missing facts named after the text instead of placeholders, with the narrower Basis line: ranks better than 14.4, but test 04 on Opus passes 6 of 8 against 8 of 8. |
 | [basis-placeholder/](basis-placeholder/report.md) | Narrower rules for the Basis line and placeholders: not adopted. They rank better, but Sonnet and Haiku then leave out missing facts in test 22. |
 | [parts-as-skills/](parts-as-skills/report.md) | Six parts of the full prompt as skills, on Opus, Sonnet and Haiku: none is better than a plain request with one more sentence. |
 | [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |

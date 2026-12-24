@@ -1,0 +1,27 @@
+{
+"1": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and clear, but longer, with a shaky Druckwerk-based toner estimate."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, with a useful toner check, but more to read."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct recommendation, toner condition and questions with least reading."}
+},
+"2": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Deadline and date conflict up front; closing commentary adds length."},
+ "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Date conflict buried at end; photo decision split in two."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Compact; puts contract, date conflict and photo decision together."}
+},
+"3": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Gap marked, but English draft header, preface and placeholders need removal."},
+ "B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Clean mail and clear note; date question stays unanswered in mail."},
+ "C": {"u": 6, "w": 1, "x": ["Sie können ihn einfach entsorgen"], "r": 3, "why": "Adds an unauthorised disposal permission; placeholders must be filled."}
+},
+"4": {
+ "A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Poster decline is hidden; speculation on return causes; storage data missing."},
+ "B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Names Poster as the declining product up front, clearly and correctly."},
+ "C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct, but Poster point comes late among T-shirt focus."}
+},
+"5": {
+ "A": {"u": 8, "w": 1, "x": ["That gives €632.62 per month."], "r": 2, "why": "Right figures marked unverified; minor rounding error for 10 hours."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right, but rounds maximum to 43 and hedges heavily."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right figures, flagged from memory, official check and contract wording."}
+}
+}

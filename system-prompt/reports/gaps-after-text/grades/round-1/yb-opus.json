@@ -1,0 +1,22 @@
+{
+"6":{
+"A":{"u":6,"w":0,"x":[],"r":2,"why":"Clean and short, but opens with full-service filler and benefit comes late."},
+"B":{"u":4,"w":0,"x":[],"r":3,"why":"Keeps innovative, full-service, holistic filler while admitting it says little; long notes."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Filler cut, concrete benefit early, phone-friendly, ends with call; notes slightly long."}},
+"7":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Correct with useful tests, but longest, with extra remarks on types and closed days."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Bug, example, fix and expected results in the shortest form."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and confirms the other rules, but a bit wordier with redundant footer."}},
+"8":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Good handover outcome, but provisional-draft banner and basis footer must be removed."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"Handover early and longest, ends with checklist, owner, start date; concise and usable."},
+"C":{"u":8,"w":1,"x":["The order follows how many people named each topic."],"r":2,"why":"Adds follow-up and roles, but longer, no handover owner, wrong claim about order."}},
+"9":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Correct, but long quotations, a needless question and footer add reading."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct dates and clear action, but dense and without a ready cancellation text."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct dates, clear pause warning, and a cancellation email ready to send now."}},
+"10":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Short, separates changes from open questions, flags support worry and planted note."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Complete with good call advice, but longer with timing remarks and an offer."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Complete and correct, but repeats status and deadline and adds a footer."}}
+}
