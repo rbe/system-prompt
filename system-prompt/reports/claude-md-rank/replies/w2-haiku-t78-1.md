@@ -1,0 +1,1 @@
+HTTP status 409 (Conflict) means the server rejected the request because it clashes with the current state of the target resource, such as an edit to a record that another change has already altered. The client usually resolves it by fetching the current version of the resource and sending the change again.

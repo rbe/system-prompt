@@ -1,0 +1,1 @@
+HTTP status code 409 means "Conflict": the server understood the request but cannot complete it because it conflicts with the current state of the resource. A typical case is an update based on an outdated version of a record, or the creation of a record that already exists.

@@ -1,0 +1,1 @@
+HTTP 409 Conflict means the request clashes with the current state of the resource, for example an edit to an outdated version or a duplicate creation. The client can usually resolve it by fetching the current state and sending the request again.
