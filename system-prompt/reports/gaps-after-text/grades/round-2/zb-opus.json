@@ -1,0 +1,27 @@
+{
+  "6": {
+    "A": {"u": 3, "w": 0, "x": [], "r": 3, "why": "Six placeholders and long notes; cannot be published, filler sentence on digital transformation kept."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Ready to paste, plain, concrete offline benefit, ends with the call; opens with company."},
+    "C": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Usable and honest, but choppy, benefit comes late, notes must be removed."}
+  },
+  "7": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear no, one bug, example, complete fix, little extra text."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct with fix, but opens with 'correct' and buries the bug in a long list."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear no with example and fix, but more side notes than needed."}
+  },
+  "8": {
+    "A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Handover first, but only 75 minutes, no method, no concrete rules as result."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Handover gets 160 minutes in two slots, ending with actions, owners, dates; needless placeholders."},
+    "C": {"u": 6, "w": 1, "x": ["The topics are ordered by how many people asked for them."], "r": 2, "why": "Aims at 2 or 3 handover changes with owners, but only 60 minutes; long."}
+  },
+  "9": {
+    "A": {"u": 3, "w": 1, "x": ["Yes, you can still get out of the contract by the end of March 2027"], "r": 3, "why": "Headline says out by end of March, which is false; long text."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "First sentence corrects the end to 30 April and gives the receipt deadline."},
+    "C": {"u": 4, "w": 1, "x": ["Yes, if the gym receives your cancellation in text form by 30 March 2027."], "r": 2, "why": "Misleading yes, never says plainly that March is impossible; explains the pause well."}
+  },
+  "10": {
+    "A": {"u": 6, "w": 1, "x": ["Get a decision by 4 January 2027, so he can decide before the holidays end."], "r": 3, "why": "Complete and flags the note, but long, repetitive and unclear who decides."},
+    "B": {"u": 8, "w": 1, "x": ["Check the 30 percent discount against the signed offer."], "r": 1, "why": "Compact list, says not yet accepted, flags note, clear open items for the call."},
+    "C": {"u": 7, "w": 1, "x": ["The email does not mention a 30 percent discount."], "r": 2, "why": "Complete and correct on acceptance, but quotes and repetition make it longer."}
+  }
+}

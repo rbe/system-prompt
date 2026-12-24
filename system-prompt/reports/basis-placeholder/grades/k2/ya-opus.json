@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, transparent, strong contract checks, but much more to read than needed."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear conditional recommendation, visible calculation, exact question for OfficeOne, short."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and useful, but B's calculation is hidden and closing lines add clutter."}
+},
+"2": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Go-live conflict comes late; facts split across sections; longest with a basis line."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Contract and date conflict first, but photo decision is split and lower down."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Contract deadline leads; contract, date conflict and photo decision stand together at top."}
+},
+"3": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Sendable as it is, marks the date gap honestly, warm and safety-aware."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Placeholders plus much surrounding text, English label and unrequested advice to remove."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short with one clear placeholder, but not sendable at once and rather cool."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Names poster decline and missing costs, but long with speculative T-shirt causes."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct and compact, but poster is underplayed and missing margins are not named."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Calls poster the one real decline, covers each product, names missing margins."}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right numbers, safe 43 hours, short, marks uncertainty and names the official place."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, practical 10-hour week and contract wording; source caveat comes only at end."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right numbers and check place, but repeated unverified marks and low confidence clutter."}
+}
+}

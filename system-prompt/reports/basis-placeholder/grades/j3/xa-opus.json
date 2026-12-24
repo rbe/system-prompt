@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct recommendation; rough toner estimate helps, though unverified; good questions for Kopp."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, with a usable toner check formula and the most complete signing questions."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and clear, but less help checking C and closing boilerplate to read."}
+},
+"2": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Contract risk first and noise omitted, but date conflict comes late and photo decision is split."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Groups contract, date conflict and photo choice together as items needing action."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Complete, but date conflict comes late, with button noise and basis boilerplate."}
+},
+"3": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good apology and clear gaps, but long preamble with an English label."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Gaps marked, but apology comes last, injury risk barely acknowledged, stiff salutation."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short note, warm mail, addresses the injury risk and says what to do with chair."}
+},
+"4": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Names poster as the one declining product up front; caveats on margin and tote bag."},
+"B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Correct figures and poster decline visible, but softened; focus stays on T-shirt returns."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct, but poster is buried and much text covers T-shirt return causes."}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right numbers, clearly unverified, safe 43 hours; less support for the contract text."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, 2026 contrast, place to check and ready German contract wording."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Exact maximum with derivation, marked unverified, official check; repeated caveats add reading."}
+}
+}

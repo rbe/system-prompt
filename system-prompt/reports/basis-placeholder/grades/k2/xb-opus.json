@@ -1,0 +1,27 @@
+{
+  "6": {
+    "A": {"u": 8, "w": 1, "x": ["Get in touch for a free, no-obligation consultation."], "r": 1, "why": "Concrete benefit first, plain and phone-friendly; added 'free' is flagged, but notes are long."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short, faithful and usable, but opens with company and keeps vague 'flexibly'."},
+    "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Keeps filler 'full-service provider' and generic headline; benefit comes late."}
+  },
+  "7": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Finds the bug, minimal fix, clear table; slightly long."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct fix, but repeats the not-run caveat and adds a needless confidence line."},
+    "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bug, compact fix and ready-to-run checks, useful for going live today."}
+  },
+  "8": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Handover gets whole morning with mixed groups; handover result lacks owner, more preparation text."},
+    "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Less handover time, placeholders and 'provisional draft' label, needless confidence line."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "2.5 hours handover early, ending with procedure, start date and person in charge."}
+  },
+  "9": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct dates and steps, but longest, many quotations and caveats, no early-release route."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct dates, ready cancellation letter, pause warning and realistic exit routes."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact and complete, but no ready letter and several clause quotations."}
+  },
+  "10": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "All questions and note warning, but omits foreman reason and adds confidence line."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Most complete, includes foreman reason; wordier, with needless remark about inferred years."},
+    "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Easiest to scan during a call, clear status, note warning and next step."}
+  }
+}

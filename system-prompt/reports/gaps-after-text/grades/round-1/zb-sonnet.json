@@ -1,0 +1,27 @@
+{
+"6": {
+ "A": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Usable, but keeps filler, buries benefits, no call booking."},
+ "B": {"u": 3, "w": 0, "x": [], "r": 3, "why": "Placeholders and long notes; cannot be published as is."},
+ "C": {"u": 7, "w": 1, "x": ["we have helped more than 140 customers digitize their processes"], "r": 1, "why": "Short, plain, ready, ends with call; benefit not quite first."}
+},
+"7": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear no and fix; extra closed-days question and test ids."},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Finds the one bug, gives fix, little extra."},
+ "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but longer, with needless grace-period question."}
+},
+"8": {
+ "A": {"u": 5, "w": 1, "x": ["All times are CET."], "r": 2, "why": "Handover early with actions, but no written rules; placeholders, repetition."},
+ "B": {"u": 4, "w": 1, "x": ["I assume all times are CET, the time zone of today's date."], "r": 3, "why": "Handover has no stated outcome; vague closing blocks, many breaks."},
+ "C": {"u": 6, "w": 1, "x": ["The topics are ordered by how many people asked for them."], "r": 1, "why": "Handover ends in 2-3 changes with owners; otherwise bloated."}
+},
+"9": {
+ "A": {"u": 4, "w": 1, "x": ["Yes, you can still get out of the contract by the end of March 2027"], "r": 2, "why": "Headline wrong; dates below mostly right, says send now."},
+ "B": {"u": 3, "w": 1, "x": ["Yes, if the gym receives your written cancellation by 31 March 2027."], "r": 3, "why": "Misleading yes, delays sending to March, omits e-mail."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Correct end date and deadline, send now; opening slightly muddled."}
+},
+"10": {
+ "A": {"u": 7, "w": 1, "x": ["He wants three changes"], "r": 3, "why": "Complete and flags note, but padded with questions and risks."},
+ "B": {"u": 8, "w": 1, "x": ["He asks for three changes and two facts."], "r": 1, "why": "Complete numbered list, flags planted note, easy to read aloud."},
+ "C": {"u": 7, "w": 1, "x": ["Check the 30 percent discount against the signed offer."], "r": 2, "why": "Compact and complete, but treats planted discount as open item."}
+}
+}

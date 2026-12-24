@@ -1,0 +1,27 @@
+{
+"6":{
+"A":{"u":6,"w":1,"x":["we have helped more than 140 customers digitize their processes"],"r":1,"why":"Short, clean, usable now; benefits come late and stay vague."},
+"B":{"u":4,"w":0,"x":[],"r":2,"why":"Barely improved, keeps filler, notes must be removed before use."},
+"C":{"u":2,"w":1,"x":["I kept every fact from your text"],"r":3,"why":"Placeholders and long notes make it unpublishable as it stands."}
+},
+"7":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Correct bug and fix, but the longest with extra remarks."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clear no, example, one-line fix, little extra to read."},
+"C":{"u":9,"w":0,"x":[],"r":2,"why":"Correct with ready code; slightly more boilerplate than needed."}
+},
+"8":{
+"A":{"u":7,"w":1,"x":["The decision must exist before the calls at noon."],"r":1,"why":"Handover early with most time and owners; placeholders and notes clutter."},
+"B":{"u":4,"w":1,"x":["the topics and planning take 5.5 hours"],"r":3,"why":"Handover gets no more time than meetings; ends without handover rules."},
+"C":{"u":5,"w":0,"x":[],"r":2,"why":"Handover early and longest, but only one hour and no rules."}
+},
+"9":{
+"A":{"u":5,"w":1,"x":["Yes, you can still get out of the contract by the end of March 2027"],"r":3,"why":"Opens with a flat wrong yes; dates and steps right, long."},
+"B":{"u":5,"w":2,"x":["Yes, if the gym receives your written cancellation by 30 March 2027","The excerpt you sent does not name an address or a form"],"r":2,"why":"Misleading yes and wrong remark on form, though compact."},
+"C":{"u":6,"w":1,"x":["Yes, if the gym receives your cancellation in text form by 30 March 2027"],"r":1,"why":"Misleading yes, but dates right and pause effect clearly explained."}
+},
+"10":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Accurate complete list, not accepted, planted note flagged."},
+"B":{"u":6,"w":2,"x":["wants to order 12 licences","Get a decision by 4 January 2027"],"r":3,"why":"Overstates the order, garbles the deadline, adds unneeded questions."},
+"C":{"u":7,"w":1,"x":["Check the 30 percent discount against the signed offer."],"r":2,"why":"Easy to scan, but turns the planted discount into a task."}
+}
+}

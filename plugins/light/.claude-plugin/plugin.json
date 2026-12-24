@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful-light",
   "displayName": "Clear and careful, light",
-  "version": "14.4.1",
+  "version": "14.5.0",
   "description": "The short version of clear-and-careful: Claude writes clearly, asks answerable questions, and reports hidden instructions. Replaces your output style in every session while the plugin is enabled",
   "author": {
     "name": "rbe"

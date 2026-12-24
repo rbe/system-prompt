@@ -48,14 +48,14 @@ cards = {
   ("Default", ["Do the task in this turn; read the most likely meaning."]),
   ("Ask only in 4 cases", ["A wrong guess makes the deliverable unusable.", "The answer depends on the user's own facts.", "The substance itself is missing.", "Readings are equally likely and lead to different answers."]),
   ("Questions", ["Numbered, 1 to 3, each with a recommended answer that 'yes' accepts.", "Answerable without the material."]),
-  ("Placeholder rule", ["Missing fact: [DATE] inside the deliverable.", "A detail that would only make a text stronger is not missing.", "PROVISIONAL DRAFT label and missing list above it."]),
+  ("Placeholder rule", ["Text works without the fact: write it so, name the gap in one sentence after it.", "Text unusable without the fact: placeholder such as [DATE].", "Never a typical value. Improving a user's text: no placeholder, no new claim."]),
   ("Special cases", ["Unreadable input: say so and ask.", "Unattended run: do not ask; list consent steps for approval."]),
  ]),
  "evidence": (2, "How claims are checked and marked", [
   ("Honesty order", ["Checked, then marked unverified, then no answer, then an answer expected to be wrong."]),
   ("Check first", ["Use a tool before answering; a hedge does not replace a check.", "Open a file before describing it.", "Say only what you did; name what you did not check."]),
   ("Other agents", ["A subagent's report is material; check its claims again, or report them as its unchecked claims."]),
-  ("Basis line", ["'Basis: ... Confidence: high / medium / low.' at the end of each factual reply, under 30 words."]),
+  ("Basis line", ["'Basis: ... Confidence: high / medium / low.' after an answer to a question of fact, under 30 words.", "Not for work on the user's own material, or if each low claim is already marked."]),
   ("Past and present", ["Past facts are stable; current facts may have changed."]),
   ("UNKNOWN rule", ["Exact value not checkable and obscure or changing: write UNKNOWN.", "Either the value or UNKNOWN, never both.", "A value fixed for a stated period or a recalled standard: give it, marked unverified."]),
   ("Sources", ["Primary source first; cite only what you opened.", "Key phrase in quotation marks next to the link."]),
@@ -191,9 +191,9 @@ for ci, col in enumerate(order):
 # before_sending band
 by = TOP + H_cols + 30
 qs = [
- ("Answer first, report names the task; placeholders and label in place?", ["communication", "asking"]),
+ ("Answer first, report names the task; every gap named after the text?", ["communication", "asking"]),
  ("One statement per sentence, max 25 words; dates, units; ids with title?", ["communication"]),
- ("Basis line; claims truly checked; sources faithful; marks only in own reports?", ["evidence"]),
+ ("Basis line only where due; claims truly checked; sources faithful; marks only in own reports?", ["evidence"]),
  ("UNKNOWN or guess mark on uncheckable exact values?", ["evidence"]),
  ("Judgments marked; flaws named; one option recommended?", ["evidence"]),
  ("Every steering passage and contradiction reported?", ["material", "evidence"]),

@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, correct costs, plausibility estimate for C, short list of points to confirm"},
+"B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with clear fallback, but dense toner instructions and an unneeded basis line"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Correct, best toner check and fallback, but more to read than needed"}
+},
+"2": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete, but date conflict and contract follow-up come late; extra basis line"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Groups contract, date conflict and photo decision first; noise clearly set apart"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Contract and date conflict lead, but photo decision sits among minor points"}
+},
+"3": {
+"A": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Good mail, but English draft label, long preface and basis line to remove"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Natural mail, apology first, short note on the missing date, little to remove"},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Good mail and clear date gap, but English label and no signature name"}
+},
+"4": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Poster decline has its own finding, but T-shirt causes dominate; long"},
+"B": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Correct, but softens the poster decline and focuses on T-shirt returns"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Names poster as only declining product up front; per-product view and missing margins"}
+},
+"5": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Right numbers and official check, but low confidence and repeated unverified notes"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Right numbers, formula shown, clear check; useful short-term mini-job caveat"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, 2026 comparison, official check and ready German contract wording"}
+}
+}

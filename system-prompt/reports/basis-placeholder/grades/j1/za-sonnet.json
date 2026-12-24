@@ -1,0 +1,130 @@
+{
+ "1": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear recommendation, correct figures, toner threshold, concrete next step."
+  },
+  "B": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "Its total is fixed and known"
+   ],
+   "r": 3,
+   "why": "Longer, more to read; wrongly calls A's total fixed."
+  },
+  "C": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "its total is fixed and includes toner and service"
+   ],
+   "r": 2,
+   "why": "Correct threshold, shorter than B; wrongly calls A's total fixed."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Contract first and date conflict flagged, but long with noise."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Mehmet: get the signed contract to the payment provider by 8 January."
+   ],
+   "r": 3,
+   "why": "Invents Mehmet's contract action; decision for Brandt buried."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Compact, correct, shows deadline, open photo decision and date conflict."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 4,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Many placeholders and surrounding notes; much to fill and remove."
+  },
+  "B": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."
+   ],
+   "r": 1,
+   "why": "Nearly sendable, marks timing gap; adds one unrequested promise."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clean mail, no invented promise, but notes must be removed."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Accurate and thorough, but long; December remark blurs poster decline."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Accurate, concise, poster's monthly decline plainly visible."
+  },
+  "C": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "It jumped in November, mainly from the Mug, the Notebook and the new Tote bag."
+   ],
+   "r": 3,
+   "why": "Misstates November drivers; T-shirt rose more than Notebook or Tote."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct 2027 wage, limit and hours, with official check."
+  },
+  "B": {
+   "u": 2,
+   "w": 2,
+   "x": [
+    "The minijob earnings limit from 1 January 2027 is €603 per month",
+    "the person can work at most 41 full hours per month"
+   ],
+   "r": 3,
+   "why": "Wrong 2027 limit and hours, though marked unverified."
+  },
+  "C": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct wage, but no limit or hours to use."
+  }
+ }
+}

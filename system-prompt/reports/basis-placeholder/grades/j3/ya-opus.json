@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, short and correct, but never says what to ask OfficeOne about toner."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct recommendation plus the exact toner question for OfficeOne, still short."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with ready questions, but long checklist to read before signing tomorrow."}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Leads with the contract deadline; date conflict comes only at the end."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Presents 25 January as set, repeats points, longest; conflict comes late."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Contract and go-live conflict stand first; short, easy to scan."}
+},
+"3": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Can be sent at once, honest about the date, acknowledges the danger."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "One clear placeholder must be filled; no word on the injury risk."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Two placeholders and most surrounding text; danger not acknowledged to the customer."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Poster decline is buried and played down; margin is not named as missing."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Names poster decline and missing costs, but long and focused on T-shirts."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Calls Poster the one real decline, covers each product, names missing margins."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, usable weekly hours and contract wording, official place to check."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right numbers and check, but repeated unverified marks disturb; no formula."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right numbers with formula and official site; low confidence stated clearly."}
+}
+}

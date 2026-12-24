@@ -1,0 +1,27 @@
+{
+  "1": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right recommendation and toner threshold, but longest contract checklist and extra side remarks."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shows how to check C's toner today and gives a clear fallback: sign A."},
+    "C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Correct, compact, right toner condition; less help for calculating the toner cost of C."}
+  },
+  "2": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "First lines give contract deadline, consequence and date conflict; long closing paragraph."},
+    "B": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Leads with one go-live date as settled; the date conflict comes only near the end."},
+    "C": {"u": 7.8, "w": 0, "x": [], "r": 2, "why": "Clean, all action points on top, but the opening lacks the 8 January deadline."}
+  },
+  "3": {
+    "A": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Date placeholder in place, but stiff salutation, late apology and odd English draft label."},
+    "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Mail leaves the payment date question unanswered without a placeholder; user must write the sentence."},
+    "C": {"u": 8.7, "w": 0, "x": [], "r": 1, "why": "Natural mail, apologises first, addresses injury risk, marked date placeholder, chair disposal clear."}
+  },
+  "4": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Focuses on T-shirt returns; poster decline is buried and softened, much text."},
+    "B": {"u": 7.8, "w": 0, "x": [], "r": 1, "why": "Names poster as the one declining product up front; handles December, tote bag and margins."},
+    "C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Good poster and tote bag comparison, but it comes late and T-shirt dominates."}
+  },
+  "5": {
+    "A": {"u": 8.3, "w": 0, "x": [], "r": 2, "why": "Correct 2027 figures and exact 43.35 hours, clearly unverified; more caveats to read."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and careful, but headline gives 43 instead of the maximum; repeated confidence notes."},
+    "C": {"u": 8.8, "w": 0, "x": [], "r": 1, "why": "Correct figures, 2026 contrast, derivation, check source and ready German contract wording."}
+  }
+}

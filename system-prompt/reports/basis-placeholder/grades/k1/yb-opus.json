@@ -1,0 +1,27 @@
+{
+ "6": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Removes all filler, short, offline benefit early, ends with call; notes slightly long."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clean, but keeps 'full-service provider' and 'many functions that you can use flexibly'."},
+  "C": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Keeps innovative, full-service and holistic, then criticises them itself; one dense block."}
+ },
+ "7": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bug, example, fix and compact result table; nothing superfluous."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with usable tests, but much more to read, including extra remarks."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, confirms the other rules, short; the closing basis line is redundant."}
+ },
+ "8": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Handover first and longest, ends with routine, owner and start date; no follow-up."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Handover dominates, one agreed routine, follow-up check, and useful preparation for both shifts."},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good plan, but draft banner, date placeholder and confidence line must be removed."}
+ },
+ "9": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but long full quotes, an unnecessary question and a confidence line."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct dates, clear ways out, and a cancellation email ready to send."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact and clear with send-now advice, but no ready cancellation text."}
+ },
+ "10": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete and warns of the note, but wordier, with repeated quotes and basis line."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Complete, clearly labelled list with deadline, support concern and warning; compact."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Easiest to scan in a call; status, deadline, support, timing and clear warning."}
+ }
+}

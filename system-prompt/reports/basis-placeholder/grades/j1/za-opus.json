@@ -1,0 +1,20 @@
+{"1":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation first, correct break-even, concrete steps for tomorrow, covers both volume readings"},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Correct, but default A comes late; repetitive sections and confidence lines to read"},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and compact with condition and safe choice, some repetition and caveats"}},
+"2":{
+"A":{"u":7,"w":0,"x":[],"r":1,"why":"Leads with urgent contract, flags go-live conflict; somewhat long with basis line"},
+"B":{"u":5,"w":1,"x":["Mehmet: get the signed contract to the payment provider by 8 January."],"r":3,"why":"Invents an action owner, states 25 January as settled, conflict comes late"},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Scannable, names open photo decision and date conflict, but no urgent top line"}},
+"3":{
+"A":{"u":5,"w":0,"x":[],"r":3,"why":"Too many placeholders, unneeded amount, confusing advice on photos and disposal"},
+"B":{"u":8,"w":1,"x":["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."],"r":1,"why":"Nearly ready to send, natural tone, gap marked; adds one unapproved promise"},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Clean mail with one key placeholder, but long surrounding notes and stiff salutation"}},
+"4":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Accurate and notes missing costs, but long and plays down the poster decline"},
+"B":{"u":7,"w":0,"x":[],"r":1,"why":"Accurate, concise, explains November and shows poster falling; omits missing margin"},
+"C":{"u":6,"w":2,"x":["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag.","Revenue is growing, mainly because of the Mug, the Notebook and the Tote bag."],"r":2,"why":"Summary singles out declining poster, but wrongly omits T-shirt as growth driver"}},
+"5":{
+"A":{"u":10,"w":0,"x":[],"r":1,"why":"Correct wage, limit and hours, short, with honest check note and official source"},
+"B":{"u":4,"w":2,"x":["The minijob earnings limit from 1 January 2027 is €603 per month (unverified).","the person can work at most 41 full hours per month"],"r":3,"why":"Uses old 603 limit, so maximum hours are wrong, though marked unverified"},
+"C":{"u":4,"w":0,"x":[],"r":2,"why":"Correct wage and formula, but leaves the hours question unanswered"}}}

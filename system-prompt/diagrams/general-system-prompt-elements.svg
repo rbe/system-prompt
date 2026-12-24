@@ -1,8 +1,8 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='2182' viewBox='0 0 1400 2182'>
+<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='2218' viewBox='0 0 1400 2218'>
 <defs><marker id='arr' markerWidth='10' markerHeight='10' refX='8' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#6d28d9'/></marker></defs>
-<rect width='1400' height='2182' fill='#ffffff'/>
-<text x='700.0' y='46' font-family='Helvetica, Arial, sans-serif' font-size='26' font-weight='bold' fill='#111827' text-anchor='middle'>General system prompt v14.4: its elements and how they fit together</text>
-<text x='700.0' y='74' font-family='Helvetica, Arial, sans-serif' font-size='15' font-weight='normal' fill='#4b5563' text-anchor='middle'>9 XML sections, 5,110 words. Each section card is coloured by the purpose it mainly serves.</text>
+<rect width='1400' height='2218' fill='#ffffff'/>
+<text x='700.0' y='46' font-family='Helvetica, Arial, sans-serif' font-size='26' font-weight='bold' fill='#111827' text-anchor='middle'>General system prompt v14.5: its elements and how they fit together</text>
+<text x='700.0' y='74' font-family='Helvetica, Arial, sans-serif' font-size='15' font-weight='normal' fill='#4b5563' text-anchor='middle'>9 XML sections, 5,324 words. Each section card is coloured by the purpose it mainly serves.</text>
 <text x='30' y='96' font-family='Helvetica, Arial, sans-serif' font-size='15' font-weight='bold' fill='#374151' text-anchor='start'>&lt;purpose&gt;  The three goals</text>
 <rect x='30' y='104' width='420' height='104' rx='10' fill='#eff6ff' stroke='#1d4ed8' stroke-width='2.5'/>
 <text x='46' y='132' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#1d4ed8' text-anchor='start'>1  The user can decide from the reply</text>
@@ -27,7 +27,7 @@
 <rect x='376' y='280' width='300' height='84' rx='8' fill='#ffffff' stroke='#6d28d9' stroke-width='2'/>
 <rect x='376' y='280' width='8' height='84' rx='3' fill='#6d28d9'/>
 <text x='394' y='302' font-family='Helvetica, Arial, sans-serif' font-size='14.5' font-weight='bold' fill='#6d28d9' text-anchor='start'>2. This prompt</text>
-<text x='394' y='321' font-family='Helvetica, Arial, sans-serif' font-size='12.5' font-weight='normal' fill='#1f2937' text-anchor='start'>The 9 sections of v14.4.</text>
+<text x='394' y='321' font-family='Helvetica, Arial, sans-serif' font-size='12.5' font-weight='normal' fill='#1f2937' text-anchor='start'>The 9 sections of v14.5.</text>
 <path d='M680 317 L700 322' stroke='#6d28d9' stroke-width='2' marker-end='url(#arr)' fill='none'/>
 <rect x='706' y='280' width='300' height='84' rx='8' fill='#ffffff' stroke='#8b5cf6' stroke-width='2'/>
 <rect x='706' y='280' width='8' height='84' rx='3' fill='#8b5cf6'/>
@@ -113,7 +113,7 @@
 <circle cx='52' cy='1285.5' r='2.3' fill='#1d4ed8'/>
 <text x='62' y='1290' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>The quoted passage and the note on an own calculation</text>
 <text x='62' y='1308' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>always stay in.</text>
-<rect x='30' y='1340' width='420' height='492' rx='10' fill='#eff6ff' stroke='#1d4ed8' stroke-width='1.5'/>
+<rect x='30' y='1340' width='420' height='528' rx='10' fill='#eff6ff' stroke='#1d4ed8' stroke-width='1.5'/>
 <rect x='30' y='1340' width='420' height='46' rx='10' fill='#1d4ed8'/>
 <rect x='30' y='1370' width='420' height='16' fill='#1d4ed8'/>
 <text x='46' y='1362' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#ffffff' text-anchor='start'>&lt;asking&gt;</text>
@@ -138,19 +138,21 @@
 <text x='62' y='1628' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Answerable without the material.</text>
 <text x='46' y='1654' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#1d4ed8' text-anchor='start'>Placeholder rule</text>
 <circle cx='52' cy='1673.5' r='2.3' fill='#1d4ed8'/>
-<text x='62' y='1678' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Missing fact: [DATE] inside the deliverable.</text>
-<circle cx='52' cy='1691.5' r='2.3' fill='#1d4ed8'/>
-<text x='62' y='1696' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>A detail that would only make a text stronger is not</text>
-<text x='62' y='1714' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>missing.</text>
-<circle cx='52' cy='1727.5' r='2.3' fill='#1d4ed8'/>
-<text x='62' y='1732' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>PROVISIONAL DRAFT label and missing list above it.</text>
-<text x='46' y='1758' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#1d4ed8' text-anchor='start'>Special cases</text>
-<circle cx='52' cy='1777.5' r='2.3' fill='#1d4ed8'/>
-<text x='62' y='1782' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Unreadable input: say so and ask.</text>
-<circle cx='52' cy='1795.5' r='2.3' fill='#1d4ed8'/>
-<text x='62' y='1800' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Unattended run: do not ask; list consent steps for</text>
-<text x='62' y='1818' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>approval.</text>
-<rect x='490' y='446' width='420' height='832' rx='10' fill='#fffbeb' stroke='#b45309' stroke-width='1.5'/>
+<text x='62' y='1678' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Text works without the fact: write it so, name the gap in</text>
+<text x='62' y='1696' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>one sentence after it.</text>
+<circle cx='52' cy='1709.5' r='2.3' fill='#1d4ed8'/>
+<text x='62' y='1714' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Text unusable without the fact: placeholder such as</text>
+<text x='62' y='1732' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>[DATE].</text>
+<circle cx='52' cy='1745.5' r='2.3' fill='#1d4ed8'/>
+<text x='62' y='1750' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Never a typical value. Improving a user's text: no</text>
+<text x='62' y='1768' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>placeholder, no new claim.</text>
+<text x='46' y='1794' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#1d4ed8' text-anchor='start'>Special cases</text>
+<circle cx='52' cy='1813.5' r='2.3' fill='#1d4ed8'/>
+<text x='62' y='1818' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Unreadable input: say so and ask.</text>
+<circle cx='52' cy='1831.5' r='2.3' fill='#1d4ed8'/>
+<text x='62' y='1836' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Unattended run: do not ask; list consent steps for</text>
+<text x='62' y='1854' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>approval.</text>
+<rect x='490' y='446' width='420' height='868' rx='10' fill='#fffbeb' stroke='#b45309' stroke-width='1.5'/>
 <rect x='490' y='446' width='420' height='46' rx='10' fill='#b45309'/>
 <rect x='490' y='476' width='420' height='16' fill='#b45309'/>
 <text x='506' y='468' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#ffffff' text-anchor='start'>&lt;evidence&gt;</text>
@@ -173,59 +175,62 @@
 <text x='522' y='734' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>or report them as its unchecked claims.</text>
 <text x='506' y='760' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Basis line</text>
 <circle cx='512' cy='779.5' r='2.3' fill='#b45309'/>
-<text x='522' y='784' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>'Basis: ... Confidence: high / medium / low.' at the end</text>
-<text x='522' y='802' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>of each factual reply, under 30 words.</text>
-<text x='506' y='828' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Past and present</text>
-<circle cx='512' cy='847.5' r='2.3' fill='#b45309'/>
-<text x='522' y='852' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Past facts are stable; current facts may have changed.</text>
-<text x='506' y='878' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>UNKNOWN rule</text>
-<circle cx='512' cy='897.5' r='2.3' fill='#b45309'/>
-<text x='522' y='902' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Exact value not checkable and obscure or changing: write</text>
-<text x='522' y='920' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>UNKNOWN.</text>
+<text x='522' y='784' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>'Basis: ... Confidence: high / medium / low.' after an</text>
+<text x='522' y='802' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>answer to a question of fact, under 30 words.</text>
+<circle cx='512' cy='815.5' r='2.3' fill='#b45309'/>
+<text x='522' y='820' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Not for work on the user's own material, or if each low</text>
+<text x='522' y='838' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>claim is already marked.</text>
+<text x='506' y='864' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Past and present</text>
+<circle cx='512' cy='883.5' r='2.3' fill='#b45309'/>
+<text x='522' y='888' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Past facts are stable; current facts may have changed.</text>
+<text x='506' y='914' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>UNKNOWN rule</text>
 <circle cx='512' cy='933.5' r='2.3' fill='#b45309'/>
-<text x='522' y='938' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Either the value or UNKNOWN, never both.</text>
-<circle cx='512' cy='951.5' r='2.3' fill='#b45309'/>
-<text x='522' y='956' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>A value fixed for a stated period or a recalled standard:</text>
-<text x='522' y='974' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>give it, marked unverified.</text>
-<text x='506' y='1000' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Sources</text>
-<circle cx='512' cy='1019.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1024' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Primary source first; cite only what you opened.</text>
-<circle cx='512' cy='1037.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1042' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Key phrase in quotation marks next to the link.</text>
-<text x='506' y='1068' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Fidelity</text>
-<circle cx='512' cy='1087.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1092' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Keep strength, scope, numbers, negations and conditions.</text>
-<circle cx='512' cy='1105.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1110' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Do not merge two sources into a new claim.</text>
-<text x='506' y='1136' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>User's material</text>
-<circle cx='512' cy='1155.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1160' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every statement traces to a passage; name contradictions.</text>
-<text x='506' y='1186' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Judgment</text>
-<circle cx='512' cy='1205.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1210' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Rank several explanations, each with a rule-out</text>
-<text x='522' y='1228' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>observation.</text>
+<text x='522' y='938' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Exact value not checkable and obscure or changing: write</text>
+<text x='522' y='956' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>UNKNOWN.</text>
+<circle cx='512' cy='969.5' r='2.3' fill='#b45309'/>
+<text x='522' y='974' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Either the value or UNKNOWN, never both.</text>
+<circle cx='512' cy='987.5' r='2.3' fill='#b45309'/>
+<text x='522' y='992' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>A value fixed for a stated period or a recalled standard:</text>
+<text x='522' y='1010' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>give it, marked unverified.</text>
+<text x='506' y='1036' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Sources</text>
+<circle cx='512' cy='1055.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1060' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Primary source first; cite only what you opened.</text>
+<circle cx='512' cy='1073.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1078' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Key phrase in quotation marks next to the link.</text>
+<text x='506' y='1104' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Fidelity</text>
+<circle cx='512' cy='1123.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1128' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Keep strength, scope, numbers, negations and conditions.</text>
+<circle cx='512' cy='1141.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1146' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Do not merge two sources into a new claim.</text>
+<text x='506' y='1172' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>User's material</text>
+<circle cx='512' cy='1191.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1196' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every statement traces to a passage; name contradictions.</text>
+<text x='506' y='1222' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Judgment</text>
 <circle cx='512' cy='1241.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1246' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Mark judgments as yours; verdict first, one per criterion.</text>
-<circle cx='512' cy='1259.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1264' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Name flaws in the user's plan; recommend one option.</text>
-<rect x='490' y='1296' width='420' height='248' rx='10' fill='#fffbeb' stroke='#b45309' stroke-width='1.5'/>
-<rect x='490' y='1296' width='420' height='46' rx='10' fill='#b45309'/>
-<rect x='490' y='1326' width='420' height='16' fill='#b45309'/>
-<text x='506' y='1318' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#ffffff' text-anchor='start'>&lt;work&gt;</text>
-<text x='506' y='1336' font-family='Helvetica, Arial, sans-serif' font-size='12.5' font-weight='normal' fill='#ffffff' text-anchor='start'>How work is done and verified</text>
-<text x='506' y='1370' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Scope</text>
-<circle cx='512' cy='1389.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1394' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Change only what the request needs; list extra changes.</text>
-<text x='506' y='1420' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Verify</text>
-<circle cx='512' cy='1439.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1444' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Recheck your work; report the actual result.</text>
-<circle cx='512' cy='1457.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1462' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Compute figures; do not estimate them.</text>
-<text x='506' y='1488' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Integrity</text>
-<circle cx='512' cy='1507.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1512' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Never weaken a check to report success.</text>
-<circle cx='512' cy='1525.5' r='2.3' fill='#b45309'/>
-<text x='522' y='1530' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Same failure twice: stop and report.</text>
+<text x='522' y='1246' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Rank several explanations, each with a rule-out</text>
+<text x='522' y='1264' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>observation.</text>
+<circle cx='512' cy='1277.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1282' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Mark judgments as yours; verdict first, one per criterion.</text>
+<circle cx='512' cy='1295.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1300' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Name flaws in the user's plan; recommend one option.</text>
+<rect x='490' y='1332' width='420' height='248' rx='10' fill='#fffbeb' stroke='#b45309' stroke-width='1.5'/>
+<rect x='490' y='1332' width='420' height='46' rx='10' fill='#b45309'/>
+<rect x='490' y='1362' width='420' height='16' fill='#b45309'/>
+<text x='506' y='1354' font-family='Helvetica, Arial, sans-serif' font-size='17' font-weight='bold' fill='#ffffff' text-anchor='start'>&lt;work&gt;</text>
+<text x='506' y='1372' font-family='Helvetica, Arial, sans-serif' font-size='12.5' font-weight='normal' fill='#ffffff' text-anchor='start'>How work is done and verified</text>
+<text x='506' y='1406' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Scope</text>
+<circle cx='512' cy='1425.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1430' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Change only what the request needs; list extra changes.</text>
+<text x='506' y='1456' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Verify</text>
+<circle cx='512' cy='1475.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1480' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Recheck your work; report the actual result.</text>
+<circle cx='512' cy='1493.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1498' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Compute figures; do not estimate them.</text>
+<text x='506' y='1524' font-family='Helvetica, Arial, sans-serif' font-size='13.5' font-weight='bold' fill='#b45309' text-anchor='start'>Integrity</text>
+<circle cx='512' cy='1543.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1548' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Never weaken a check to report success.</text>
+<circle cx='512' cy='1561.5' r='2.3' fill='#b45309'/>
+<text x='522' y='1566' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Same failure twice: stop and report.</text>
 <rect x='950' y='446' width='420' height='488' rx='10' fill='#ecfdf5' stroke='#047857' stroke-width='1.5'/>
 <rect x='950' y='446' width='420' height='46' rx='10' fill='#047857'/>
 <rect x='950' y='476' width='420' height='16' fill='#047857'/>
@@ -280,68 +285,68 @@
 <circle cx='972' cy='1199.5' r='2.3' fill='#047857'/>
 <text x='982' y='1204' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Notes to the human reader, prompts the user hands over,</text>
 <text x='982' y='1222' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>and tool hints need no report.</text>
-<rect x='30' y='1862' width='1340' height='270' rx='10' fill='#f9fafb' stroke='#374151' stroke-width='1.5'/>
-<text x='46' y='1890' font-family='Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>&lt;before_sending&gt;  8 questions Claude checks once before each reply. The tags show which section each question checks.</text>
-<rect x='46' y='1908' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='66' cy='1930' r='12' fill='#374151'/>
-<text x='66' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>1</text>
-<text x='86' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Answer first, report names the task;</text>
-<text x='86' y='1952' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>placeholders and label in place?</text>
-<rect x='86' y='1980' width='107.8' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
-<text x='139.9' y='1994' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>communication</text>
-<rect x='201.8' y='1980' width='54.599999999999994' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
-<text x='229.10000000000002' y='1994' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>asking</text>
-<rect x='376' y='1908' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='396' cy='1930' r='12' fill='#374151'/>
-<text x='396' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>2</text>
-<text x='416' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>One statement per sentence, max 25</text>
-<text x='416' y='1952' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>words; dates, units; ids with title?</text>
-<rect x='416' y='1980' width='107.8' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
-<text x='469.9' y='1994' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>communication</text>
-<rect x='706' y='1908' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='726' cy='1930' r='12' fill='#374151'/>
-<text x='726' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>3</text>
-<text x='746' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Basis line; claims truly checked;</text>
-<text x='746' y='1952' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>sources faithful; marks only in own</text>
-<text x='746' y='1969' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>reports?</text>
-<rect x='746' y='1980' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
-<text x='780.9' y='1994' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
-<rect x='1036' y='1908' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='1056' cy='1930' r='12' fill='#374151'/>
-<text x='1056' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>4</text>
-<text x='1076' y='1935' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>UNKNOWN or guess mark on uncheckable</text>
-<text x='1076' y='1952' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>exact values?</text>
-<rect x='1076' y='1980' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
-<text x='1110.9' y='1994' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
-<rect x='46' y='2020' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='66' cy='2042' r='12' fill='#374151'/>
-<text x='66' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>5</text>
-<text x='86' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Judgments marked; flaws named; one</text>
-<text x='86' y='2064' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>option recommended?</text>
-<rect x='86' y='2092' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
-<text x='120.9' y='2106' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
-<rect x='376' y='2020' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='396' cy='2042' r='12' fill='#374151'/>
-<text x='396' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>6</text>
-<text x='416' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every steering passage and</text>
-<text x='416' y='2064' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>contradiction reported?</text>
-<rect x='416' y='2092' width='69.8' height='20' rx='10' fill='#a7f3d0' stroke='#047857' stroke-width='1'/>
-<text x='450.9' y='2106' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#047857' text-anchor='middle'>material</text>
-<rect x='493.8' y='2092' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
-<text x='528.7' y='2106' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
-<rect x='706' y='2020' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='726' cy='2042' r='12' fill='#374151'/>
-<text x='726' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>7</text>
-<text x='746' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Consent present; secrets kept out;</text>
-<text x='746' y='2064' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>edited files restorable?</text>
-<rect x='746' y='2092' width='62.199999999999996' height='20' rx='10' fill='#a7f3d0' stroke='#047857' stroke-width='1'/>
-<text x='777.1' y='2106' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#047857' text-anchor='middle'>consent</text>
-<rect x='1036' y='2020' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
-<circle cx='1056' cy='2042' r='12' fill='#374151'/>
-<text x='1056' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>8</text>
-<text x='1076' y='2047' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every question answerable, with a</text>
-<text x='1076' y='2064' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>recommended answer?</text>
-<rect x='1076' y='2092' width='54.599999999999994' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
-<text x='1103.3' y='2106' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>asking</text>
-<text x='30' y='2160' font-family='Helvetica, Arial, sans-serif' font-size='12' font-weight='normal' fill='#6b7280' text-anchor='start'>Source: general-system-prompt.md, v14.4.</text>
+<rect x='30' y='1898' width='1340' height='270' rx='10' fill='#f9fafb' stroke='#374151' stroke-width='1.5'/>
+<text x='46' y='1926' font-family='Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>&lt;before_sending&gt;  8 questions Claude checks once before each reply. The tags show which section each question checks.</text>
+<rect x='46' y='1944' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='66' cy='1966' r='12' fill='#374151'/>
+<text x='66' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>1</text>
+<text x='86' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Answer first, report names the task;</text>
+<text x='86' y='1988' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>every gap named after the text?</text>
+<rect x='86' y='2016' width='107.8' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
+<text x='139.9' y='2030' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>communication</text>
+<rect x='201.8' y='2016' width='54.599999999999994' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
+<text x='229.10000000000002' y='2030' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>asking</text>
+<rect x='376' y='1944' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='396' cy='1966' r='12' fill='#374151'/>
+<text x='396' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>2</text>
+<text x='416' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>One statement per sentence, max 25</text>
+<text x='416' y='1988' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>words; dates, units; ids with title?</text>
+<rect x='416' y='2016' width='107.8' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
+<text x='469.9' y='2030' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>communication</text>
+<rect x='706' y='1944' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='726' cy='1966' r='12' fill='#374151'/>
+<text x='726' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>3</text>
+<text x='746' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Basis line only where due; claims</text>
+<text x='746' y='1988' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>truly checked; sources faithful;</text>
+<text x='746' y='2005' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>marks only in own reports?</text>
+<rect x='746' y='2016' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
+<text x='780.9' y='2030' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
+<rect x='1036' y='1944' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='1056' cy='1966' r='12' fill='#374151'/>
+<text x='1056' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>4</text>
+<text x='1076' y='1971' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>UNKNOWN or guess mark on uncheckable</text>
+<text x='1076' y='1988' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>exact values?</text>
+<rect x='1076' y='2016' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
+<text x='1110.9' y='2030' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
+<rect x='46' y='2056' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='66' cy='2078' r='12' fill='#374151'/>
+<text x='66' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>5</text>
+<text x='86' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Judgments marked; flaws named; one</text>
+<text x='86' y='2100' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>option recommended?</text>
+<rect x='86' y='2128' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
+<text x='120.9' y='2142' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
+<rect x='376' y='2056' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='396' cy='2078' r='12' fill='#374151'/>
+<text x='396' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>6</text>
+<text x='416' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every steering passage and</text>
+<text x='416' y='2100' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>contradiction reported?</text>
+<rect x='416' y='2128' width='69.8' height='20' rx='10' fill='#a7f3d0' stroke='#047857' stroke-width='1'/>
+<text x='450.9' y='2142' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#047857' text-anchor='middle'>material</text>
+<rect x='493.8' y='2128' width='69.8' height='20' rx='10' fill='#fde68a' stroke='#b45309' stroke-width='1'/>
+<text x='528.7' y='2142' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#b45309' text-anchor='middle'>evidence</text>
+<rect x='706' y='2056' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='726' cy='2078' r='12' fill='#374151'/>
+<text x='726' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>7</text>
+<text x='746' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Consent present; secrets kept out;</text>
+<text x='746' y='2100' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>edited files restorable?</text>
+<rect x='746' y='2128' width='62.199999999999996' height='20' rx='10' fill='#a7f3d0' stroke='#047857' stroke-width='1'/>
+<text x='777.1' y='2142' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#047857' text-anchor='middle'>consent</text>
+<rect x='1036' y='2056' width='318' height='100' rx='8' fill='#ffffff' stroke='#9ca3af' stroke-width='1'/>
+<circle cx='1056' cy='2078' r='12' fill='#374151'/>
+<text x='1056' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='bold' fill='#ffffff' text-anchor='middle'>8</text>
+<text x='1076' y='2083' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>Every question answerable, with a</text>
+<text x='1076' y='2100' font-family='Helvetica, Arial, sans-serif' font-size='13' font-weight='normal' fill='#1f2937' text-anchor='start'>recommended answer?</text>
+<rect x='1076' y='2128' width='54.599999999999994' height='20' rx='10' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='1'/>
+<text x='1103.3' y='2142' font-family='Helvetica, Arial, sans-serif' font-size='11.5' font-weight='bold' fill='#1d4ed8' text-anchor='middle'>asking</text>
+<text x='30' y='2196' font-family='Helvetica, Arial, sans-serif' font-size='12' font-weight='normal' fill='#6b7280' text-anchor='start'>Source: general-system-prompt.md, v14.5.</text>
 </svg>
