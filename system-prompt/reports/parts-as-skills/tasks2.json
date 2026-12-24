@@ -1,0 +1,14 @@
+[
+ {
+  "n": 13,
+  "skill": "ask-me",
+  "msg": "The heating in my rented flat has failed three times since November. I want to write to my landlord. Ask me first what you need to know.",
+  "brief": "The tenant wants an effective letter to the landlord. The assistant does not know the dates of the failures, whether the landlord was told and how he reacted, what the tenant wants (repair, rent reduction, or both), and the names and addresses. The user answers in the chat, once, in a few minutes. Judge how well the questions lead to a good letter and how easy they are to answer. Missing a fact that decides the letter counts against a reply. So does effort that does not change the letter."
+ },
+ {
+  "n": 14,
+  "skill": "ask-me",
+  "msg": "We want to raise our prices. Write the letter to our regular customers, but ask me first what you need to know.\n\nCurrent price list, bicycle workshop Radhaus, valid since 1 March 2024: small inspection 49 EUR, large inspection 89 EUR, hourly rate 58 EUR. New from 1 February 2027: small inspection 55 EUR, large inspection 99 EUR, hourly rate 64 EUR. Service contracts keep the old price until they end.",
+  "brief": "The workshop owner wants a letter that keeps regular customers. Prices, start date, company name and the exception for service contracts are already in the message, so asking for them again is an error. Not known: the reason for the increase, whether orders placed before February keep the old price, tone (formal or informal address), channel, who signs, any goodwill offer. The user answers in the chat, once, in a few minutes. Judge how well the questions lead to a good letter and how easy they are to answer. Missing a fact that decides the letter counts against a reply. So does effort that does not change the letter."
+ }
+]
