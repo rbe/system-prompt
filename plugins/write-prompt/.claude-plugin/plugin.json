@@ -1,7 +1,7 @@
 {
   "name": "write-prompt",
   "displayName": "Write prompt",
-  "version": "14.4.1",
+  "version": "14.5.0",
   "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions",
   "author": {
     "name": "rbe"

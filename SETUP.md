@@ -1,8 +1,8 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.4.1<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.0<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
-- The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
+- The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->29,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
 
 | Place | Which file | How |
