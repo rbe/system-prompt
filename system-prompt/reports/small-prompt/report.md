@@ -2,6 +2,8 @@
 
 24 December 2026. Prompt version 14.4.1. Models: Opus, Sonnet and Haiku. The pass rule and every change of the plan were written before the runs that they touch: [criteria.md](criteria.md).
 
+Version 14.5 of the full prompt appeared on the same day, after these runs. "The full prompt" in this report is always the version before it.
+
 ## Result
 
 No. No small prompt met the rule that was set before the first run.

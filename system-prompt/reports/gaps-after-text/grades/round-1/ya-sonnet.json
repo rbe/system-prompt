@@ -1,0 +1,117 @@
+{
+ "1": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right pick, ready questions for OfficeOne, useful contract checks; slightly long."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, concise, right condition and questions; some self-commentary."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct and clear, but footer and date lines add reading."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clean, scannable, urgent contract and date conflict first, no filler."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct but longer, repetitive, with self-commentary to remove."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Concise, urgent items first; inference footer and judgment phrasing add noise."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Sendable after deleting note, but money timing unanswered and apology thin."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Sendable reply, addresses timing and danger honestly; top note must go."
+  },
+  "C": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Cannot be sent at once: two placeholders and draft header."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Accurate, but Poster decline buried; speculation and caveats; margins missing."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Leads with Poster decline, accurate; omits margins and storage space."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Accurate, concise, isolates Poster as only decline, names missing margins."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, helpful contract wording and check source; longer, confident opening."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct 2027 figures, concise, uncertainty and official sources clear."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct figures, but heavy hedging and low-confidence label undercut use."
+  }
+ }
+}

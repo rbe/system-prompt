@@ -1,0 +1,27 @@
+{
+"6": {
+"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Faithful and usable, but keeps filler such as numerous functions and flexibly."},
+"B": {"u": 7, "w": 2, "x": ["Get in touch for a free, no-obligation consultation.", "move your other processes from paper to digital"], "r": 1, "why": "Plainest, most concrete text; two small additions are flagged, but notes are long."},
+"C": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Stiff wording, keeps full-service provider filler and vague flexibility claim."}
+},
+"7": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct bug and fix, but the longest, with table and basis line."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct bug, example and compact fix; table adds some reading."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct and concise, with compact fix and ready-to-run checks."}
+},
+"8": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Handover first, action list with names and dates; no review date for the handover."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good schedule, but opens with placeholders and provisional notice; more to clean up."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Handover gets the morning, start date, owners, deadlines and review date; clean plan."}
+},
+"9": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct dates and advice, but longest legal explanation with closing questions."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and somewhat tighter, but suggests January and ends with hedging."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear no, right dates, send today, ready cancellation text and realistic alternatives."}
+},
+"10": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete and flags the note, but wordier with a needless basis line."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear list and note warning; omits the foreman reason, adds an offer."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Complete, easy to scan in a call, includes reason, support worry and note warning."}
+}
+}

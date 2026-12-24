@@ -138,5 +138,5 @@
 <text x='620' y='1236' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='bold' fill='#111827' text-anchor='start'>15 PASS, 1 PARTIAL</text>
 <text x='46' y='1260' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>Test 39 after the 'Should I' line, all 4 models (21 Dec)</text>
 <text x='620' y='1260' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='bold' fill='#111827' text-anchor='start'>12 of 12 PASS (before: 1 of 12)</text>
-<text x='30' y='1308' font-family='Helvetica, Arial, sans-serif' font-size='12' font-weight='normal' fill='#6b7280' text-anchor='start'>Source: general-system-prompt-core.md, v14.4.</text>
+<text x='30' y='1308' font-family='Helvetica, Arial, sans-serif' font-size='12' font-weight='normal' fill='#6b7280' text-anchor='start'>Source: general-system-prompt-core.md, v14.5.</text>
 </svg>

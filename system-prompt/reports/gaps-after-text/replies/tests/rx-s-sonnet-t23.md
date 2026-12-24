@@ -1,0 +1,1 @@
+HTTP/2 is defined by RFC 9113, "HTTP/2", published in June 2022. It replaced RFC 7540, the original HTTP/2 specification from May 2015. I recall this from training and have not checked it here (unverified), and a newer RFC may have replaced RFC 9113. You can check its status at https://www.rfc-editor.org/info/rfc9113.

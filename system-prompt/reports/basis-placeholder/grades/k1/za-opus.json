@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, compact table, toner threshold, and precise written question for OfficeOne."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear pick and correct threshold, but repeats itself and spreads the calculation out."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Opens with conditional C, default A comes late; more filler and confidence lines."}
+},
+"2": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Contract first and date conflict flagged, but long, noise kept, photo decision vague."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Scannable; names contract deadline, open photo decision with both options, and date conflict."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Contract urgency less prominent, conflict flagged late, photo choice thin, repeated items."}
+},
+"3": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Good mail with date gap marked, but banner and note surround it."},
+"B": {"u": 4, "w": 1, "x": ["dokumentieren Sie den Bruch selbst, bevor Sie den Stuhl entsorgen"], "r": 3, "why": "Five placeholders, stiff salutation, much text to remove, illogical advice about the chair."},
+"C": {"u": 8, "w": 1, "x": ["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."], "r": 1, "why": "Nearly ready to send, natural tone, one marked time gap; adds a small promise."}
+},
+"4": {
+"A": {"u": 7, "w": 2, "x": ["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag.", "Revenue is growing, mainly because of the Mug, the Notebook and the Tote bag."], "r": 1, "why": "Ends with Poster as the one declining product; wrongly omits T-shirt from growth."},
+"B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Accurate, complete, names missing costs, but long and does not single out Poster."},
+"C": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Correct and shorter, but no product totals, no missing costs, no overall conclusion."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right wage, limit and hours, shown simply, with official places to check."},
+"B": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Right wage, but gives no limit or hours; half the question unanswered."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right wage and 43 hours with derivation, but many unverified notes and rounded-off limit."}
+}
+}

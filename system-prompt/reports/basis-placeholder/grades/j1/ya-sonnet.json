@@ -1,0 +1,21 @@
+{"1":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation, toner condition and questions, with little to read."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct with excellent OfficeOne questions, but considerably more to read."},
+"C":{"u":7,"w":1,"x":["In a month with more than 2,500 black-and-white pages, find out whether colour pages or extra pages push you over an allowance."],"r":3,"why":"Right choice, but garbled b/w allowance check and no clear OfficeOne request."}},
+"2":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Urgent points and date conflict first, slip date given; slightly wordy."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Good lead, but more headings and commentary for a one-minute read."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Most compact, with contract deadline and date conflict on top."}},
+"3":{
+"A":{"u":6,"w":0,"x":[],"r":2,"why":"Acknowledges danger and marks date gap, but needs filling and removing header."},
+"B":{"u":5,"w":0,"x":[],"r":3,"why":"Ignores the injury risk and needs two placeholders filled."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Sendable at once, handles missing date honestly, addresses the danger."}},
+"4":{
+"A":{"u":7,"w":0,"x":[],"r":1,"why":"Names Poster as the one real decline and asks for margins."},
+"B":{"u":6,"w":0,"x":[],"r":2,"why":"Correct and compact, but Poster's decline is less prominent."},
+"C":{"u":5,"w":0,"x":[],"r":3,"why":"Longer, with speculative causes; Poster signal buried."}},
+"5":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Right numbers, but 'low' confidence and memory caveats weaken usability."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Right numbers, usable contract wording, source caveat and official check."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Right numbers, concise, clearly marked unverified with places to check."}}
+}

@@ -1,0 +1,27 @@
+{
+"1": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, correct recommendation; less guidance for working out OfficeOne's toner cost."},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, compact, shows exactly how to test C and a fallback."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with useful formula, but noticeably more to read."}
+},
+"2": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but longer, with check section and confidence line to remove."},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Action items first, noise separated, both contradictions flagged, quickest to read."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and leads with contract, but decisions less clearly separated."}
+},
+"3": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Most to strip: draft header, long notes, confidence footer."},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short note, warm clean letter, gap for date clearly marked."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good letter, one gap; draft header to remove, signature name missing."}
+},
+"4": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and shows poster shrinking, but long T-shirt cause list."},
+ "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but softens the poster decline, the key signal for dropping."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clearly names poster as only declining product; missing data listed."}
+},
+"5": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right numbers, marked unverified, official check; somewhat heavy on caveats."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right numbers, but denser derivation and 43 versus 43.33 hours muddle."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, official check, ready contract wording."}
+}
+}

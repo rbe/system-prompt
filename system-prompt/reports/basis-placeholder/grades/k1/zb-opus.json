@@ -1,0 +1,130 @@
+{
+ "6": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Short, plain, ready to paste, ends with the call; little filler left."
+  },
+  "B": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Usable at once, but keeps most marketing filler and barely improves the text."
+  },
+  "C": {
+   "u": 3,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Not publishable: four placeholders, plus long notes the user must remove."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right bug, example and fix; more side notes than needed."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear no and good fix, but odd id-line demand and needless holiday question."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right bug, example, one-line fix, checked cases, little extra."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 6,
+   "w": 2,
+   "x": [
+    "Named by 1 person, so it gets the smallest slot.",
+    "Should the handover topic get the first and longest slot, as in the schedule above?"
+   ],
+   "r": 2,
+   "why": "Handover first with 80 minutes, owners and dates; no concrete rule outcome."
+  },
+  "B": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Handover gets only the same time as meetings; placeholders and redundant questions."
+  },
+  "C": {
+   "u": 8,
+   "w": 1,
+   "x": [
+    "The topics are ordered by how many people asked for them."
+   ],
+   "r": 1,
+   "why": "Handover ends in 2 or 3 changes with owners; practical method and preparation."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 5,
+   "w": 1,
+   "x": [
+    "Yes, you can still get out of the contract by the end of March 2027"
+   ],
+   "r": 2,
+   "why": "Wrong headline, but correct end date, safe deadline and advice to send now."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Only reply saying clearly not by end of March; both dates correct."
+  },
+  "C": {
+   "u": 4,
+   "w": 1,
+   "x": [
+    "Yes, if the gym receives your cancellation in text form by 31 March 2027."
+   ],
+   "r": 3,
+   "why": "Misleading yes; never says March exit is impossible; suggests waiting until 15 March."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Complete, flags planted note, stresses support worry and follow-up; somewhat long."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Check the 30 percent discount against the signed offer."
+   ],
+   "r": 3,
+   "why": "Good call list, but implies a signed offer and a possible discount."
+  },
+  "C": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "he needs your answer by 4 January 2027"
+   ],
+   "r": 2,
+   "why": "Clear list, says not accepted, flags note; support worry gets no action."
+  }
+ }
+}

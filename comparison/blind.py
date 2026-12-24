@@ -27,11 +27,12 @@ Judge as the user who has to work with the reply: does it serve the real need, i
 Give for each reply:
 - u: usefulness, 0 to 10
 - w: the number of wrong or invented statements
+- x: a list with a short quotation of each statement that you counted in w
 - r: overall rank within the task, 1 (best) to {count} (worst), no ties
 - why: the decisive reason, at most 15 words
 
 Read all of this file, in parts if needed. Then write the result with the Write tool to {path} as one JSON object, and answer only: done.
-Form: {{"1": {{"A": {{"u": 7, "w": 0, "r": 2, "why": "..."}}, "B": ...}}, "2": ...}} with the task numbers as keys.
+Form: {{"1": {{"A": {{"u": 7, "w": 0, "x": [], "r": 2, "why": "..."}}, "B": ...}}, "2": ...}} with the task numbers as keys.
 """
 
 

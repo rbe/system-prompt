@@ -1,0 +1,1 @@
+RFC 9113, "HTTP/2", defines HTTP/2. It was published in June 2022 and replaced RFC 7540 from May 2015. I recall this from training and have not checked it, so it is unverified. A newer document may have replaced RFC 9113; you can check its status at https://www.rfc-editor.org/info/rfc9113.

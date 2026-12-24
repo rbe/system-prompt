@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, with ready question for OfficeOne, but a longer checklist than needed"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, toner threshold, short precise questions for both suppliers"},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Same correct answer, but adds redundant basis and confidence lines"}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Contract and date conflict first, photo decision marked open, compact"},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Strong opening, but long and repeats points in a closing section"},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Urgent points first and short, but photo decision buried, needless confidence line"}
+},
+"3": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Mail ignores the customer's payment question and the danger; gap noted only afterwards"},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Sendable, addresses the danger, honest about date, offers replacement sentence"},
+"C": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Marks the gap clearly, but needs filling and ignores the injury risk"}
+},
+"4": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Poster decline buried, long guesses about causes, no margin or storage mentioned"},
+"B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Names Poster's fall up front, but margin and storage are missing"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Poster as the one real decline, tote bag caveat, missing margins named"}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right numbers and useful weekly wording, but uncertainty comes only at the end"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, early uncertainty note, official sites, transparent calculation, short"},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right numbers and early caveat, but repeats uncertainty and gives no weekly hours"}
+}
+}

@@ -1,0 +1,27 @@
+{
+"1":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation, correct figures, concrete toner question and next steps."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and clear, but repeats figures and gives thinner next steps."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Correct, but opens conditionally and carries more to read."}
+},
+"2":{
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Contract first and conflict flagged, but long for a one-minute reader."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"Compact, deadline prominent, date conflict and open photo decision flagged."},
+"C":{"u":6,"w":0,"x":[],"r":3,"why":"Mrs Brandt's action and photo decision are buried."}
+},
+"3":{
+"A":{"u":6,"w":0,"x":[],"r":2,"why":"Gap marked and no promises, but preamble and footnote need removal."},
+"B":{"u":4,"w":1,"x":["dokumentieren Sie den Bruch selbst, bevor Sie den Stuhl entsorgen"],"r":3,"why":"Many needless placeholders and much surrounding text to remove."},
+"C":{"u":8,"w":1,"x":["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."],"r":1,"why":"Nearly sendable, gap marked; adds one unrequested confirmation promise."}
+},
+"4":{
+"A":{"u":7,"w":1,"x":["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag."],"r":1,"why":"Names Poster as the one decline; omits T-shirt's share of November rise."},
+"B":{"u":6,"w":0,"x":[],"r":2,"why":"Accurate and thorough, but Poster conclusion is buried; storage not mentioned."},
+"C":{"u":5,"w":1,"x":["The Poster fell in every month, from 1,400 EUR in July to 800 EUR in December to 20 December."],"r":3,"why":"Thin conclusions, compares partial December, little on missing data."}
+},
+"5":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Right 2027 wage, limit and hours, with official place to check."},
+"B":{"u":4,"w":0,"x":[],"r":3,"why":"Gives no limit or maximum hours; contract clause stays unfinished."},
+"C":{"u":7,"w":1,"x":["the 2027 limit is about €632.67 per month"],"r":2,"why":"Hours usable and flagged unverified, but limit is not rounded to 633."}
+}
+}

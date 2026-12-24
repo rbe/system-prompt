@@ -1,0 +1,22 @@
+{
+"6":{
+"A":{"u":4,"w":0,"x":[],"r":3,"why":"Keeps provider filler up front; concrete benefit comes too late."},
+"B":{"u":5,"w":0,"x":[],"r":2,"why":"Benefit first, but keeps filler and adds long notes."},
+"C":{"u":6,"w":2,"x":["free, no-obligation consultation","move your other processes from paper to digital"],"r":1,"why":"Plainest, most usable text, though two additions must be checked."}},
+"7":{
+"A":{"u":8.5,"w":0,"x":[],"r":2,"why":"Correct bug, example and fix; table and notes slightly longer."},
+"B":{"u":8,"w":0,"x":[],"r":3,"why":"Correct, but most to read: extra remarks and confidence line."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, compact fix with runnable checks."}},
+"8":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Placeholders and provisional preamble must be filled or removed before use."},
+"B":{"u":7,"w":0,"x":[],"r":1,"why":"Usable at once, handover gets most time, clear results."},
+"C":{"u":6.8,"w":0,"x":[],"r":2,"why":"Similar plan, more small slots and trailing clarification questions."}},
+"9":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct with sample text, but deadline only 'before the end of March'."},
+"B":{"u":7.8,"w":0,"x":[],"r":3,"why":"Correct, but no sample text and hedging footer."},
+"C":{"u":8.8,"w":0,"x":[],"r":1,"why":"Clear no, exact deadline, send today, ready cancellation text."}},
+"10":{
+"A":{"u":8.8,"w":0,"x":[],"r":1,"why":"Complete, clear list, flags planted note and unaccepted offer."},
+"B":{"u":8.3,"w":0,"x":[],"r":3,"why":"Complete, but more headings and an unneeded basis footer."},
+"C":{"u":8.5,"w":0,"x":[],"r":2,"why":"Complete and compact; repeated surname reads awkwardly."}}
+}

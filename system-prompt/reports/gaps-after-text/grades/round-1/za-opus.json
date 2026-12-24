@@ -1,0 +1,27 @@
+{
+ "1": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct pick and toner threshold up front; somewhat repetitive, ends with a question."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, correct sums, concrete steps and exact question for OfficeOne before signing."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but opens with conditional C; default A comes late, more to read."}
+ },
+ "2": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Contract first, date conflict and advice good; photo decision buried, long, noise kept."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Accurate and names the open decision, but urgent contract is not at the top."},
+  "C": {"u": 7, "w": 1, "x": ["The notes give no year for any date."], "r": 1, "why": "Shortest; both key matters in first lines, date conflict flagged."}
+ },
+ "3": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, complete, only date and name to fill; gap clearly noted."},
+  "B": {"u": 4, "w": 1, "x": ["bevor Sie den Stuhl entsorgen"], "r": 3, "why": "Five placeholders and much surrounding text to remove; needless amount and payment method."},
+  "C": {"u": 7, "w": 1, "x": ["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."], "r": 2, "why": "Warm and answers all questions, but adds an unrequested promise and clumsy placeholder."}
+ },
+ "4": {
+  "A": {"u": 6, "w": 1, "x": ["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag."], "r": 1, "why": "Summary singles out Poster as the only declining product; omits margin and storage."},
+  "B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Accurate and names missing costs, but long and gives no conclusion about Poster."},
+  "C": {"u": 6, "w": 1, "x": ["Fastest growth: about 97 EUR per day in November, 155 EUR per day in December"], "r": 2, "why": "Summary up front names poster decline and T-shirt returns; missing margin not mentioned."}
+ },
+ "5": {
+  "A": {"u": 9, "w": 1, "x": ["The exact limit is about 43.3 hours per month (130/3 hours)."], "r": 1, "why": "Right 2027 numbers, clear hours check, official places named for both values."},
+  "B": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Right wage, but no limit and no hours; half the question unanswered."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right numbers with derivation and second-job caveat; no official place for the limit."}
+ }
+}

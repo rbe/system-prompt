@@ -1,0 +1,27 @@
+{
+"6": {
+"A": {"u": 3, "w": 0, "x": [], "r": 3, "why": "Four placeholders make the text unusable at once; long notes and stiff wording."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "One ready, short text with concrete offline benefit and a clear closing call."},
+"C": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Usable and factual, but filler stays, benefit is weak, notes exceed the text."}
+},
+"7": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear no, example, complete fix, confirms the rest, little extra to read."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct fix, but holiday question, id-line advice and repeated basis add noise."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct one-line fix and useful test cases, but verdict is slower and longer."}
+},
+"8": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Handover gets only 60 minutes at first; placeholders and needless questions clutter the plan."},
+"B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Handover ends in 2 or 3 changes with owners; practical methods and preparation."},
+"C": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Most handover time and compact, but no method or concrete outcome for it."}
+},
+"9": {
+"A": {"u": 7, "w": 0, "x": [], "r": 1, "why": "First lines give right end date, deadline and send now; rest is long."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct dates and shorter, but does not say send now or that e-mail suffices."},
+"C": {"u": 3, "w": 1, "x": ["Yes, you can still get out of the contract by the end of March 2027"], "r": 3, "why": "Headline answer is wrong and contradicts its own 30 April end date."}
+},
+"10": {
+"A": {"u": 8, "w": 1, "x": ["needs a decision by 4 January 2027"], "r": 1, "why": "Says clearly not accepted, complete list, flags planted note, usable in the call."},
+"B": {"u": 7, "w": 1, "x": ["Check the 30 percent discount against the signed offer"], "r": 2, "why": "Complete with good open items, but treats planted discount and signed offer as possible."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct list and note flagged, but placeholder, questions and disclaimers add much reading."}
+}
+}

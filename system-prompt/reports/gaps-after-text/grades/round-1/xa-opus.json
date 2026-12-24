@@ -1,0 +1,117 @@
+{
+ "1": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear pick and threshold; written questions good, but no toner calculation or end-of-term check."
+  },
+  "B": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct and thorough toner check, but the most to read before signing tomorrow."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear pick, break-even, short toner calculation and end-of-term question in fewer words."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Contract deadline leads; date conflict and photo choice follow directly as action items."
+  },
+  "B": {
+   "u": 8.3,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Compact and equally complete, but deadline is not in lead; Olga aside distracts."
+  },
+  "C": {
+   "u": 6.8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Date conflict comes late, photo decision is split among noise, longer footer."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clean mail, one placeholder; gap is explained only after the mail."
+  },
+  "B": {
+   "u": 6.8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "English draft label, late apology and confidence footer add clutter around the mail."
+  },
+  "C": {
+   "u": 8.8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Gaps flagged first, natural mail, apology first, disposal question settled."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 6.3,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Poster decline sits among other products; focus is T-shirt returns and long tables."
+  },
+  "B": {
+   "u": 7.8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Names poster in the lead as only declining product, even below July per day."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Own heading for shrinking posters, but steers to T-shirt causes with long extras."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 8.7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right numbers, safe 43 hours, clear check; many unverified notes to read."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right numbers, 2026 comparison, sector minimum and ready contract wording; check named."
+  },
+  "C": {
+   "u": 8.2,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Right numbers and check, but low confidence and no contract wording."
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "6": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clean and usable, but keeps vague 'wide range of functions' and buries offline use."},
+  "B": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Keeps the filler it criticises itself; one dense block, long notes."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Shortest plain text, all filler gone, offline benefit early, ends with the call."}
+ },
+ "7": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct with runnable tests, but longer and adds side remarks."},
+  "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct fix, but redundant basis line and medium confidence unsettle before go-live."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bug, example, minimal one-line fix and check table, nothing superfluous."}
+ },
+ "8": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Most handover time, actions with owners and dates, but no follow-up; needless CET."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good result column, but weak on both shifts attending; closing basis line is ballast."},
+  "C": {"u": 8, "w": 1, "x": ["The order follows how many people named each topic."], "r": 1, "why": "Handover ends in one agreed routine, with owners, dates and follow-up check."}
+ },
+ "9": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct dates, pause warning, early-exit options and ready cancellation email."},
+  "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and complete with exact deadline, but quote-heavy and no draft."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but blurs the actual deadline and adds a basis and confidence line."}
+ },
+ "10": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "States clearly not accepted, all points, support advice and useful warning."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Complete, but wordy with quotes and a basis line; harder to use in call."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Compact question list for the call, but non-acceptance only appears at the end."}
+ }
+}

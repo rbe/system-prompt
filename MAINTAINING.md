@@ -7,7 +7,7 @@ This repository holds two separate things:
 1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.4.1<!-- /gen -->.
+Both share [one version](#one-version), now <!-- gen:version -->14.5.0<!-- /gen -->.
 
 ## The system prompt
 
@@ -17,12 +17,12 @@ The numbers stand only in the reports.
 
 | Part | Status | Report | Text changed since |
 | :- | :- | :- | :- |
-| Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. Version 14.4 adds one paragraph, and only the 9 tests that it touches ran on it. | [v14.3](system-prompt/reports/v14-3/report.md), [14.4](system-prompt/reports/claude-md-rank/report.md) | <!-- gen:changed-full-prompt -->**Yes**<!-- /gen --> |
+| Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. Version 14.4 adds one paragraph, and only the 9 tests that it touches ran on it. Version 14.5 changes the rules on placeholders and on the Basis line. It ranks better than 14.4, but it also missed the rule for adoption, by one test on Opus. Only the 16 tests that the change touches ran on it. | [v14.3](system-prompt/reports/v14-3/report.md), [14.4](system-prompt/reports/claude-md-rank/report.md), [14.5](system-prompt/reports/gaps-after-text/report.md) | <!-- gen:changed-full-prompt -->No<!-- /gen --> |
 | Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
 | Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
 | Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
-| Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->No<!-- /gen --> |
+| Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
 
 ### Rules for tests
