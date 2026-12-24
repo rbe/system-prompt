@@ -43,7 +43,7 @@ The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask be
 **Decide by your work.** It fits if Claude works with your files, your mail, or other tools. For everyday writing and questions, leave it out: in the comparison, it made replies less useful than a plain request. That comparison did not test tasks with tools.
 
 - **You use claude.ai:** Open the [full prompt](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions.
-- **You use Claude Code:** Run these two commands in your shell, then start a new session.
+- **You use Claude Code:** Run these two commands in your shell, then start a new session. The plugin replaces the output style that you chose.
 
   ```sh
   claude plugin marketplace add rbe/system-prompt

@@ -1,6 +1,6 @@
 # Set up the prompt: all places and details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.3<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md) and leave the system prompt out. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.3.4<!-- /gen -->. The prompt fits work where Claude acts for you. There are two prompt files:
 
 - The [full prompt](system-prompt/general-system-prompt.md) has about <!-- gen:prompt-characters -->28,000<!-- /gen --> characters.
 - The [core prompt](system-prompt/core/general-system-prompt-core.md) has <!-- gen:core-characters -->2,503<!-- /gen --> characters. It leaves out the rules on actions, such as deleting or sending.
@@ -17,6 +17,8 @@ This page has the details behind the [start page](README.md). For everyday writi
 ## Claude Code: install the plugin
 
 This repository is a plugin marketplace with two plugins. The plugin `clear-and-careful` contains the prompt as the output style `general`. In Claude Code its full name is `clear-and-careful:general`. The output style sets `force-for-plugin: true`, so Claude Code applies it in every session while the plugin is enabled. It also sets `keep-coding-instructions: true`, so Claude Code keeps its own software engineering instructions.
+
+**The plugin replaces your output style.** A forced style wins over the style that you chose under `/config`, also over a built-in one such as Explanatory. Your choice stays saved and applies again when you turn the plugin off.
 
 Run these two commands in your shell:
 
@@ -53,7 +55,13 @@ To check that the style is active:
 
 In the desktop app, `/config` opens the app settings and has no style menu. Source: [Output styles](https://code.claude.com/docs/en/output-styles).
 
-To stop using the prompt, run `claude plugin disable clear-and-careful@rbe-system-prompt`.
+To stop using the prompt, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To stop using it in one project only, run this in the project folder:
+
+```sh
+claude plugin disable clear-and-careful@rbe-system-prompt --scope local
+```
+
+The choice then stands in `.claude/settings.local.json` of this project.
 
 ## Claude Code: copy the core to your CLAUDE.md
 

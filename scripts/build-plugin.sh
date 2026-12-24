@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds the output styles of the plugin "clear-and-careful" from their prompt files,
-# writes the one version into the other components, and copies
-# user-template/prompt-template.md into the plugin write-prompt.
+# writes the one version into the other components, and copies the licences into both plugins
+# and user-template/prompt-template.md into the plugin write-prompt.
 # scripts/update.py runs this script. Run update.py after a change, not this script alone.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
@@ -43,6 +43,11 @@ build_style() {
 build_style system-prompt/general-system-prompt.md general "General system prompt v$prompt_version." true
 # Add more styles here, for example:
 # build_style system-prompt/core/general-system-prompt-core.md core "Always-on core of v14." false
+
+# An installed plugin holds only its own folder, so the licence texts must be inside it.
+for plugin in styles write-prompt; do
+  cp "$root/LICENSE" "$root/LICENSE-CODE" "$root/plugins/$plugin/"
+done
 
 tpl_src="$root/user-template/prompt-template.md"
 tpl_dst="$root/plugins/write-prompt/skills/write-prompt/prompt-template.md"

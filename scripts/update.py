@@ -9,7 +9,8 @@ Usage:
                                             text of these parts of reports/tested.json
 
 It writes: the version in all components, the output styles, the template copy in the skill,
-the numbers between the "gen" markers in the documents, the SVG and PNG diagrams, and
+the licence files in the plugins, the numbers between the "gen" markers in the documents,
+the SVG and PNG diagrams, the PNG of the plugin icon, and
 tables.md of each report with a tables.json.
 
 It cannot write what needs judgment. The boxes of a diagram summarize the prompt by hand.
@@ -36,6 +37,7 @@ import report_tables
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DIAGRAMS = "system-prompt/diagrams"
+ICON = f"{DIAGRAMS}/plugin-icon.svg"
 REVIEWED = f"{DIAGRAMS}/reviewed.json"
 TESTED = "system-prompt/reports/tested.json"
 PROMPT = "system-prompt/general-system-prompt.md"
@@ -204,6 +206,10 @@ def update_diagrams():
         update_png(f"{DIAGRAMS}/{name}.svg", f"{DIAGRAMS}/{name}.png")
 
 
+def update_icon():
+    update_png(ICON, "plugins/styles/.claude-plugin/icon.png")
+
+
 def update_report_tables():
     for config in sorted(glob.glob(os.path.join(ROOT, "system-prompt/reports/*/tables.json"))):
         folder = os.path.dirname(config)
@@ -225,6 +231,7 @@ def main():
     subprocess.run([os.path.join(ROOT, "scripts/build-plugin.sh")], check=True, stdout=subprocess.DEVNULL)
     update_documents()
     update_diagrams()
+    update_icon()
     update_report_tables()
 
     for name, part in json.loads(read(TESTED)).items():

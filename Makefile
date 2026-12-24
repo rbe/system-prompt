@@ -4,7 +4,9 @@ CORE_PROMPT := system-prompt/core/general-system-prompt-core.md
 MARKETPLACE := rbe-system-prompt
 PLUGIN := clear-and-careful@$(MARKETPLACE)
 
-.PHONY: setup install-core-prompt install-plugin update-plugin uninstall-plugin
+MODELS := haiku sonnet opus
+
+.PHONY: setup install-core-prompt install-plugin update-plugin uninstall-plugin check-plugins eval-plugin
 
 setup:
 	@mkdir -p "$(CLAUDE_DIR)"
@@ -28,3 +30,15 @@ update-plugin:
 
 uninstall-plugin:
 	claude plugin uninstall $(PLUGIN)
+
+# Needs no account: a small server on this machine plays the model.
+check-plugins:
+	claude plugin validate .
+	@for plugin in plugins/*/; do claude plugin validate "$$plugin" || exit 1; done
+	scripts/test-plugin.py
+
+# Needs a signed-in Claude Code and costs usage. On Linux it also needs bubblewrap and socat.
+eval-plugin:
+	@status=0; for model in $(MODELS); do \
+	  claude plugin eval plugins/styles --model $$model --scaffold --allow-tools Bash Write Edit --no-publish || status=1; \
+	done; exit $$status

@@ -27,3 +27,13 @@ jobs:
         if: always() && github.event_name == 'pull_request'
         # The checkout is the merge commit, so its first parent is the target branch.
         run: ./scripts/check-version.sh HEAD^1
+
+  plugins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # A fixed version, so that a new Claude Code release cannot fail an unrelated change.
+      - name: Install Claude Code
+        run: npm install --global @anthropic-ai/claude-code@2.1.358
+      - name: Check the marketplace and the plugins
+        run: make check-plugins
