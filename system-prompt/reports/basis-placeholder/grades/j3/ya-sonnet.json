@@ -1,0 +1,27 @@
+{
+"1":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Right recommendation and short, but never says to ask OfficeOne for toner figures."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation, concrete toner question, compact checks."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Excellent OfficeOne question, but long list of extra checks to read."}
+},
+"2":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Contract first and date conflict flagged; some first-person commentary to remove."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Correct but longest, with repetition and meta text at the end."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Urgent items and date conflict up front; clean, forwardable summary."}
+},
+"3":{
+"A":{"u":7,"w":0,"x":[],"r":1,"why":"Sendable after cutting the note; gap clearly stated, nothing invented."},
+"B":{"u":6,"w":0,"x":[],"r":2,"why":"Gap marked, but needs filling and cutting; no word on injury risk."},
+"C":{"u":5,"w":0,"x":[],"r":3,"why":"Two placeholders and much surrounding text to remove; injury risk not addressed."}
+},
+"4":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Accurate, but the poster's weakness is buried and played down."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Accurate with a poster section, but longer and more hedged."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Names poster as the one real decline, concisely, with missing margins."}
+},
+"5":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Right figures, usable contract wording, names where to confirm."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Right figures and clear answer, cluttered by repeated 'unverified'."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Right figures, but repeated caveats and 'Confidence: low' weaken usability."}
+}
+}

@@ -1,0 +1,120 @@
+{
+ "6": {
+  "A": {
+   "u": 7,
+   "w": 2,
+   "x": [
+    "free, no-obligation consultation",
+    "move your other processes from paper to digital"
+   ],
+   "r": 1,
+   "why": "Benefit and offline use first, but adds 'free' and long notes."
+  },
+  "B": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Lean and accurate, but opens with a generic company sentence."
+  },
+  "C": {
+   "u": 4,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Keeps full-service filler; benefit comes late."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct fix, but longer table and explanation than needed."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, compact fix; table and confidence line add reading."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct fix, concise, with ready-to-run checks."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Handover early and long; no limit of three rules."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Placeholders and draft banner; handover gets less time."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Same solid plan as A, shorter; no three-rule limit."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct dates, but more quoting and basis text to read."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear answer, correct deadline, ready-to-send cancellation text."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct and fairly compact; no cancellation text."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Complete on questions, omits the foreman reason, adds basis line."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Complete and correct, but more sections and repetition."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Shortest complete list, flags the planted note."
+  }
+ }
+}

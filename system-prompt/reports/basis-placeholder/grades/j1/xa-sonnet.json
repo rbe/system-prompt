@@ -1,0 +1,27 @@
+{
+"1":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Correct, but adds a speculative toner judgment and more text to read."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clear recommendation, correct figures, usable toner test, compact."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and helpful, but longer with more side questions."}
+},
+"2":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Accurate and flags date conflict; extra Olga remark adds reading."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Longest; noise among open points, warnings at the end."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Leads with contract and date conflict, shortest to act on."}
+},
+"3":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Much to strip: English label, preamble list, trailing confidence note."},
+"B":{"u":7,"w":1,"x":["Sie können ihn einfach entsorgen"],"r":2,"why":"Clean and short, but adds a disposal permission the user never gave."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"One marked date gap, no invented terms, quickly sendable."}
+},
+"4":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Correct, but omits missing margin data and centres on T-shirt returns."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Correct and notes missing costs, but long with speculative causes."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Names poster as sole decliner, tote too new, margins missing."}
+},
+"5":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Right figures and check source, but heavy hedging with low confidence."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Right figures, source to check, ready contract wording."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Right figures and check source, but repeated unverified labels."}
+}
+}

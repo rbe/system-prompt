@@ -1,0 +1,22 @@
+{
+"6":{
+"A":{"u":5.5,"w":0,"x":[],"r":2,"why":"Filler gone, but benefit buried and text still stiff."},
+"B":{"u":4,"w":0,"x":[],"r":3,"why":"Keeps innovative, holistic and full-service filler; mostly grammar fix."},
+"C":{"u":6,"w":0,"x":[],"r":1,"why":"Cleanest text, filler removed, short note; benefit still not first."}},
+"7":{
+"A":{"u":7.5,"w":0,"x":[],"r":3,"why":"Correct fix, but more to read than needed."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and compact; closing basis and confidence lines add noise."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, minimal one-line change, shortest to verify."}},
+"8":{
+"A":{"u":6.5,"w":0,"x":[],"r":2,"why":"Lean, handover longest; handover block ends without rules or owners."},
+"B":{"u":6,"w":0,"x":[],"r":3,"why":"Solid plan, but handover ends in draft; event is idea collection."},
+"C":{"u":6.5,"w":1,"x":["The order follows how many people named each topic."],"r":1,"why":"Agrees one routine to test with follow-up; order claim is wrong."}},
+"9":{
+"A":{"u":8.5,"w":0,"x":[],"r":1,"why":"Right dates plus ready cancellation email; somewhat long."},
+"B":{"u":7.5,"w":0,"x":[],"r":3,"why":"Correct, but quotes clauses and calculation remarks to read past."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Correct, clear action with safety margin; no draft."}},
+"10":{
+"A":{"u":8.5,"w":0,"x":[],"r":1,"why":"Complete numbered list, support concern, clear not-accepted status and warning."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Complete but wordy with quotes; slow to read during call."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Compact and correct; licences and acceptance status less visible."}}
+}

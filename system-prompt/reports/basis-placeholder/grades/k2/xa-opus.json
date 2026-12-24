@@ -1,0 +1,117 @@
+{
+ "1": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear conditional A, correct figures, short checklist; no feel for real toner cost."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear A, flagged toner estimate settles C, short useful questions before signing."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct and thorough, but toner formulas and long checks add reading."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Contract risk, date conflict and photo choice stand together under needs action."
+  },
+  "B": {
+   "u": 7.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Both key risks on top, but photo decision buried and points repeated."
+  },
+  "C": {
+   "u": 6.5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Date conflict only at the end; urgent items mixed with status; closing basis lines."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Warm, natural mail; date gap marked clearly; answers return and disposal."
+  },
+  "B": {
+   "u": 7.8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Good mail with one placeholder, but English draft label and missing name line."
+  },
+  "C": {
+   "u": 6.8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Apology comes last, stiff salutation, English label, two placeholders."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Names poster as the one declining product, below July even at Christmas."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, poster decline in the lead, but steers to T-shirt returns."
+  },
+  "C": {
+   "u": 6.3,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Poster decline played down; long speculation on T-shirt return causes."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Right numbers and check place, but low confidence and no 2026 comparison."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right numbers, limit formula supports them, check place and ready contract clause."
+  },
+  "C": {
+   "u": 8.7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right, exact numbers with clear caveat and 2026 comparison; no contract wording."
+  }
+ }
+}

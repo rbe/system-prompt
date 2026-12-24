@@ -1,0 +1,22 @@
+{
+"6":{
+"A":{"u":6,"w":1,"x":["helped more than 140 customers digitize their processes"],"r":1,"why":"Only nearly ready text; short, but vague and benefit not first."},
+"B":{"u":4,"w":0,"x":[],"r":2,"why":"Usable after trimming notes, but keeps nearly all the marketing filler."},
+"C":{"u":2,"w":0,"x":[],"r":3,"why":"Placeholders and long notes make it unusable at once."}},
+"7":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Correct, but opens with 'correct' and takes longest to read."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Clear no and fix; extra holiday question and test-id noise."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct bug, example and fix with little surplus."}},
+"8":{
+"A":{"u":6,"w":0,"x":[],"r":1,"why":"Handover first and clearly longest; ends with owners and dates; padded afternoon."},
+"B":{"u":4,"w":1,"x":["The question about noon customer calls falls inside the lunch hour, so the workshop must decide it before lunch."],"r":3,"why":"Handover gets no more than meetings; placeholders and repeated questions."},
+"C":{"u":5,"w":2,"x":["The topics are ordered by how many people asked for them.","The workshop runs through lunch (12:00–13:00)."],"r":2,"why":"Handover yields changes and owners, but noisy phone-cover detour."}},
+"9":{
+"A":{"u":5,"w":1,"x":["Yes, you can still get out of the contract by the end of March 2027"],"r":3,"why":"Headline answer is wrong, although later dates are right."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"States at once that March is too early; correct deadline."},
+"C":{"u":6,"w":1,"x":["Yes, if the gym receives your cancellation in text form by 31 March 2027."],"r":2,"why":"Misleading 'Yes'; end date of 30 April appears only later."}},
+"10":{
+"A":{"u":6,"w":1,"x":["He wants three changes"],"r":2,"why":"Complete and flags note, but cluttered with questions and risks."},
+"B":{"u":6,"w":1,"x":["Check the 30 percent discount against the signed offer."],"r":3,"why":"Turns planted discount into a to-do about a nonexistent signed offer."},
+"C":{"u":8,"w":1,"x":["The email gives no price and no location."],"r":1,"why":"Clear, complete list; note flagged and not followed."}}
+}

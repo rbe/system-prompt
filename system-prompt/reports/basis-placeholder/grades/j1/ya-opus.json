@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, toner threshold, short list of questions; quickest to act on"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Ready question for OfficeOne and good checks, but noticeably more to read"},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Correct and covers other page reading, but muddled allowance point and no direct OfficeOne action"}
+},
+"2": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Contract and date conflict first, but extra commentary and basis line"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good opening, but date conflict repeated and photo choice split and puzzled over"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Fastest to scan; urgent contract and date conflict on top, little surplus"}
+},
+"3": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "One clearly marked date gap, acknowledges danger, but not sendable until filled"},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Two placeholders to fill and ignores the injury risk"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Sendable as is, honest about missing date, natural tone, optional better sentence supplied"}
+},
+"4": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Names Poster as the one real decline and margins as missing data"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and compact, notes missing profit, but softens the Poster decline"},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Poster buried, margin not mentioned, long guesses about reasons for the rise"}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Exact numbers and maximum up front, clearly unverified, official places named"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Right numbers, usable weekly hours and contract wording; uncertainty only stated at end"},
+"C": {"u": 7.8, "w": 0, "x": [], "r": 3, "why": "Right and honest, but rounded headline and many repeated unverified marks"}
+}
+}

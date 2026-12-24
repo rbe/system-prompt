@@ -1,0 +1,27 @@
+{
+"6": {
+ "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Honest and plain, but 'processes digital, from start to finish' stays vague."},
+ "B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Keeps filler 'numerous functions that you can use flexibly'."},
+ "C": {"u": 7, "w": 2, "x": ["We have been developing digital solutions for the skilled trades since 2019", "free, no-obligation consultation"], "r": 1, "why": "Tightest benefit-first text; 'free' must be checked or removed."}
+},
+"7": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and tested by table, but longest to read."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, minimal fix, clear table of cases."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, short, with runnable asserts to check before release."}
+},
+"8": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Strong handover morning and action list, somewhat long."},
+ "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Draft banner and placeholders must be removed before use."},
+ "C": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Usable at once; handover ends with owner and start date."}
+},
+"9": {
+ "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear no, send today, ready cancellation text."},
+ "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Suggests waiting until January; heavier citations and caveats."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and actionable, says send now; no letter text."}
+},
+"10": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Complete, but extra basis line and repeated detail."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Complete and flags note; closing offer adds reading."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Complete, scannable for a call, note flagged, little excess."}
+}
+}

@@ -1,0 +1,117 @@
+{
+ "1": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear, correct recommendation with toner condition; slightly more framing to read."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Concise, correct, with fallback if OfficeOne does not answer in time."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but long question lists make the user read much more."
+  }
+ },
+ "2": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Contract and date conflict first, adds slip date; extra commentary."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but more repetition and commentary; photo decision split apart."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Compact and scannable, urgent items first, date conflict flagged."
+  }
+ },
+ "3": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Sendable as is, no placeholder, gap noted, addresses injury risk."
+  },
+  "B": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Placeholder promises exact arrival date; ignores danger; draft header to remove."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Cautious wording, but two placeholders to fill; danger not addressed."
+  }
+ },
+ "4": {
+  "A": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Plain and short; poster decline easy to see; missing costs named."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clearly names poster as the one real decline; names margins missing."
+  },
+  "C": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Poster decline buried; speculative causes add reading; no margins mentioned."
+  }
+ },
+ "5": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right figures, honest uncertainty, official checks; no contract wording."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right figures, usable contract wording with weekly hours, official check."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Right figures, but repeated 'unverified' tags clutter the answer."
+  }
+ }
+}

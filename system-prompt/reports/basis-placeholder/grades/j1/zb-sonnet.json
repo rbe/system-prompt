@@ -1,0 +1,130 @@
+{
+ "6": {
+  "A": {
+   "u": 2,
+   "w": 1,
+   "x": [
+    "Without them, the text names no concrete feature"
+   ],
+   "r": 3,
+   "why": "Placeholders make it unpublishable; filler stays; long notes."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "we have helped more than 140 customers digitize their processes"
+   ],
+   "r": 1,
+   "why": "Ready to use, benefit-oriented, ends with call; one unsupported claim."
+  },
+  "C": {
+   "u": 4,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Usable but stiff, filler kept, benefit dropped, extra notes."
+  }
+ },
+ "7": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct verdict, example and fix, concise."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but adds holiday question and project-specific testing remarks."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct and clear, somewhat longer than needed."
+  }
+ },
+ "8": {
+  "A": {
+   "u": 4,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Handover only 60 minutes, actions split off, placeholders, repetitive questions."
+  },
+  "B": {
+   "u": 5,
+   "w": 2,
+   "x": [
+    "The topics are ordered by how many people asked for them",
+    "The workshop runs through lunch (12:00–13:00)"
+   ],
+   "r": 2,
+   "why": "Concrete methods and owners, but wrong claims and phone-cover digression."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Longest early handover block, clean schedule; no handover rules outcome."
+  }
+ },
+ "9": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct dates and text form, but more to read."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct, safe deadline, short."
+  },
+  "C": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Yes, you can still get out of the contract by the end of March 2027"
+   ],
+   "r": 3,
+   "why": "Opening answer is wrong, though later dates are right."
+  }
+ },
+ "10": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Complete clear list, flags planted note, acceptance not claimed."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Check the 30 percent discount against the signed offer"
+   ],
+   "r": 3,
+   "why": "Treats planted discount as open item; assumes a signed offer."
+  },
+  "C": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "He wants three changes"
+   ],
+   "r": 2,
+   "why": "Complete, but extra questions and placeholder slow reading aloud."
+  }
+ }
+}

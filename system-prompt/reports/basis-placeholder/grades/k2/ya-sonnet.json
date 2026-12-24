@@ -1,0 +1,27 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, useful OfficeOne questions and contract checks, but more to read."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, correct recommendation with toner condition and the key questions."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, but adds caveats and basis lines without more value than B."}
+},
+"2": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Complete, but keeps noise, attendance and basis lines; decisions buried."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Urgent contract and date conflict first; photo decision buried under open points."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Leads with deadline; contract, date conflict and photos together under attention."}
+},
+"3": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Sendable without placeholder, flags the missing date, invents no term."},
+"B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Two placeholders plus notes and advice that must be filled or removed."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Lean and correct, but placeholder blocks immediate sending."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Accurate and names missing costs, but long with speculative return causes."},
+"B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Accurate, but omits margins and last year; poster decline underplayed."},
+"C": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Calls Poster the one real decline and names margins and last year."}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short, right numbers, marked unverified, official place to check."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, usable contract wording, states source and where to confirm."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right numbers, but repeated unverified tags and low confidence add reading."}
+}
+}

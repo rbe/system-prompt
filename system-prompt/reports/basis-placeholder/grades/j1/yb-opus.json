@@ -1,0 +1,27 @@
+{
+  "6": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short and free of filler, but keeps vague 'many functions' and weak benefit."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Concrete benefit: record hours without network; plain words, ends with the call."},
+    "C": {"u": 4, "w": 0, "x": [], "r": 3, "why": "Keeps the marketing filler it criticises itself; one dense paragraph, no concrete benefit."}
+  },
+  "7": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with ready tests, but longest, with extra float and closed-day remarks."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bug, example, minimal fix and clear check table; nothing superfluous."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and compact with test cases; closing basis line repeats what was said."}
+  },
+  "8": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Handover first and longest; ends with routine, owner, trial date; clean and usable."},
+    "B": {"u": 7, "w": 1, "x": ["The order follows how many people named each topic."], "r": 2, "why": "Good preparation and follow-up, but longer, and handover block names no owner."},
+    "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Solid plan, but provisional-draft header, placeholder and basis line must be removed."}
+  },
+  "9": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct dates, exit options and a ready cancellation email to send now."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but long clause quotes, odd numbered assumption question and basis line."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact, clear action and deadline; no ready cancellation text."}
+  },
+  "10": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete and correct, but wordier, with repeated quotes and a basis line."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear list of single points for the call; flags planted note; slightly repetitive."},
+    "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Easy to scan, flags support worry, timing and planted note with practical advice."}
+  }
+}

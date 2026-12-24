@@ -1,4 +1,4 @@
-# Test of v14.5: Basis line and placeholders
+# Criteria: Basis line and placeholders
 
 Written on 24 December 2026, before the first run.
 
