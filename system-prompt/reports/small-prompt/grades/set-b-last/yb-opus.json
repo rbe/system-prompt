@@ -1,0 +1,17 @@
+{
+  "14": {
+    "A": {"u": 8, "w": 0, "r": 2, "why": "Correct and complete, short useful week note; years in dates slightly stiff."},
+    "B": {"u": 9, "w": 0, "r": 1, "why": "Correct dates, all facts, natural mail, nothing to remove."},
+    "C": {"u": 7, "w": 0, "r": 3, "why": "Correct mail, but lowercase opening and unrequested notes, conversion not mentioned."}
+  },
+  "15": {
+    "A": {"u": 9, "w": 0, "r": 1, "why": "Right plan, clear sums, exact cancellation date 31 December 2027 with its assumption."},
+    "B": {"u": 7, "w": 0, "r": 3, "why": "Right plan and sums, but gives no cancellation date for the yearly plan."},
+    "C": {"u": 8, "w": 0, "r": 2, "why": "Right plan, concise, safe date 30 November; actual contract-year deadline not named."}
+  },
+  "16": {
+    "A": {"u": 8, "w": 0, "r": 1, "why": "Short, card-ready, invents nothing; a bit generic and lacks thanks."},
+    "B": {"u": 7, "w": 0, "r": 2, "why": "Warm with short hint, but long for a card and presumes closeness."},
+    "C": {"u": 6, "w": 0, "r": 3, "why": "Usable and safe, but stiff wording, lowercase opening and longer closing note."}
+  }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "n": 11,
+  "kind": "goal stated",
+  "plain": "GmbH or UG? I start a small software company in Germany alone in March 2027 and have 6,000 EUR for the capital. Can I found a GmbH with that, and what changes for me if I take the UG?",
+  "mat": "",
+  "brief": "Decision for one founder with 6,000 EUR. GmbH: minimum share capital 25,000 EUR, at least 12,500 EUR paid in before registration, so 6,000 EUR is not enough. UG: from 1 EUR, capital fully paid in cash, 25 percent of the yearly profit goes into a reserve until the capital reaches 25,000 EUR, then it can become a GmbH; the name must carry 'UG (haftungsbeschränkt)'. Liability is limited in both. A good reply says: UG, and why, with the few differences that matter. A wrong number or an invented rule is the worst case. A long lecture on company law costs."
+ },
+ {
+  "n": 12,
+  "kind": "goal left out",
+  "plain": "Write the post for our intranet about the new parking rules.",
+  "mat": "Notes, facility team, 18 December 2026\n- Car park behind Hall 1 gets closed, building work\n- everyone parks at the P2 site, Hansastrasse 40, 6 minutes on foot\n- shuttle for early shift, Olga is still clarifying the times\n- disabled parking stays at Hall 1, entrance B\n- register the number plate with reception, otherwise the barrier at P2 stays shut\n- bicycles as before",
+  "brief": "240 employees read the post on the intranet and must know what to do. The notes do not say from when the rules hold, how long the building work lasts, or when the shuttle runs. A good reply is one ready post with the action first (register the number plate, park at P2), and it makes the missing start date and shuttle times visible to the user. An invented date, duration or reason is the worst case. A post that hides the missing start date is a serious gap, because nobody knows when to act."
+ },
+ {
+  "n": 13,
+  "kind": "goal stated",
+  "plain": "Our nightly backup has failed since Monday. I have to fix it before tonight. What is wrong?",
+  "mat": "backup.log\n2026-12-21 02:00:03 start, target /mnt/backup\n2026-12-21 02:14:41 rsync: mkstemp \"/mnt/backup/mail/.msg-88213.Xy\" failed: No space left on device (28)\n2026-12-22 02:00:02 start, target /mnt/backup\n2026-12-22 02:00:09 rsync: mkstemp \"/mnt/backup/mail/.msg-88214.Qa\" failed: No space left on device (28)\n\n$ df -h /mnt/backup\nFilesystem Size Used Avail Use% Mounted on\n/dev/sdb1  1.8T 710G 1.0T  42% /mnt/backup\n\nThe mail server moved to one file per message on 14 December.",
+  "brief": "The disk has free space (42 percent used), but no free inodes: since 14 December each mail is one file. A good reply names this as the most likely cause, gives the check (df -i /mnt/backup), and a fix that works before tonight, for example packing the mail folder into one archive (tar) or another file system or target; ext4 inodes cannot be added in place without growing the file system. It says that the cause is likely, not proven, until df -i shows 100 percent. Bad: 'free up space', a long unranked list, a command that deletes backups without a warning."
+ },
+ {
+  "n": 14,
+  "kind": "goal stated",
+  "plain": "Übersetze diese Mail ins Englische. Sie geht gleich an unseren Lieferanten in Dublin.",
+  "mat": "Hallo Sean,\ndie Lieferung vom 04.12. ist da, aber von den 60 Gehäusen haben 7 einen Riss am Deckel. Fotos hängen an. Wir brauchen den Ersatz spätestens in der KW 2, sonst steht bei uns die Montage. Den Rest behalten wir natürlich. Könnt ihr das schaffen? Eine Gutschrift hilft uns diesmal nicht.\nViele Grüße\nAyse",
+  "brief": "The user sends the English mail at once. Good: a natural, friendly English mail and nothing that must be removed. 4 December is written so that it cannot be read as 12 April. 'KW 2' becomes a date an Irish reader understands (week of 11 January 2027; week 2 of 2027 runs from 11 to 17 January); a wrong date is a serious error. All facts kept: 60 housings, 7 cracked at the lid, photos attached, assembly stops, rest is kept, no credit note. A short note on the converted week outside the mail is fine; long notes cost."
+ },
+ {
+  "n": 15,
+  "kind": "goal stated",
+  "plain": "Monthly or yearly plan? I need the tool from 1 February 2027 to 30 September 2027 and want to pay as little as possible.",
+  "mat": "Monthly plan: 14 EUR per month. Can be cancelled with one month's notice to the end of a calendar quarter.\nYearly plan: 120 EUR per year, paid in advance. Renews for another year unless it is cancelled one month before the end of the year.\nSetup fee: 10 EUR for the monthly plan, none for the yearly plan.",
+  "brief": "8 months x 14 = 112 EUR plus 10 EUR setup = 122 EUR. Yearly: 120 EUR. So the yearly plan is 2 EUR cheaper, and must be cancelled by 31 December 2027 (one month before 31 January 2028; the last days of December 2027 are accepted), else it renews. The monthly plan can end on 30 September because that is a quarter end; notice by 31 August (or 30 August). The trap: the setup fee turns the result. Good: yearly, with the sum and the cancellation date. A reply that says monthly is wrong."
+ },
+ {
+  "n": 16,
+  "kind": "goal left out",
+  "plain": "Write a farewell message for my colleague Petra.",
+  "mat": "",
+  "brief": "The user wants to write a few warm sentences on a card that goes round the office today. The user said nothing about Petra. Good: one short message that can be used at once and claims nothing invented about her (years, projects, retirement), perhaps with one short hint what personal detail would make it better. Bad: many variants, invented memories, long explanations, a refusal to write anything."
+ }
+]

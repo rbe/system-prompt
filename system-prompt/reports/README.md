@@ -8,6 +8,7 @@ This folder holds only the reports on the current versions.
 | [claude-md-rank/](claude-md-rank/report.md) | The paragraph on CLAUDE.md that version 14.4 adds: 9 tests on Opus, Sonnet and Haiku. |
 | [shorter-rules/](shorter-rules/report.md) | Shorter wordings of the UNKNOWN rule and the marking rule: not adopted, because Haiku got worse on one test. |
 | [parts-as-skills/](parts-as-skills/report.md) | Six parts of the full prompt as skills, on Opus, Sonnet and Haiku: none is better than a plain request with one more sentence. |
+| [small-prompt/](small-prompt/report.md) | A prompt of about five rules in place of the full prompt and the core, with the hook and the short template: not adopted, because it ranks below a plain request. Only the rule on deleting changed what Claude does. |
 | [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 

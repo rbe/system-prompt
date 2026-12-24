@@ -23,6 +23,7 @@ The numbers stand only in the reports.
 | Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->No<!-- /gen --> |
+| Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
 
 ### Rules for tests
 

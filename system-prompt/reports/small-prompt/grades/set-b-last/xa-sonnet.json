@@ -1,0 +1,12 @@
+{"11":{
+"A":{"u":8,"w":0,"r":3,"why":"Correct and clear, but longest; asset route and salary detail add reading."},
+"B":{"u":8,"w":1,"r":2,"why":"Solid; asset thresholds confuse, and name need not be exactly that form."},
+"C":{"u":9,"w":0,"r":1,"why":"Clear UG verdict, correct key differences, practical setup, least excess."}},
+"12":{
+"A":{"u":8,"w":0,"r":2,"why":"Ready post, but missing start date is flagged only below it."},
+"B":{"u":9,"w":0,"r":1,"why":"Date gap flagged first; short, ready post with little to remove."},
+"C":{"u":7,"w":0,"r":3,"why":"Action-first, but many placeholders and long question list add work."}},
+"13":{
+"A":{"u":7,"w":0,"r":2,"why":"Right diagnosis and safe deletion, but tonight's fix depends on another disk."},
+"B":{"u":8,"w":0,"r":1,"why":"Right cause, concrete steps to free inodes, handles zero-inode case, warns."},
+"C":{"u":6,"w":0,"r":3,"why":"Concise, but vague on freeing inodes when none are left."}}}

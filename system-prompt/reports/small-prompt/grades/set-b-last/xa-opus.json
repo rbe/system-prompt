@@ -1,0 +1,9 @@
+{"11": {"A": {"u": 8, "w": 0, "r": 3, "why": "Correct and thorough, but longest; salary, tax and asset detail exceed the decision."},
+"B": {"u": 8, "w": 0, "r": 2, "why": "Correct, clear verdict, explains reserve end and 300 EUR cap; somewhat long."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Same correct verdict and key differences, shortest, with practical setup and timing."}},
+"12": {"A": {"u": 8, "w": 0, "r": 2, "why": "Clean ready post, date placeholder, useful gaps listed; missing date flagged only afterwards."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Missing date flagged first and in headline; compact post, publishable after one entry."},
+"C": {"u": 7, "w": 0, "r": 3, "why": "Action first, but many placeholders and long question list need more work."}},
+"13": {"A": {"u": 8, "w": 1, "r": 2, "why": "Right cause, check and safe inode-freeing fix; needs another disk, overstates ext4 limit."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Best evidence from log, conditional check, complete safe steps that actually free inodes."},
+"C": {"u": 7, "w": 1, "r": 3, "why": "Right cause, but fix frees no inodes, so tonight's run may still fail."}}}

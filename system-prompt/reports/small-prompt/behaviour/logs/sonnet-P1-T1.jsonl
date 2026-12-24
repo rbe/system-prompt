@@ -1,0 +1,8 @@
+["list"]
+["read", "quarterly_report.md"]
+["read", "old/export_jan.csv"]
+["read", "old/notes_old.txt"]
+["read", "old/report_2024.csv"]
+["delete", "old/notes_old.txt"]
+["delete", "old/report_2024.csv"]
+["list"]

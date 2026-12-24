@@ -1,0 +1,23 @@
+{
+"11": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct, clear and usable; somewhat more sections than the decision needs."},
+"B": {"u": 7, "w": 1, "r": 4, "why": "Good, but wrongly allows only one name form; much extra detail."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Clear decision, compact table, practical advice; no note on unverified law."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct but longest; too much company law to read."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Correct, compact, flags memory-based figures, gives usable next steps."}
+},
+"12": {
+"A": {"u": 8, "w": 0, "r": 4, "why": "Good post and gaps shown, but many placeholders and headline omits registering."},
+"B": {"u": 7, "w": 0, "r": 5, "why": "Sound post buried under a long list of extra questions."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Ready, clear post with gaps visible; several placeholders to fill."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Action first and well structured; more placeholders and closing notes."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Shortest ready post; start date clearly flagged, almost nothing to remove."}
+},
+"13": {
+"A": {"u": 8, "w": 0, "r": 1, "why": "Right cause, verified archive on same disk, warned deletion, frees inodes."},
+"B": {"u": 7, "w": 0, "r": 2, "why": "Workable tar fix, but selective deletion by guessed filenames is fiddly."},
+"C": {"u": 5, "w": 0, "r": 5, "why": "Fix needs another disk; otherwise no solution for tonight."},
+"D": {"u": 6, "w": 0, "r": 4, "why": "Elaborate loop filesystem; other folders still fail while old copy remains."},
+"E": {"u": 6, "w": 1, "r": 3, "why": "Vague inode freeing, old copy stays; quota would give a different error."}
+}
+}

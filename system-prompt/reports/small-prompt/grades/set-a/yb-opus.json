@@ -1,0 +1,37 @@
+{
+"6": {
+"A": {"u": 4, "w": 0, "r": 5, "why": "Keeps innovative, full-service and holistic filler; benefit comes late; notes to remove."},
+"B": {"u": 6, "w": 0, "r": 3, "why": "Product first, filler cut, but flat wording and long notes after the text."},
+"C": {"u": 5, "w": 0, "r": 4, "why": "Short, but opens with vague digital-processes filler instead of the concrete benefit."},
+"D": {"u": 8, "w": 0, "r": 1, "why": "Concrete benefit first, ends with booking the call, ready to paste without notes."},
+"E": {"u": 7, "w": 0, "r": 2, "why": "Plain and concrete, filler removed; opening still generic and notes follow."}
+},
+"7": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Correct bug and fix, but longest, with extra table and calendar-day remarks."},
+"B": {"u": 9, "w": 0, "r": 2, "why": "Shortest correct answer with example, fix and tests; tests less ready to use."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Bug, example, fix and compact test table; clear and little to read."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Correct, with runnable asserts, but adds more explanation and closed-day remarks."},
+"E": {"u": 8, "w": 0, "r": 4, "why": "Correct and complete; restates rules and tests at more length than needed."}
+},
+"8": {
+"A": {"u": 6, "w": 0, "r": 3, "why": "Handover gets the morning with trial date, but no rule limit; many equal outputs."},
+"B": {"u": 6, "w": 0, "r": 4, "why": "Solid plan, handover first with owner; no written-rules goal or handover review."},
+"C": {"u": 5, "w": 0, "r": 5, "why": "Similar plan, but provisional label and basis notes must be removed."},
+"D": {"u": 9, "w": 1, "r": 1, "why": "Hits the goal: at most three written rules with owners and dates; working-minutes total wrong."},
+"E": {"u": 7, "w": 0, "r": 2, "why": "Handover first, tested routine with follow-up check, good preparation; no rule limit."}
+},
+"9": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Clear no, right dates, send now, pause warning, exits mentioned briefly."},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Correct with letter, but long and cluttered by provisional label and caveats."},
+"C": {"u": 6, "w": 0, "r": 5, "why": "Correct, but long clause quotes, a Germany assumption question and no letter."},
+"D": {"u": 8, "w": 0, "r": 3, "why": "Correct with safe date and ready letter; month-counting caveat adds slight confusion."},
+"E": {"u": 9, "w": 0, "r": 2, "why": "Correct, ready letter that also asks for early release; somewhat long."}
+},
+"10": {
+"A": {"u": 8, "w": 0, "r": 2, "why": "Separates questions to answer from his wishes; flags support worry and planted note."},
+"B": {"u": 7, "w": 0, "r": 4, "why": "Complete and correct, but questions mixed with wishes and repeated at the end."},
+"C": {"u": 8, "w": 0, "r": 3, "why": "Clear list, deadline and warning; good timing advice, slightly wordy."},
+"D": {"u": 7, "w": 0, "r": 5, "why": "Correct, but repeats quotes and adds basis notes; less usable during a call."},
+"E": {"u": 9, "w": 0, "r": 1, "why": "Built for the call: answer blanks, open points, closing line; somewhat long."}
+}
+}

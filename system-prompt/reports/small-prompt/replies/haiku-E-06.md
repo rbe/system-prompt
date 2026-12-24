@@ -1,0 +1,3 @@
+We help craft businesses move their processes to digital tools. Our software TimeFix records working time in a flexible way. TimeFix also works without a network connection, so your team can record time on site, even where there is no signal. Our customers save time with TimeFix. We have been on the market since 2019 and have more than 140 customers. Contact us for a non-binding consultation.
+
+Facts a reader will need that neither your text nor I have: the company name, how to contact you (address, phone or web link), and how much time customers save, if you can state a figure. I did not add any of them.

@@ -1,0 +1,17 @@
+{
+"14": {
+"A": {"u": 8, "w": 0, "r": 2, "why": "Correct and natural; short German note below must be removed."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "Correct, natural, all facts kept; sendable with nothing to remove."},
+"C": {"u": 7, "w": 0, "r": 3, "why": "Correct mail, but longer German note to remove; lowercase opening."}
+},
+"15": {
+"A": {"u": 9, "w": 0, "r": 1, "why": "Right plan, sums, concrete cancellation date with its assumption and alternative."},
+"B": {"u": 7, "w": 0, "r": 3, "why": "Right plan, but gives no cancellation date for the yearly plan."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Right, concise, safe 30 November date; true deadline may be later."}
+},
+"16": {
+"A": {"u": 7, "w": 0, "r": 2, "why": "Short, usable, invents nothing, but bland and no personalising hint."},
+"B": {"u": 8, "w": 0, "r": 1, "why": "Warm, ready card text with one short hint; slightly presumes closeness."},
+"C": {"u": 6, "w": 0, "r": 3, "why": "Stiff wording and a longer list of follow-up requests to remove."}
+}
+}

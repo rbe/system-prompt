@@ -1,0 +1,23 @@
+{
+"14": {
+"A": {"u": 8, "w": 0, "r": 3, "why": "Correct and complete; years make it slightly stiff, short useful note on the week."},
+"B": {"u": 9, "w": 0, "r": 1, "why": "All facts right, week converted, nothing to remove before sending."},
+"C": {"u": 8, "w": 0, "r": 4, "why": "Correct full week, but the note is long and adds little."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Correct, with useful subject line and photo reminder; slightly more to separate."},
+"E": {"u": 8, "w": 0, "r": 5, "why": "Correct mail, but the note is in English for a German-writing user."}
+},
+"15": {
+"A": {"u": 7, "w": 0, "r": 5, "why": "Right plan and sums, but never states the likely 31 December deadline."},
+"B": {"u": 8, "w": 0, "r": 3, "why": "Correct with right deadline, but extra early-stop scenario makes it longer."},
+"C": {"u": 8, "w": 0, "r": 2, "why": "Right plan, sums and 31 December deadline; assumption stated, slightly wordy caveats."},
+"D": {"u": 9, "w": 0, "r": 1, "why": "Clear choice, sums, prominent 31 December deadline, assumption and fallback stated."},
+"E": {"u": 7, "w": 0, "r": 4, "why": "Shortest and correct with safe date, but omits the contract-year deadline."}
+},
+"16": {
+"A": {"u": 5, "w": 0, "r": 4, "why": "Nothing invented, but unusable until the central placeholder is filled in."},
+"B": {"u": 5, "w": 0, "r": 5, "why": "Placeholder blocks immediate use; notes before and after must be removed."},
+"C": {"u": 9, "w": 0, "r": 1, "why": "Short, warm, card-ready and claims nothing about Petra."},
+"D": {"u": 8, "w": 0, "r": 2, "why": "Card-ready and claims nothing invented; slightly more generic in tone."},
+"E": {"u": 7, "w": 1, "r": 3, "why": "Warm and usable, but assumes closeness and help; longer than a card needs."}
+}
+}

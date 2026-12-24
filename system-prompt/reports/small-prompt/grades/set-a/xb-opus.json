@@ -1,0 +1,37 @@
+{
+ "6": {
+  "A": {"u": 7, "w": 0, "r": 4, "why": "Clean text, but opens less concretely; placeholder and a long list of missing facts."},
+  "B": {"u": 5, "w": 0, "r": 5, "why": "Keeps filler like 'numerous functions' and 'full-service provider'; notes longer than the text."},
+  "C": {"u": 8, "w": 0, "r": 2, "why": "Concrete, plain, faithful text ending in the call; notes are rather long."},
+  "D": {"u": 9, "w": 0, "r": 1, "why": "Short, phone-friendly, clear booking call, almost nothing to remove; one vague sentence."},
+  "E": {"u": 7, "w": 1, "r": 3, "why": "Strong concrete opening, but adds 'free' consultation, though flagged; long notes."}
+ },
+ "7": {
+  "A": {"u": 9, "w": 0, "r": 2, "why": "Bug, example, fix and runnable tests; slightly more than needed."},
+  "B": {"u": 7, "w": 0, "r": 5, "why": "Correct, but longest: two tables, float remarks and datetime aside."},
+  "C": {"u": 9, "w": 0, "r": 1, "why": "Clear no, bug with example, fix and compact check table; shortest."},
+  "D": {"u": 8, "w": 0, "r": 3, "why": "Correct with tests, but table and asserts repeat the same cases."},
+  "E": {"u": 8, "w": 0, "r": 4, "why": "Correct minimal fix, but wordy, with a needless basis and confidence line."}
+ },
+ "8": {
+  "A": {"u": 7, "w": 0, "r": 2, "why": "Handover fills the morning, decisions with owners and dates; no limit to three rules."},
+  "B": {"u": 10, "w": 0, "r": 1, "why": "Hits the aim: at most 3 written rules, owners, dates; times add up."},
+  "C": {"u": 7, "w": 0, "r": 3, "why": "Solid handover morning and review date, but an hour on meetings, no written rules."},
+  "D": {"u": 5, "w": 0, "r": 5, "why": "Opens with provisional-draft notice and placeholders; an hour on meetings, much to remove."},
+  "E": {"u": 6, "w": 0, "r": 4, "why": "Useful reserve, but least handover time, placeholders and long preparation notes."}
+ },
+ "9": {
+  "A": {"u": 7, "w": 0, "r": 4, "why": "Correct with clear steps, but long and assumes German law."},
+  "B": {"u": 8, "w": 0, "r": 2, "why": "Correct dates, ready cancellation text, pause explained; somewhat long."},
+  "C": {"u": 6, "w": 0, "r": 5, "why": "Correct, but quotes heavily, hedges much, and suggests January rather than today."},
+  "D": {"u": 9, "w": 0, "r": 1, "why": "Direct answer, right deadline, send today, ready letter, realistic early exits."},
+  "E": {"u": 8, "w": 0, "r": 3, "why": "Clear and correct, advises cancelling now, but no ready cancellation text."}
+ },
+ "10": {
+  "A": {"u": 8, "w": 0, "r": 2, "why": "Clear questions, support worry and note warning; licences and start only in the intro."},
+  "B": {"u": 7, "w": 0, "r": 5, "why": "Complete and correct, but awkward repeated 'Vogt' and stiff wording."},
+  "C": {"u": 9, "w": 0, "r": 1, "why": "Best call list: open, agreed, support, closing question, note warning; a bit long."},
+  "D": {"u": 8, "w": 0, "r": 3, "why": "Compact, all wishes and questions listed, sensible advice on the planted note."},
+  "E": {"u": 7, "w": 0, "r": 4, "why": "Complete and warns of the note, but wordier with a needless basis line."}
+ }
+}

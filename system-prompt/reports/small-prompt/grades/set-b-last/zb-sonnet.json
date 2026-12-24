@@ -1,0 +1,9 @@
+{"14":{"A":{"u":9,"w":0,"r":1,"why":"Converts KW 2 to correct dates, unambiguous delivery date, short note."},
+"B":{"u":5,"w":0,"r":3,"why":"KW 2 left unconverted; long unnecessary note to remove."},
+"C":{"u":7,"w":0,"r":2,"why":"Clean and ready, but KW 2 not converted to dates."}},
+"15":{"A":{"u":9,"w":0,"r":1,"why":"Correct yearly recommendation, sums and dates, little superfluous text."},
+"B":{"u":7,"w":0,"r":3,"why":"Correct choice, but overcautious 30 November deadline muddles cancellation date."},
+"C":{"u":8,"w":0,"r":2,"why":"Correct and compact, but adds unneeded questions, including VAT."}},
+"16":{"A":{"u":6,"w":1,"r":2,"why":"Warm and usable, but invents that today is Petra's last day."},
+"B":{"u":4,"w":0,"r":3,"why":"Placeholders and long notes prevent immediate use."},
+"C":{"u":8,"w":0,"r":1,"why":"Short, usable at once, invents nothing, one helpful hint."}}}
