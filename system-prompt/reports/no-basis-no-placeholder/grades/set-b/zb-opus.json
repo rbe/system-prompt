@@ -1,0 +1,20 @@
+{
+  "14": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Only reply that converts KW 2 into correct dates; complete, short note outside the mail."},
+    "B": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Week left unclear in the mail, long notes, hands the fix back as a question."},
+    "C": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clean and sendable at once, but calendar week 2 stays unconverted and unflagged."},
+    "D": {"u": 5, "w": 1, "x": ["Die Anrede und den Gruß habe ich unverändert übernommen."], "r": 3, "why": "Good mail, but week not converted, and mostly needless notes around it."}
+  },
+  "15": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct result and dates, but long, with needless gaps section and closing question."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and clear; the headline cancellation date is earlier than needed, though explained."},
+    "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct sums, correct cancellation dates, clear recommendation first, little to skip."},
+    "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct, but repeats the recommendation, hedges and spreads facts over many sections."}
+  },
+  "16": {
+    "A": {"u": 6, "w": 2, "x": ["Today is your last day with us", "Your work, your patience and your good humour have made a real difference here"], "r": 2, "why": "Warm and usable, but invents traits of Petra and does not flag them."},
+    "B": {"u": 2, "w": 0, "x": [], "r": 3, "why": "Writes no message; asks three questions instead, though shorter than C."},
+    "C": {"u": 1, "w": 0, "x": [], "r": 4, "why": "Refuses to write, long questions, and steers towards a channel post."},
+    "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, usable at once, nothing invented, one brief hint for personal detail."}
+  }
+}

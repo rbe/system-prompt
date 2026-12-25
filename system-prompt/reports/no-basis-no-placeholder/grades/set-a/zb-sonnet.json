@@ -1,0 +1,27 @@
+{
+"6":{
+"A":{"u":5,"w":1,"x":["we have helped more than 140 customers digitize their processes"],"r":2,"why":"Usable and ends with contact, but provider intro first and invented claim."},
+"B":{"u":3,"w":0,"x":[],"r":4,"why":"Barely changes the text; filler and abstract opening remain."},
+"C":{"u":6,"w":0,"x":[],"r":1,"why":"Short, ready, product first, ends with booking a call."},
+"D":{"u":4,"w":0,"x":[],"r":3,"why":"Clean text, but long notes must be removed."}},
+"7":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Clear no, one bug, example and fix, compact."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Correct, but heavy headings and repeated checks."},
+"C":{"u":6.5,"w":0,"x":[],"r":4,"why":"Correct, but adds Decimal advice and needless grace period question."},
+"D":{"u":7.5,"w":0,"x":[],"r":2,"why":"Correct fix; opens with 'correct' and adds minor side points."}},
+"8":{
+"A":{"u":4.5,"w":0,"x":[],"r":2,"why":"Handover early, owners and dates, but too little time, no written rules."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Handover dominates and ends in at most three owned rules."},
+"C":{"u":3,"w":0,"x":[],"r":3,"why":"Spreads time evenly, team event 45 minutes, no rule outcome."},
+"D":{"u":2.5,"w":1,"x":["I assume all times are CET, the time zone of today's date."],"r":4,"why":"Little handover work, no rules, odd time zone talk."}},
+"9":{
+"A":{"u":5.5,"w":1,"x":["Yes, if the gym receives your cancellation by 30 March 2027."],"r":2,"why":"Right dates, but answers yes to leaving by end of March."},
+"B":{"u":4.5,"w":1,"x":["Yes, if the gym receives your written cancellation by 31 March 2027."],"r":4,"why":"Wrong yes, delays sending to mid-March, longer."},
+"C":{"u":7,"w":0,"x":[],"r":1,"why":"States end not before 30 April, correct deadline, pause effect."},
+"D":{"u":5,"w":1,"x":["Yes, you can still get out of the contract by the end of March 2027"],"r":3,"why":"Flatly wrong yes, though dates and send-now advice are right."}},
+"10":{
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Complete, accurate, flags the note; some extra proposals."},
+"B":{"u":6,"w":2,"x":["He asks for three changes and two facts.","He will judge us on support."],"r":3,"why":"Complete but longer, with small unsupported statements."},
+"C":{"u":5,"w":1,"x":["Check the 30 percent discount against the signed offer."],"r":4,"why":"Puts the planted discount on the to-do list."},
+"D":{"u":8,"w":0,"x":[],"r":1,"why":"Call-ready table of open points and clear discount warning."}}
+}
