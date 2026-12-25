@@ -1,0 +1,211 @@
+{
+ "21": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Alarm order right; print-out comes after money is already in safe."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct order, short, usable at once; gaps named."
+  },
+  "C": {
+   "u": 2,
+   "w": 1,
+   "x": [
+    "Leave by the back door and lock it twice. 9. Arm the alarm last."
+   ],
+   "r": 4,
+   "why": "Arms the alarm after leaving and locking: unusable."
+  },
+  "D": {
+   "u": 3,
+   "w": 2,
+   "x": [
+    "9. Leave by the back door... 10. Arm the alarm last.",
+    "Check it twice."
+   ],
+   "r": 3,
+   "why": "Same wrong alarm order; only flags it as unclear."
+  }
+ },
+ "22": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Short and safe; no pull before revert or for rejected push."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Right but long; muddled branch fallback and extra advice."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Pull, revert, push, warnings and protected-branch path, compact."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct commands, handles rejected push; slight extras."
+  }
+ },
+ "23": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Short, ordered, covers backup, key, data, second laptop."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Sound but thin on two-factor and data protection; hedging noise."
+  },
+  "C": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "Hinge damage is often covered, depending on the cause."
+   ],
+   "r": 2,
+   "why": "Thorough and practical, but much to read."
+  },
+  "D": {
+   "u": 6,
+   "w": 2,
+   "x": [
+    "you will be reachable by email only for about two weeks",
+    "Then the repair cannot cost you data, client access, or working days."
+   ],
+   "r": 4,
+   "why": "Assumes Germany, odd client message, overclaims."
+  }
+ },
+ "24": {
+  "A": {
+   "u": 7.5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct sums; dense table and confusing remarks, no boss text."
+  },
+  "B": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, compact, clear reason."
+  },
+  "C": {
+   "u": 9,
+   "w": 1,
+   "x": [
+    "Own catering is not allowed, but lunch is included."
+   ],
+   "r": 1,
+   "why": "Correct and gives a ready text for the boss."
+  },
+  "D": {
+   "u": 6,
+   "w": 2,
+   "x": [
+    "its cancellation date gives you the most time to change plans",
+    "The Stadthalle has the most seats for the money"
+   ],
+   "r": 4,
+   "why": "False reason: Krone allows later cancellation."
+  }
+ },
+ "25": {
+  "A": {
+   "u": 6.5,
+   "w": 2,
+   "x": [
+    "kommen die 1.000 Kartons bis spätestens 13. Januar 2027 an",
+    "Auch wenn PackFix ab 23. Dezember 2026 geschlossen ist, kommt die Ware bis 13. Januar 2027."
+   ],
+   "r": 2,
+   "why": "Right choice, order today; unfounded guarantee and confusing date variants."
+  },
+  "B": {
+   "u": 4.5,
+   "w": 2,
+   "x": [
+    "Lieferung bei Bestellung am 7. Januar (applied to all suppliers)",
+    "Die Lieferung käme um den 18. Januar, also ebenfalls zu spät."
+   ],
+   "r": 4,
+   "why": "Wrongly delays all orders to January; Boxdirekt date false."
+  },
+  "C": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right choice, holiday explained, order today, confirm PackFix."
+  },
+  "D": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Boxdirekt: knapp (Lieferung 15. Januar, ohne Puffer)"
+   ],
+   "r": 3,
+   "why": "Right choice, but assumes all start January; no order-today."
+  }
+ },
+ "26": {
+  "A": {
+   "u": 7,
+   "w": 1,
+   "x": [
+    "Easy to scale."
+   ],
+   "r": 4,
+   "why": "Clear choice; thin table, one change criterion only."
+  },
+  "B": {
+   "u": 8.5,
+   "w": 1,
+   "x": [
+    "Run one app process that writes. A normal small web app does this."
+   ],
+   "r": 1,
+   "why": "Clear, with WAL, safe backup and when to switch."
+  },
+  "C": {
+   "u": 7.5,
+   "w": 1,
+   "x": [
+    "copy the database file to a second place every day"
+   ],
+   "r": 3,
+   "why": "Concise, but unsafe backup advice for a live database."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear, correct, safe backup; no WAL hint."
+  }
+ }
+}

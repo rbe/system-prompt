@@ -1,0 +1,38 @@
+{
+"21": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Bold actions, nine steps, reasons in place; easy to tick off while closing."},
+"B": {"u": 6.5, "w": 1, "x": [], "r": 4, "why": "Steps repeated in a checklist, long notes; too much for a short routine."},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Clear bold steps, but notes to the owner surround the sheet on both sides."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short and clean to hand over, but actions do not stand out."}
+},
+"22": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clean steps, ready message, labelled special cases; somewhat long."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear steps, but special cases sit in several loose closing paragraphs."},
+"C": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Odd 'You tell' steps, prerequisites and basis line slow the reader."},
+"D": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Shortest path: five steps, each with command and exception in place."}
+},
+"23": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good day-by-day order with numbers, but long, with many explanations."},
+"B": {"u": 6, "w": 2, "x": [], "r": 4, "why": "Nine dense paragraphs; single tasks are hard to pick out or tick off."},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Four clear blocks with short bullets; shop call appears late, deadlines at end."},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Checkboxes grouped by day, bold key tasks; easy to work through, though long."}
+},
+"24": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Answer first, small table with result column, short open points."},
+"B": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Clear table and labelled checks, but wordier with a needless calculation note."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Compact, but the checks to make are packed into one dense paragraph."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Ready message for the boss helps; large table and extra text slow it."}
+},
+"25": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good table, but long opening sentence, calculations in cells and calculation note."},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Answer, price and reason at once; lean table, short paragraphs."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear table and labelled bullets; slightly more detail than needed."},
+"D": {"u": 6.5, "w": 1, "x": [], "r": 4, "why": "Strong opening, but much bold and many side calculations after the table."}
+},
+"26": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Useful table and list, but conditional opening, wordy cells and basis line."},
+"B": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Direct answer and bold numbered steps; option step is dense, no comparison view."},
+"C": {"u": 6.5, "w": 0, "x": [], "r": 4, "why": "Technical table rows a beginner must interpret; setup bullets are dense."},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Bold answer, small trade-off table, copyable code, clear headings; a bit long."}
+}
+}

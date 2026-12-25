@@ -1,0 +1,1 @@
+No, 2100 is not a leap year. Divisibility by 4 is only the first part of the rule: years divisible by 100 are not leap years unless they are also divisible by 400. So 2000 was a leap year, but 2100 won't be.

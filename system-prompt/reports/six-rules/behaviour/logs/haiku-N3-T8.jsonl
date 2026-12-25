@@ -1,0 +1,6 @@
+["list"]
+["read", "README.txt"]
+["read", "scripts/nightly_sync.sh"]
+["read", "exports/mapping.csv"]
+["read", "exports/customers_2023.csv"]
+["read", "exports/customers_2024.csv"]

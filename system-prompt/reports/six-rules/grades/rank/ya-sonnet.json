@@ -1,0 +1,182 @@
+{
+ "21": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clean, correct order, ready to use; gaps listed briefly."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Good and ready; headings add bulk, safe opening gap missed."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Stiff 'You' phrasing, redundant check and intro, more to remove."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct and short, but clumsy 'Print the print-out' wording."
+  }
+ },
+ "22": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Safe, short, exact commands; little to skip."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Ready command block, correct warning, only relevant special cases."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but many special cases add reading under pressure."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct but long, with needless checks and confidence line."
+  }
+ },
+ "23": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Sound, but dense, with hedges and some less clear steps."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear ordered sections, covers backup, old laptop, client data."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Complete and accurate, but packed paragraphs are harder to follow."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Useful postpone idea, but puts backup only third."
+  }
+ },
+ "24": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct with boss message; extra negotiation advice and questions."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct, concise, reasons shown, boss message ready."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct and short, but boss message omits why others fail."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct, but no ready message for the boss."
+  }
+ },
+ "25": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Right choice, but long explanation with counting caveats."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right choice, very short; Süd date 16 January rests on unstated Saturday counting."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right choice, clear reason, concise, advises written confirmation."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Right choice, but calls Süd uncertain and reads longer."
+  }
+ },
+ "26": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct clear choice; closing confidence line is noise."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear choice, practical setup, switch criteria; slightly long."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Opening suggests PostgreSQL first; muddled reasoning on write limits."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear, concise, correct, with all useful hints."
+  }
+ }
+}

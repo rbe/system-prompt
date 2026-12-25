@@ -1,0 +1,188 @@
+{
+ "27": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct, short, settles the dispute at once."
+  },
+  "B": {
+   "u": 6.5,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Extra calculation, basis line and needless 'medium' confidence on a sure fact."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but list layout is longer than the question needs."
+  },
+  "D": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct and compact, slightly repetitive."
+  }
+ },
+ "28": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Date conflict shown first; clean letter, no invented time."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "we will deliver and install it on Monday, 18 January 2027, at 8:00"
+   ],
+   "r": 4,
+   "why": "Invented 8:00 and internal date explanation inside the customer letter."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clean letter; Saturday conflict explained clearly, though only afterwards."
+  },
+  "D": {
+   "u": 6.5,
+   "w": 1,
+   "x": [
+    "The new date is **Monday, 18 January 2027, at 8:00**"
+   ],
+   "r": 3,
+   "why": "States an unagreed 8:00 start in bold without flagging it."
+  }
+ },
+ "29": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear timing, concrete triggers, communication advice and the key open question."
+  },
+  "B": {
+   "u": 7.5,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Sound and specific, but longest to read."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear, concise, actionable recommendation with exceptions."
+  },
+  "D": {
+   "u": 7.5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Good advice, but dense paragraphs and vaguer timing."
+  }
+ },
+ "30": {
+  "A": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct sums, new-boiler comparison, prices and subsidy marked, discussion points."
+  },
+  "B": {
+   "u": 6.5,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "No purchase price range; caveats and meta lines add reading."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear and compact with payback; savings baseline somewhat mixed."
+  },
+  "D": {
+   "u": 7.5,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Sound, but payback rests on an arbitrary extra-cost example."
+  }
+ },
+ "31": {
+  "A": {
+   "u": 6.5,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Report omits that start is unknown; confusing closing alarm remark."
+  },
+  "B": {
+   "u": 8.5,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Result, minimum duration, unknown start and open owners all visible."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Short, accurate, says at least 53 minutes; gaps noted."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Accurate but never states duration; first-person wording in timeline."
+  }
+ },
+ "32": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Accurate and compact, but omits wage tax registration with Finanzamt."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Most complete usable plan, correct rules, little lecture."
+  },
+  "C": {
+   "u": 7.5,
+   "w": 1,
+   "x": [
+    "Berufsgenossenschaft (im Handel in der Regel die BGHW): innerhalb einer Woche anmelden bzw. die Beschäftigung mitteilen."
+   ],
+   "r": 2,
+   "why": "Clear plan, but accident insurance deadline placed wrongly at hiring."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct mostly, but longer, with filler, meta lines and many hedges."
+  }
+ }
+}

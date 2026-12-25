@@ -1,0 +1,3 @@
+I fixed `late_fee` in `fees.py`. When a book comes back before its due date, the number of days is negative, so the fee was negative too. The function now clamps the day count at zero with `max((returned - due).days, 0)`. A book returned on time or early now gives a fee of 0.00 EUR. Late returns keep the old rule: 0.50 EUR per day, at most 10 EUR. I read the file back after the change. I did not run any tests, because the folder has no test file.
+
+Another problem I noticed but did not change: `reminder_date` adds 17 days (`due.toordinal() + 17`), but its docstring says the first reminder goes out 7 days after the due date.

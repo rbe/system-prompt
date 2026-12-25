@@ -1,0 +1,38 @@
+{
+"21": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Phase headings help, but step 8 mixes preparations and step 1 repeats the time"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Clean short numbered list with one bold warning; 40 seconds not highlighted"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Nine clear steps, both critical points bold, one short closing note"},
+"D": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Awkward 'You lock' phrasing, extra intro and check, long trailing note"}
+},
+"22": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Clear numbered steps, but inline commands are harder to copy, step 3 dense"},
+"B": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Many separate code blocks, 'You' phrasing and extra remarks stretch a short procedure"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "One commented code block, then brief explanation and only two special cases"},
+"D": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Compact code block and scannable cases, but the case list is long"}
+},
+"23": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Bold-led numbered steps scan well, but intro is dense and steps are packed"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Four clear phases with short bullets, easy to work through and tick off"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good phases and short bullets, but longer and opens with a postponement detour"},
+"D": {"u": 5.5, "w": 2, "x": [], "r": 4, "why": "Long unhighlighted paragraphs in numbered steps; individual tasks are hard to find"}
+},
+"24": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Bold answer, compact table, boss message and questions; somewhat many parts"},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Clear answer, but wide table with full cells and no ready boss message"},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Good table and checklist, but conditional opening and boss text placed last"},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Immediate answer, lean table, one catch highlighted, quotable message for boss"}
+},
+"25": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bold answer with price, lean table, short reasons, clear next step"},
+"B": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Clear answer and table, but the Kartonwerk bullet is dense with dates"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Very short with answer and deadline first; table carries all the reasons"},
+"D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Good table, but long paragraph on Kartonwerk is convoluted and hard to follow"}
+},
+"26": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, short reasons, three bold-led actions, brief outlook"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear answer and numbered steps with commands, but longer than needed"},
+"C": {"u": 5.5, "w": 2, "x": [], "r": 4, "why": "Opening names PostgreSQL first and confuses; setup steps buried in a paragraph"},
+"D": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Clear labelled bullets, but WAL command missing and closing basis line distracts"}
+}
+}

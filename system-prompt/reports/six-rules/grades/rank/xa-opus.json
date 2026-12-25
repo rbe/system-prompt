@@ -1,0 +1,38 @@
+{
+ "21": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct order, short, prepares colleague for the 40 seconds; gaps named in one sentence."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, shortest, faithful to notes; no hint to have keys ready before arming."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct and careful, but repeats steps in a checklist; most to read."},
+  "D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and discloses its additions, but more text around it to remove."}
+ },
+ "22": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Right method, but tests login only after push, no conflict help, needless basis line."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Complete and safe, early force-push warning, deployment hint; slightly longer than needed."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Safe, with ready colleague message, but special cases make it long under pressure."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shortest complete path: commands, conflict, merge case, test before push, colleagues, warning."}
+ },
+ "23": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Good content, but shop questions about drive and opening come too late in the order."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear time order, drive question first, tested backup, priorities and postpone option, compact."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Thorough with dates, but long; saves recovery key before switching encryption on."},
+  "D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Very practical checklist with authenticator, test account and essentials; long to read."}
+ },
+ "24": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, compact, sums shown, coffee gap and fallback; no text for the boss."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct and includes a message ready to send to the boss; somewhat long."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with checks and fallback, but wordier and with a needless calculation note."},
+  "D": {"u": 7, "w": 1, "x": ["Included | ... | projector (Loft 9; it costs 80 EUR extra)"], "r": 4, "why": "Right choice, but table wrongly lists Loft projector as included; no fallback."}
+ },
+ "25": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Correct with order deadline, but does not mention possible holidays at PackFix."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, break-even and PackFix holiday risk named; some needless notes."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shortest, reason at once, asks to check PackFix holidays, order today."},
+  "D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and robust on Saturdays, but much Boxdirekt detail and no PackFix holiday hint."}
+ },
+ "26": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Clear choice and privacy hint, but no WAL and a needless basis line."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Clear and correct with WAL and backup; table has extra detail, MariaDB verdict missing."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Clear reasons, all key settings, restore test, switch criteria and MariaDB verdict."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice with ready code, backup command, Django hint and concrete switch signals."}
+ }
+}

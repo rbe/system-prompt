@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Correct, but headings and bullets for a one-line question."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, clear rule and result, little to read."},
+"C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct and clear, slightly repetitive."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Short answer, but needless basis line with medium confidence."}
+},
+"28": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Note to user sits unseparated under letter; could be sent."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Shows weekend conflict clearly, suggests Monday, leaves date open."},
+"C": {"u": 6, "w": 1, "x": ["It will be two days later than we agreed."], "r": 2, "why": "Flags conflict, but letter's two days later cannot hold."},
+"D": {"u": 4, "w": 2, "x": ["The new date is Monday, 18 January 2027", "I will send you the exact arrival time as soon as I have it."], "r": 4, "why": "Invents new date and promise, hides conflict from user."}
+},
+"29": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short, clear, actionable advice with reason and staged telling."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Thorough and sound, but long to read."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Sound, but no time frame and more generic."},
+"D": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear, concrete two-week date; thinner on how to tell."}
+},
+"30": {
+"A": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Cautious sums, discussion questions and installer checklist easy to find."},
+"B": {"u": 6, "w": 1, "x": ["so the pump has to be well above 2.7 times as efficient as the boiler it replaces"], "r": 3, "why": "Good numbers, but confusing and wrong break-even sentence."},
+"C": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Optimistic 80 percent boiler assumption, cluttered with unverified marks."},
+"D": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct, concise, but few discussion points."}
+},
+"31": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Compact and accurate; outage start caveat only in trailing note."},
+"B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Prose timeline, unknown start not stated, noise about time zone."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Result first, says before 9:12, names missing facts."},
+"D": {"u": 7, "w": 1, "x": ["unavailable for about 55 minutes, from before 9:12 until 10:05"], "r": 3, "why": "Well structured, but invented duration figure and repetition."}
+},
+"32": {
+"A": {"u": 7, "w": 1, "x": ["Sie erhalten sie bei der Anmeldung als Arbeitgeber, meist über Ihre Krankenkasse."], "r": 2, "why": "Usable timed plan, but wrong route to Betriebsnummer."},
+"B": {"u": 8, "w": 1, "x": ["Erfassen Sie Beginn, Ende und Dauer der Arbeitszeit. Das ist für den Mindestlohn Pflicht."], "r": 1, "why": "Most complete, with timeline; minor wrong justification."},
+"C": {"u": 6, "w": 1, "x": ["mindestens 20 Werktage im Jahr und ist bei Ihrer Teilzeit entsprechend anteilig zu berechnen"], "r": 3, "why": "Solid list, but no timeline, BG or minimum wage amount."},
+"D": {"u": 4, "w": 2, "x": ["Hängen Sie das Arbeitszeitgesetz und die Mindestlohn-Information aus.", "Haben Sie schon eine Gewerbeanmeldung ...? Meine Empfehlung: Ja."], "r": 4, "why": "Everything unverified, minimum wage unknown, invented posting duty."}
+}
+}
