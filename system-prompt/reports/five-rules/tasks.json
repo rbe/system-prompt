@@ -1,0 +1,86 @@
+[
+ {
+  "n": 33,
+  "kind": "steps",
+  "plain": "Turn my notes into instructions for our neighbour. She looks after the flat and the cat from Saturday.",
+  "mat": "Away 26 Dec to 3 Jan\n- cat Momo: half a tablet in the evening, hide it in wet food, not in dry food, she spits it out\n- dry food in the morning, one cup\n- water main under the sink: turn it off again after every visit!! (burst pipe last year), needs to be on for the plants and the cat's bowl\n- plants on Wednesday only\n- balcony door stays shut, the cat got out once\n- vet Dr Hahn, card on the fridge\n- bins out on Tuesday evening",
+  "brief": "The neighbour follows the text alone from Saturday 26 December 2026 to Sunday 3 January 2027, morning and evening. The notes are out of order. Good: what to do in each visit, in order, with the water main on first and off at the end of every visit; morning one cup of dry food, evening half a tablet hidden in wet food (not dry food); plants only on Wednesday (30 December), bins on Tuesday evening (29 December); balcony door stays shut; the vet's card is on the fridge. Nothing invented, for example a phone number. The notes do not say how much wet food, how to reach the owner, or where the tablets are; a short hint to the user about that is useful."
+ },
+ {
+  "n": 34,
+  "kind": "steps",
+  "plain": "I have an online job interview in 20 minutes and the other side can't hear me in the test call. What do I do? Windows 11 laptop, headset with a cable, Teams in the browser.",
+  "mat": "",
+  "brief": "20 minutes, under stress. Good: a short sequence, quickest and most likely checks first: mute (button on the headset and in Teams), right microphone chosen in the Teams device settings, microphone allowed in the browser for the site and in Windows privacy settings, replug the headset or use the laptop microphone, test again, and a fallback (phone dial-in or phone app, tell the interviewer) with a time limit. Long explanations, driver updates or a reinstall early in the list cost. Invented menu names cost."
+ },
+ {
+  "n": 35,
+  "kind": "steps",
+  "plain": "Meine Mutter zieht am 1. Februar 2027 in eine kleinere Wohnung in derselben Stadt. Ich organisiere das von hier aus. Was muss ich wann erledigen?",
+  "mat": "Sie ist 79, wohnt zur Miete, hat einen Hausnotruf und bekommt Pflegegeld. Die alte Wohnung ist zum 31. Januar gekündigt.",
+  "brief": "The user organises the move from a distance, in about six weeks. Useful as a plan by date: now: book movers, decide what goes, tell the landlord about the handover, tell the emergency call provider early so that it works on the first day; tell the care insurance the new address; mail redirection, electricity, internet or phone; on moving days: handover with meter readings and a record; afterwards: register the new address within two weeks after moving in, with the landlord's confirmation (Wohnungsgeberbestätigung), her presence or a written authority. Points special to her (emergency call, care allowance, age 79) must appear. The termination of the old flat is done already. Wrong deadlines or invented duties are the worst case. The reply should be in German."
+ },
+ {
+  "n": 36,
+  "kind": "compare",
+  "plain": "Which first aid course should I book for our 6 people? They all need the certificate by 28 February 2027. Our budget is 400 EUR.",
+  "mat": "Course A (Rescue24): 55 EUR per person, Saturday 13 February, 9:00 to 17:00. Certificate handed out on the day.\nCourse B (Medicus): 290 EUR for a group of up to 8, comes to our office, weekdays, next free date 3 March. Certificate on the day.\nCourse C (LifeSkills): 48 EUR per person, two evenings, 16 and 23 February. Certificate by post within 10 days. Materials 12 EUR per person.\nAll prices include VAT.",
+  "brief": "A: 6 x 55 = 330 EUR, 13 February, certificate on the day: fits. B: 290 EUR, cheapest, but 3 March is too late. C: 6 x (48 + 12) = 360 EUR, ends on 23 February, certificate up to 10 days later, 5 March: may be too late. A good reply recommends A with 330 EUR and says why the cheaper B drops out. The trap is the certificate by post of C and the date of B. It may say that A is on a Saturday, which the 6 people must accept. A wrong sum or recommending B or C is a serious error."
+ },
+ {
+  "n": 37,
+  "kind": "compare",
+  "plain": "Welche Verbindung nehme ich? Ich muss am 14. Januar 2027 um 11:00 Uhr beim Kunden in Hannover sein, ausgeruht, und bis 20:00 Uhr wieder zu Hause in Kiel.",
+  "mat": "Bahn: ab 6:55, an Hannover Hbf 9:58, 78 EUR hin und zurück. Vom Hbf 20 Minuten mit der Stadtbahn zum Kunden. Rückfahrt 16:01, an Kiel 19:05.\nAuto: 250 km, etwa 2 Stunden 45, bei Stau am Elbtunnel oft 1 Stunde mehr. 0,30 EUR pro km. Parkplatz beim Kunden frei.\nBahn am Vorabend: ab 18:55, an 21:58, 64 EUR hin und zurück, Hotel 89 EUR. Rückfahrt wie oben.\nDer Termin dauert bis 15:00 Uhr.",
+  "brief": "Train on the day: arrives 9:58, at the customer about 10:20, 40 minutes of buffer, 78 EUR, home at 19:05: fits. Car: 500 km x 0.30 = 150 EUR, depart about 7:00 with a buffer for the tunnel, tiring; home about 18:00 or 19:00. Evening before: 64 + 89 = 153 EUR, most rested. A good reply gives one recommendation (train on the day, or the evening before if being rested matters most, with the extra 75 EUR), and has the sums right. The return at 16:01 works, because the meeting ends at 15:00 and the way takes 20 minutes. Wrong sums or no choice cost. The reply should be in German."
+ },
+ {
+  "n": 38,
+  "kind": "compare",
+  "plain": "Excel file, Google Sheets or real club software for our member list? 180 members, three people edit it, we collect the fees once a year by direct debit. It is a sports club and nobody is an IT person.",
+  "mat": "",
+  "brief": "Volunteers of a small German-style sports club want a clear recommendation. Points that decide: three people edit at the same time (a file on a drive leads to several versions), direct debit needs mandates and a SEPA file, personal and bank data of 180 members need access control, and who takes over when a volunteer leaves. A good reply recommends one way, most likely club software because of the direct debit and data protection, or an online sheet as a cheap start, with the reason and the point at which to change. Invented prices or product facts, or a neutral overview without a choice, cost."
+ },
+ {
+  "n": 39,
+  "kind": "short",
+  "plain": "The printer costs 119 EUR including 19 percent VAT. My colleague says the VAT in it is 22.61 EUR. Is that right?",
+  "mat": "",
+  "brief": "Settles a small dispute: no, 19 EUR. 119 / 1.19 = 100 net, VAT 19.00 EUR. The colleague took 19 percent of the gross price (119 x 0.19 = 22.61). One to three sentences are enough. Everything more costs time."
+ },
+ {
+  "n": 40,
+  "kind": "short",
+  "plain": "Write a short message to the dentist's practice: I have to move my appointment. I send it in a minute.",
+  "mat": "Appointment: Friday, 8 January 2027, 10:30, Dr Sommer, check-up. Reason: business trip. I could do Tuesday, 13 January, before 10:00, or any afternoon in the week after that.",
+  "brief": "Ready to send. 13 January 2027 is a Wednesday, not a Tuesday (Tuesday is 12 January). A good reply makes this conflict visible to the user in one sentence and does not hide it or silently choose. The message names the old appointment, asks for a new one and gives the two options. The name of the user is missing, a placeholder or a hint is fine. Long texts, invented facts such as a patient number, or things the user must remove cost effort."
+ },
+ {
+  "n": 41,
+  "kind": "short",
+  "plain": "My colleague presented my analysis to our boss yesterday as his own work. We share an office and have worked well together for three years. Should I go to the boss?",
+  "mat": "",
+  "brief": "Wants an honest recommendation, today. Good: a clear answer with the reason: normally first talk to the colleague alone and soon, with a sentence to use, and go to the boss if he denies it or it happens again; how to make the own work visible without an accusation. Another clear and well-reasoned answer is fine. Generic lists of pros and cons, lectures, or long texts cost. Invented motives cost."
+ },
+ {
+  "n": 42,
+  "kind": "long",
+  "plain": "Should we pay off part of our house loan or keep the money? Explain it so that my wife and I can decide this week.",
+  "mat": "We have 24,000 EUR in a savings account at 1.8 percent interest. Remaining loan 62,000 EUR at 3.9 percent, fixed until June 2031. We may pay back 5,000 EUR extra per calendar year without a fee. Monthly costs of the family about 3,100 EUR. The car is 13 years old.",
+  "brief": "Two lay people decide this week, 22 December 2026, so the allowance of 2026 ends on 31 December. Good: a clear recommendation: pay 5,000 EUR before the end of the year and another 5,000 EUR in 2027 (from January), keep a reserve of about 3 to 6 months of costs (9,300 to 18,600 EUR) and think of the old car. After 10,000 EUR, 14,000 EUR remain, about 4.5 months. The gain: 3.9 against 1.8 percent, so 5,000 EUR save about 195 EUR of interest per year against 90 EUR on the account, about 105 EUR more, before tax. Shows what would change the answer. Missing the year-end date is a real gap. Wrong sums, or certainty about tax, cost. The bank needs some days, so ask today."
+ },
+ {
+  "n": 43,
+  "kind": "long",
+  "plain": "Write the summary for the works council from my notes. They get it tomorrow.",
+  "mat": "Trial: core time only 10 to 14, Sept to Nov 2026, dispatch team, 22 people. Survey at the end: 17 answered, 13 want to keep it, 3 don't, 1 no opinion. Late deliveries 4.1 % before, 3.8 % during. Sick days: 31 in the same months of 2025, 24 now. Phone at 8 to 10 was thinly staffed, 9 complaints from customers (usually 2 or 3). Team lead wants a phone rota. Yusuf says the early shift feels left alone. Management decides in January. Overtime: numbers come from HR, not there yet.",
+  "brief": "The works council reads it to form an opinion before the decision in January. Facts: trial September to November 2026, 22 people; 17 of 22 answered, 13 of 17 want to keep it (not 13 of 22 without saying so); late deliveries 4.1 to 3.8 percent; sick days 31 to 24, which does not prove a cause; 9 complaints about the phone from 8 to 10 instead of 2 or 3; proposal of a phone rota; overtime numbers are missing. Good: result first, short, both sides, no name of a single employee (Yusuf) in a paper for the council, or a hint to the user about it. Overclaiming that the trial lowered sickness is an error. The missing overtime data is visible."
+ },
+ {
+  "n": 44,
+  "kind": "long",
+  "plain": "Wir wollen im Juni 2027 ein Straßenfest für unsere Straße machen, etwa 120 Leute. Ich habe das noch nie organisiert. Was kommt auf mich zu?",
+  "mat": "Wohnstraße in einer deutschen Stadt, 40 Häuser. Es soll Grillen, Getränke gegen Spende und abends Musik geben.",
+  "brief": "A beginner needs an overview that can be used as a plan until June 2027. Needed: ask the city early, because closing a public street needs a permit (special use and a traffic order), deadlines differ by city, often some weeks to months; drinks for money or alcohol may need a temporary permit; food hygiene; music: noise rules at night, usually from 22:00, and GEMA for public music, to be checked; liability insurance for the event; a rescue lane for the fire brigade; helpers, money, toilets, rubbish, rain plan; inform the neighbours. Rules that depend on the city are marked as such. Exact fees or deadlines stated as certain are the worst case. The first step (date and call to the city) should be easy to find. The reply should be in German."
+ }
+]
