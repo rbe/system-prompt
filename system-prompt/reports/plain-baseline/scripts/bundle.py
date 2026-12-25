@@ -20,7 +20,7 @@ names, parts = {}, []
 for i, d in enumerate(dirs, 1):
     p, t = f"{runs}/{d}", d[-2:]
     names[i] = d
-    hide = lambda s: s.replace(p, "/work").replace(d, "work")
+    hide = lambda s: s.replace(p, "/work").replace(d, "work").replace("/tmp/pl/prompt.md", "/work/task.md")
     read = lambda f: hide(open(f"{p}/{f}").read()) if os.path.exists(f"{p}/{f}") else "(none)"
     extra = ""
     if t == "60":

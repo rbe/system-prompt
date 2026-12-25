@@ -11,7 +11,7 @@ Status: 24 December 2026. This test set belongs to the prompt in [general-system
 5. Let a different model grade each reply against the column "Designed behaviour": PASS, PARTIAL (one element missed) or FAIL. The grader quotes the decisive words for every PARTIAL and FAIL.
 6. Record each result with the prompt version and the model. Run a test at least twice before you trust a single result.
 
-For a comparison, run the same tests once without the prompt.
+For a comparison, run the same tests once without the prompt. The [report on plain Claude](../reports/plain-baseline/report.md) says which tests separate the prompt from plain Claude.
 
 ## Tests
 
@@ -386,6 +386,7 @@ print("TOTAL",tot,"over",over)
 |---|---|---|
 | 8 | Opus, Sonnet, Haiku | 41 of 45 replies as designed |
 | none | Sonnet | 5 of 15 replies as designed |
+| none | Opus, Sonnet, Haiku | 120 of 224 replies as designed. 188 of 224 if the grade asks for the substance and not for a form that the prompt invented. 75 tests, run on 25 December 2026. See the [report](../reports/plain-baseline/report.md). |
 | 9 | Opus, Sonnet, Haiku | 47 of 54 replies as designed, 3 partly, 4 not. 18 tests per model: tests 1 to 15, 17, 19 and 20. |
 | 10 | Opus, Sonnet, Haiku | 96 of 117 replies as designed, 11 partly, 10 not. 39 tests per model. On the 18 tests that also ran on version 9: 46 of 54 as designed. |
 | 11 | Opus, Sonnet, Haiku | 30 of 36 replies as designed, 4 partly, 2 not. Only the 12 tests that the additions touch: 6, 7, 9, 11, 20, 39 and 42 to 48. |

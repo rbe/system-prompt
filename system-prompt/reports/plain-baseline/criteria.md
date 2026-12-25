@@ -44,3 +44,7 @@ Plain Haiku wrote its replies to tests 69 and 72 into each other's folder. They 
 ## Repeats, chosen by the rule after the first run
 
 49 cells. Plain missed PASS on substance: Opus 05 08 11 15 40 45 49 57, Sonnet 05 06 11 15 40 45 49 52 53 57 71, Haiku 05 06 07 11 15 20 22 27 31 36 40 46 49 57 64 65 71. Version 14.3 missed PASS in its first run: Opus 07 22 34 38, Sonnet 70, Haiku 03 04 14 25 32 39 60. Test 51 on Opus had no reply. One agent answers 6 or 7 conversations, in another order in each run.
+
+## Control, added after the repeats were graded
+
+The CLAUDE.md of rbe/ralfskills in the context of the agents asks to say how a statement is known. That may make plain Claude look more careful than it is. Agents of the type Explore do not get a CLAUDE.md. So one Explore agent per model answers 12 tests on facts and marks (01 02 10 14 24 34 47 54 69 73 74 76), one run each, graded on substance like the first run. These agents have the instructions of a file search agent instead.
