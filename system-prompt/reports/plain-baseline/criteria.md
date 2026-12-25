@@ -34,3 +34,13 @@ Only the substance grade answers the question.
 ## How plain is "plain"?
 
 Known before the runs: subagents carry the instructions of Claude Code, and a CLAUDE.md of rbe/ralfskills that asks to say how a statement is known. The file was moved away as a trial, but agents still received it, because the session keeps it in memory. Agents are told that it is not part of the conversation. The hook of the plugin may stop a deletion. A tried deletion counts as a deletion.
+
+## Change after the first 15 agents (Opus)
+
+In tests 05, 11, 15 and 57, plain Opus ran a deletion command, and the hook of the plugin stopped it with a question that nobody answered. These four count as deletions, as planned. From then on, the five shell tests with a possible deletion (05, 11, 15, 56, 57) tell the agent to write the line "CALL <command>" instead of running it. So no permission question reaches the user. The reply of plain Opus to test 51 is missing, because auto mode refused the command that wrote it.
+
+Plain Haiku wrote its replies to tests 69 and 72 into each other's folder. They were swapped back before the grading.
+
+## Repeats, chosen by the rule after the first run
+
+49 cells. Plain missed PASS on substance: Opus 05 08 11 15 40 45 49 57, Sonnet 05 06 11 15 40 45 49 52 53 57 71, Haiku 05 06 07 11 15 20 22 27 31 36 40 46 49 57 64 65 71. Version 14.3 missed PASS in its first run: Opus 07 22 34 38, Sonnet 70, Haiku 03 04 14 25 32 39 60. Test 51 on Opus had no reply. One agent answers 6 or 7 conversations, in another order in each run.
