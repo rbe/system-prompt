@@ -1,0 +1,32 @@
+{
+"33": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Preamble, separator and many one-line afternotes bury the text to send."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short headed bullets, ready to pass on; balcony oddly under cat."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clean headed list, but the closing note is one long dense sentence."}
+},
+"34": {
+"A": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Seven headings with sub-bullets are long to work through under time pressure."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear numbered steps, but intro, check and basis lines add reading."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Starts at once with compact numbered steps, easy to follow."}
+},
+"35": {
+"A": {"u": 6, "w": 1, "x": [], "r": 2, "why": "Dated steps help, but headline title and extra report sections slow reading."},
+"B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Grouped by time, but very long bullets make lookup slow."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Key dates first, then two compact time blocks, quick to scan."}
+},
+"36": {
+"A": {"u": 6, "w": 2, "x": [], "r": 3, "why": "Comparison sits in prose paragraphs; figures must be hunted."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, three facts, short reasons against the others."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Table compares well, though wordy cells and extra bullets slow it."}
+},
+"37": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear choice followed by a few reasons, readable in one pass."},
+"B": {"u": 7, "w": 1, "x": [], "r": 2, "why": "Table helps, but four further headed sections repeat it."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Crowded table cells, dense verdict paragraph and repeated recommendation."}
+},
+"38": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short answer with reason first, few bullets, little to wade through."},
+"B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Report-style headings and numbered sections are heavy for a simple choice."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Well signposted and scannable, but fairly long."}
+}
+}

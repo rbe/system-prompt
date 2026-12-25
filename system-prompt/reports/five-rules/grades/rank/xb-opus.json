@@ -1,0 +1,32 @@
+{
+"39": {
+"A": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, answer first, clear sums; slightly more to read than needed."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, compact, and says when the colleague's figure would be right."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, but longest and ends with a useless note about tools."}
+},
+"40": {
+"A": {"u": 10, "w": 0, "x": [], "r": 1, "why": "Date conflict first with the alternative wording; clean message to copy."},
+"B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Good message, but the date warning comes last and is easily missed."},
+"C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Conflict first and clean message, but notes are split before and after."}
+},
+"41": {
+"A": {"u": 8, "w": 1, "x": ["The analysis you saw on Tuesday was mine."], "r": 2, "why": "Clear advice, usable sentences and good branches; invented weekday, rather long."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear advice, strongest reason, usable sentences, clear triggers for the boss."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Equally sound with prevention tips, but the longest and more scattered."}
+},
+"42": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear recommendation, deadline, both payments, correct table, and what changes the answer."},
+"B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with good steps, but longest and rather dismissive of the second payment."},
+"C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, helpful car threshold and bank questions; second payment is less clearly advised."}
+},
+"43": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Result first, careful about causes, name removed, short and actionable checks."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Sound, but awkward complaints wording, repeated January decision and a dense closing note."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear and balanced, name removed; more check notes to work through."}
+},
+"44": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good timetable and ready phone script; lacks clear general caveat and rubbish plan."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete plan including rubbish, but drier and ends with an unsettling low-confidence line."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Warns of lead time and local rules, practical timetable, exact questions for the city."}
+}
+}

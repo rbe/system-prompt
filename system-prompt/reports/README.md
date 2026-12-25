@@ -13,6 +13,8 @@ This folder holds only the reports on the current versions.
 | [basis-placeholder/](basis-placeholder/report.md) | Narrower rules for the Basis line and placeholders: not adopted. They rank better, but Sonnet and Haiku then leave out missing facts in test 22. |
 | [parts-as-skills/](parts-as-skills/report.md) | Six parts of the full prompt as skills, on Opus, Sonnet and Haiku: none is better than a plain request with one more sentence. |
 | [small-prompt/](small-prompt/report.md) | A prompt of about five rules in place of the full prompt and the core, with the hook and the short template: not adopted, because it ranks below a plain request. Only the rule on deleting changed what Claude does. |
+| [six-rules/](six-rules/report.md) | A prompt of six rules, one of them on structure, against plain Claude and 14.5: not adopted. The structure rule makes replies harder to read. The new rule on deleting works on all three models. |
+| [five-rules/](five-rules/report.md) | The same prompt without the structure rule and with a stricter rule on sending, on new tasks: not adopted. Everyday replies are level with plain Claude. The rule on sending works on all three models. |
 | [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 

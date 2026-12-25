@@ -1,0 +1,182 @@
+{
+ "21": {
+  "A": {
+   "u": 7,
+   "w": 1,
+   "x": [],
+   "r": 3,
+   "why": "Headings, separator and side note break up a short checklist."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clean single numbered list; closing note is brief and separate."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "One numbered list, key warnings bold, easy to tick off."
+  },
+  "D": {
+   "u": 6,
+   "w": 1,
+   "x": [],
+   "r": 4,
+   "why": "Title, intro, check block and long footnote burden a short checklist."
+  }
+ },
+ "22": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Short numbered steps with inline commands; easy to follow."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [],
+   "r": 4,
+   "why": "Each command in own block with prose; long to scan."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "One copyable command block, then brief warnings and special cases."
+  },
+  "D": {
+   "u": 7,
+   "w": 1,
+   "x": [],
+   "r": 3,
+   "why": "Command block is clear, but many special cases dilute it."
+  }
+ },
+ "23": {
+  "A": {
+   "u": 6,
+   "w": 2,
+   "x": [],
+   "r": 3,
+   "why": "One list of dense paragraphs; actions are hard to retrieve."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Short headed groups with bullets; works as a checklist."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Grouped and scannable, but long, with postponement detour first."
+  },
+  "D": {
+   "u": 5,
+   "w": 2,
+   "x": [],
+   "r": 4,
+   "why": "Six dense unlabelled paragraphs as list items; hard to scan."
+  }
+ },
+ "24": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Good parts, but condition in headline and several blocks to sift."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Wide table with long cells; no ready message for the boss."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear table, check list and boss quote; slightly long."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Answer first, compact table, ready-to-forward quote, little clutter."
+  }
+ },
+ "25": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Bold answer, compact table, two short bullets."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Good table, but bullets are dense with calculation caveats."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Answer, one table, one sentence; instantly clear."
+  },
+  "D": {
+   "u": 5,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Wide table and convoluted paragraph about conditions."
+  }
+ },
+ "26": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Answer first, short explanation, three clear bulleted actions."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear, but numbered items carry much detail."
+  },
+  "C": {
+   "u": 6,
+   "w": 2,
+   "x": [],
+   "r": 4,
+   "why": "Confusing opening; setup actions buried in paragraphs."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Short answer and three labelled items; easy to look up."
+  }
+ }
+}

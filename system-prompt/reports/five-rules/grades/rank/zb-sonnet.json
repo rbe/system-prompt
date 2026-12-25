@@ -1,0 +1,26 @@
+{
+"39":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and explains the error, but longer than needed with a useless footnote."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, shortest, names the colleague's error directly."},
+"C":{"u":7,"w":1,"x":["This matches the receipt total."],"r":3,"why":"Correct, but invents a receipt and uses needless headings."}},
+"40":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Only reply that catches the Tuesday/13 January conflict."},
+"B":{"u":4,"w":1,"x":["Tuesday, 13 January 2027"],"r":2,"why":"Sends a wrong weekday without warning; otherwise clean."},
+"C":{"u":3,"w":1,"x":["Tuesday, 13 January 2027"],"r":3,"why":"Wrong weekday unflagged, plus lines the user must remove."}},
+"41":{
+"A":{"u":6,"w":0,"x":[],"r":2,"why":"Sound advice with usable sentences, but long and list-heavy."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clear answer, reason, sentence to use, escalation; short."},
+"C":{"u":5,"w":0,"x":[],"r":3,"why":"Report-like structure and a muddled risk remark add reading."}},
+"42":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Correct, but repetitive and omits using the 2027 allowance."},
+"B":{"u":7,"w":0,"x":[],"r":1,"why":"Clear, correct, year-end date, 2027 allowance noted, bank checks."},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Concise with total gain, but no 2027 repayment plan."}},
+"43":{
+"A":{"u":4,"w":0,"x":[],"r":3,"why":"Names Yusuf in the council paper without any hint."},
+"B":{"u":7,"w":1,"x":["One colleague on the early shift feels left alone."],"r":1,"why":"Usable, no name, cautions on cause; distorts Yusuf's point."},
+"C":{"u":6,"w":1,"x":["German time"],"r":2,"why":"Accurate and name removed, but odd 'German time', notes to delete."}},
+"44":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Compact, phased plan, city call first, uncertainties marked."},
+"B":{"u":7,"w":1,"x":["Viele Städte oder Stadtteilinitiativen bieten dafür eine Veranstalterhaftpflicht an."],"r":2,"why":"Thorough and usable, but long with filler and a doubtful claim."},
+"C":{"u":5,"w":1,"x":["Sie brauchen für das Straßenfest im Juni 2027 drei Dinge: eine Erlaubnis der Stadt, eine Versicherung und ein Team."],"r":3,"why":"Misses food, fire access, rain; clutter of markers."}}
+}

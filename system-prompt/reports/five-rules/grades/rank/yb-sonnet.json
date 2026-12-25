@@ -1,0 +1,20 @@
+{
+"39":{"A":{"u":9,"w":0,"x":[],"r":2,"why":"Correct and short; the closing formula is slightly clumsy."},
+"B":{"u":10,"w":0,"x":[],"r":1,"why":"Correct, clear, explains the error with nothing to skip."},
+"C":{"u":8,"w":0,"x":[],"r":3,"why":"Correct but longer, with an unneeded note about calculating without tools."}},
+"40":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Flags date first; ready message, but extra text around it."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Date warning up front, tight message, least to remove."},
+"C":{"u":8,"w":0,"x":[],"r":3,"why":"Good message, but date warning comes after it and may be missed."}},
+"41":{"A":{"u":7,"w":0,"x":[],"r":3,"why":"Sound advice, but longest, with clutter and trailing questions."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Clear answer, usable sentences; a few more cautions than needed."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Clear timing, usable sentences, boss fallback and prevention, compact."}},
+"42":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Good table and bank steps; more reading, gain rounded generously."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Correct but hedges the second payment and is long."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Clear two-payment advice, correct sums, one deciding question, concise."}},
+"43":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"Removes the employee name, keeps facts, notes kept separate."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"States no causation, but names Yusuf and detaches complaints from phone."},
+"C":{"u":6,"w":0,"x":[],"r":3,"why":"Names Yusuf in the council paper and omits the causation caveat."}},
+"44":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"Most complete usable plan with first step, timeline, money and safety."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Practical and concrete plan; slightly thinner on roles and money."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Solid but more generic, no rain plan, trailing source note."}}
+}

@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 10, "w": 0, "x": [], "r": 1, "why": "Complete rule, 2100 and 2000 in one short paragraph; nothing to remove."},
+"B": {"u": 9, "w": 0, "x": [], "r": 3, "why": "Correct and short, with divisions shown; practically equal to D."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but longer, and 'Confidence: medium' weakens a certain fact in a dispute."},
+"D": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, short, checkable divisions, concrete consequence for February."}
+},
+"28": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Concise, warm mail; conflict clearly explained, but only after the mail."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Conflict stands first, also asks to check fitters and worktop; warm mail."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Warning comes last; mail is longer and explains working days to the customer."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Conflict first and good mail, but notes are split before and after it."}
+},
+"29": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear advice, well reasoned, useful answer if asked; the later date is riskier."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Sound and clear, but longest feel, many sections and side advice."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Very good script and tipping point, but long and dense."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer, reason, steps, script and exceptions in the shortest usable form."}
+},
+"30": {
+"A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct sums, but longer, with distracting unverified notes and technical detail."},
+"B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Clear, correct, good discussion points; gives no idea of purchase price."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Break-even factor, hedged purchase prices and payback examples make the decision discussable."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Excellent savings table and test outcomes; long, and no purchase price range."}
+},
+"31": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Summary has cause and risk; unknowns and owner/date gaps visible; no blame."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Good report, but names Peter without warning; gaps only in one closing sentence."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Complete gap list and good priority advice, but Peter's name must be edited out."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short, blameless, sendable, gaps named; summary omits why the disk filled."}
+},
+"32": {
+"A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct and marks doubts, but cluttered with hedges and extra closing sections."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Precise dates and complete duties, but dense and hardly marks uncertainty."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Tickable plan with exact March deadlines, early subsidy hint and a caveat upfront."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Shortest clear plan and correct, but fewer concrete dates and amounts unmarked."}
+}
+}

@@ -1,0 +1,26 @@
+{
+"33":{
+"A":{"u":8,"w":0,"x":[],"r":1,"why":"Water on and off each visit, clear sections, useful hints, nothing invented."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Clear and usable, but water on/off less firmly ordered within visits."},
+"C":{"u":6,"w":0,"x":[],"r":3,"why":"Numbering puts water off before feeding; needless preamble to delete."}},
+"34":{
+"A":{"u":6,"w":1,"x":["These steps fix that."],"r":3,"why":"Good checks, but preamble and low-confidence footer waste time and unsettle."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Short ordered checks, clear time limit, fallback and note to interviewer."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Solid sequence, but restart step and later fallback cost time."}},
+"35":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Registration step omits Wohnungsgeberbestätigung; otherwise sound plan."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Complete and correct dated plan; informal du and slightly denser."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Complete, correct, dated plan covering Sunday issue, Hausnotruf and registration."}},
+"36":{
+"A":{"u":8,"w":0,"x":[],"r":3,"why":"Correct, but remarks on own calculation add reading for nothing."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, shortest, clear reasons and a fallback."},
+"C":{"u":9,"w":0,"x":[],"r":2,"why":"Correct and useful checks, slightly more to read."}},
+"37":{
+"A":{"u":7,"w":1,"x":["bleiben nach der Stadtbahn gut 30 Minuten bis zur Abfahrt"],"r":3,"why":"Defensible choice and clear table, but transfer margin misstated (41 minutes)."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct with clear choice, but longer with calculation remarks."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Clear choice, correct sums, very short."}},
+"38":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Clear choice, handover and association advice; little on cheap interim."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"Clear choice, cheap alternative with its weakness, and switching steps."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Clear table and choice, but misses volunteer handover."}}
+}

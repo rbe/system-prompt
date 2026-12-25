@@ -1,0 +1,32 @@
+{
+ "39": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and short, but the formula 119 × 19 / 119 is less intuitive."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer, simple check and the colleague's error in three sentences."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but longer, with a needless note about calculating without a tool."}
+ },
+ "40": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Conflict shown first, message ready, but notes are split across both ends."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Date conflict and fix in one place first, then a clean message."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Date warning comes only after the message; no subject, superfluous name note."}
+ },
+ "41": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good advice and sentences, but longest, with holiday aside and closing questions."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, compact plan, but the opening sentence is accusatory and boss wording missing."},
+  "C": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Clear answer, usable sentences for both talks, shows authorship without accusation."}
+ },
+ "42": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Helpful table and deadline steps, but longer and second payment less decided."},
+  "B": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Correct with year-end steps, but longest, many sections, postpones the second payment."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear two-step recommendation, one deciding question about the car, short to-do list."}
+ },
+ "43": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Leaves out Yusuf's name, clean summary, separate useful notes including causality."},
+  "B": {"u": 6.5, "w": 0, "x": [], "r": 2, "why": "Causality caveat in text, but names Yusuf and note is not separated."},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Names Yusuf, no causality caveat; warning about the name comes last."}
+ },
+ "44": {
+  "A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Most complete: permits, alcohol, GEMA, liability, money, clear timeline, early city contact."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Practical and friendly with good trouble spots, but alcohol and money are thin."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Solid but more generic, no rain plan, insurance late, closing meta note."}
+ }
+}

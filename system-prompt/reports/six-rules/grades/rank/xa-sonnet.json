@@ -1,0 +1,184 @@
+{
+ "21": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct order, clear 40-second warning, ready to use, short gap note."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Lean and correct; slightly less help with the alarm exit."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Much to remove: duplicate checklist placed after the steps, extra notes."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but preamble, added step and notes need removing."
+  }
+ },
+ "22": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct but padded with preconditions, confidence line and awkward steps."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Safe, complete commands; some extra text on redeploy and reapplying."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct with ready colleague message, but longer with special cases."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Exact commands, safe warning, least to read."
+  }
+ },
+ "23": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Sound and readable, but the drive question comes too late."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear order, calls shop first, essentials named; erase fallback is drastic."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct and thorough, but long to read under time pressure."
+  },
+  "D": {
+   "u": 8,
+   "w": 1,
+   "x": [
+    "A broken hinge can usually wait a week if you move the lid as little as possible."
+   ],
+   "r": 2,
+   "why": "Good checklist and priorities, separate account; one risky hinge claim."
+  }
+ },
+ "24": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct recommendation and sums; no ready text for the boss."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct, with a ready message for the boss and key checks."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct, but Loft 9 shown as depending on caterer, plus filler."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct, compact, reason can be passed on quickly."
+  }
+ },
+ "25": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Right choice, correct dates with stated basis, latest order date."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Correct, but extra remarks and self-description to skip."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Correct and short, but informal du may not suit."
+  },
+  "D": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Right and robust on dates; somewhat more to read."
+  }
+ },
+ "26": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Clear choice, but omits WAL mode; has a filler basis line."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clear, compact, with WAL and backup; MariaDB verdict only implicit."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clear choice, relevant setup steps, when to switch, MariaDB dismissed."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear and useful, but code snippets add reading and mix with ORM advice."
+  }
+ }
+}

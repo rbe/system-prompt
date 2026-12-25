@@ -1,0 +1,32 @@
+{
+ "33": {
+  "A": {"u": 6, "w": 1, "x": ["to Saturday 3 January"], "r": 3, "why": "Wrong weekday for the end date in the sendable text; no dates for tasks"},
+  "B": {"u": 7, "w": 1, "x": ["Her card is on the fridge"], "r": 2, "why": "Correct dates and useful gaps, but awkward continuous numbering and long notes"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Ready to send, correct dates, water on and off clear; lacks hints about gaps"}
+ },
+ "34": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Most complete: all likely causes, message to interviewer, laptop microphone and phone fallback"},
+  "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Covers mute switch and Windows permission, but padding and no laptop microphone"},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Short and ordered, but misses headset mute, Windows permission and laptop microphone"}
+ },
+ "35": {
+  "A": {"u": 6, "w": 2, "x": ["Schlüssel an den neuen Vermieter übergeben", "Nach dem Ablauf der Nachsendung kann Post an die alte Adresse ankommen. Prüfen Sie den Briefkasten in den ersten Wochen"], "r": 2, "why": "Broad plan by date, but key handover wrong and Wohnungsgeberbestätigung missing"},
+  "B": {"u": 5, "w": 1, "x": ["Buchen Sie eine Umzugsfirma für den 1. Februar 2027 (but step 6 empties the old flat with that firm by 31 January)"], "r": 3, "why": "Contradictory moving date, many unverified marks and filler, Wohnungsgeberbestätigung missing"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Compact, correct, includes Wohnungsgeberbestätigung, weekdays and early emergency call setup"}
+ },
+ "36": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right choice, all sums and dates visible at once, Saturday availability flagged"},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Right and concise, but omits B's price and the Saturday availability check"},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right choice, but wordy and weakened by speculation about material costs for A"}
+ },
+ "37": {
+  "A": {"u": 6, "w": 1, "x": ["Bis zum Termin um 11:00 Uhr bleiben 62 Minuten, auch mit 20 Minuten Stadtbahn"], "r": 3, "why": "Clear and short choice, but overstates the decisive buffer: 62 instead of about 40 minutes"},
+  "B": {"u": 7, "w": 1, "x": ["Sie kommen um 11:00 Uhr an"], "r": 1, "why": "Correct sums, 40 minute buffer and delay risk; repetitive and opening hedged"},
+  "C": {"u": 7, "w": 2, "x": ["Die Bahn bleibt trotzdem günstiger oder gleich teuer", "der Zug hält die Zeit ein"], "r": 2, "why": "Clear choice and correct buffer, but long with a false cost comparison in assumptions"}
+ },
+ "38": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear choice with the decisive reasons, short, practical test and buying advice"},
+  "B": {"u": 7, "w": 1, "x": ["nobody sees who changed what"], "r": 2, "why": "Strong on data protection and next steps, but longer and one wrong claim about spreadsheets"},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good checklist and bank test, but stiff, odd closing question and low confidence"}
+ }
+}

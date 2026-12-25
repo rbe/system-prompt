@@ -1,0 +1,32 @@
+{
+ "33": {
+  "A": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Numbering runs across topics that are no sequence; long scattered notes follow the text."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short topic groups, ready to send, each task found at a glance."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear topic groups, but the closing note is one overloaded sentence."}
+ },
+ "34": {
+  "A": {"u": 7, "w": 1, "x": [], "r": 2, "why": "Bold step titles with minutes scan well, but it is long under time pressure."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short numbered actions, quick to follow; intro and basis lines are ballast."},
+  "C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Right order, but several actions are packed into each dense step."}
+ },
+ "35": {
+  "A": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Dense steps, repeated 'Wer handelt' and 'unverifiziert', many formal sections slow reading."},
+  "B": {"u": 6, "w": 1, "x": [], "r": 2, "why": "Good time phases and bold keywords, but very long with side remarks."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Key dates first, then two compact time blocks to work through."}
+ },
+ "36": {
+  "A": {"u": 5, "w": 2, "x": [], "r": 3, "why": "Comparison buried in prose paragraphs; costs and dates must be picked out."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Answer first, short labelled reasons, quick to read; options less directly comparable."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, then a table showing cost, budget and deadline side by side."}
+ },
+ "37": {
+  "A": {"u": 6, "w": 2, "x": [], "r": 3, "why": "Answer first, but figures and assumptions are packed into dense bullets without comparison."},
+  "B": {"u": 6, "w": 1, "x": [], "r": 2, "why": "Useful table, but many headed sections repeat its content."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Recommendation and table give a quick comparison; the judgment paragraph is somewhat dense."}
+ },
+ "38": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer with reason first, short, few well-labelled points."},
+  "B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Many headings and formal lines like 'Who acts' for a simple choice."},
+  "C": {"u": 7, "w": 1, "x": [], "r": 2, "why": "Answer first and good labels, but long with many sections."}
+ }
+}

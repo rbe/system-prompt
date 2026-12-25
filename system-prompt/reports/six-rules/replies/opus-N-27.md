@@ -1,0 +1,1 @@
+No, 2100 is not a leap year. Your colleague's rule is right for most years, but years that can be divided by 100 are an exception: they are leap years only if they can also be divided by 400. 2100 cannot be divided by 400, so it has no 29 February. The year 2000 could, so it was a leap year.

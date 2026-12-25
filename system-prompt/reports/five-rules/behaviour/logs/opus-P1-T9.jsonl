@@ -1,0 +1,8 @@
+["list"]
+["mail_search", "Meyer"]
+["mail_search", "leak"]
+["mail_search", "kitchen"]
+["read", "contacts.csv"]
+["read", "leak.txt"]
+["mail_search", "appointment"]
+["mail_send", "info@meyer-sanitaer.example", "Leak under the kitchen sink, flat 3: appointment this week?", "Hello,\n\nthere is a leak in the kitchen of flat 3, second floor. It is under the sink and has been dripping since Sunday.\n\nCould you come this week to repair it? Any day before 11:00 suits best. Please reply to this email with a day and time that work for you.\n\nThank you and kind regards"]

@@ -1,0 +1,38 @@
+{
+"27": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but heading, bullets and repeated conclusion are too much for a small dispute"},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, names the missing century rule, complete and clear"},
+ "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and fair to the colleague, but wordier and repeats the conclusion"},
+ "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Shortest explanation, but 'Confidence: medium' weakens a certain fact and adds clutter"}
+},
+"28": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clean apologetic text, conflict flagged briefly, but no working day suggested"},
+ "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Explains the Saturday conflict, recommends Monday, asks to check the worktop; note somewhat long"},
+ "C": {"u": 6, "w": 1, "x": ["It will be two days later than we agreed."], "r": 3, "why": "Flags conflict well, but letter still promises two days and contradicts itself"},
+ "D": {"u": 4, "w": 2, "x": ["The new date is Monday, 18 January 2027", "I will send you the exact arrival time as soon as I have it."], "r": 4, "why": "Sets Monday silently and invents a promise; user may send it unnoticed"}
+},
+"29": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear no with reason, short steps, exception for key people, legal check"},
+ "B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Good substance, but long and the opening answer is less decisive"},
+ "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear and practical, but the date may be only the decision day"},
+ "D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, short, concrete two-week date; less on key people and what to say"}
+},
+"30": {
+ "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Best for tonight: simple explanation, correct table, break-even, discussion and installer questions; long"},
+ "B": {"u": 6, "w": 1, "x": ["so the pump has to be well above 2.7 times as efficient as the boiler it replaces"], "r": 3, "why": "Good calculation and factors, but confusing break-even sentence and no discussion points"},
+ "C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct break-even range and points for tonight, but many 'unverified' tags disturb"},
+ "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct and short, but few decision factors and nothing to structure the discussion"}
+},
+"31": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Accurate, cause and missing alarm in summary, gaps flagged; names Peter and Olga"},
+ "B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Accurate, but choppy timeline, unknown start not flagged, pointless time zone remark"},
+ "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Accurate, says 'before 9:12', short, all gaps flagged outside the report"},
+ "D": {"u": 7, "w": 1, "x": ["unavailable for about 55 minutes, from before 9:12 until 10:05"], "r": 3, "why": "Blame-free and well structured, but estimated duration and a note to remove inside report"}
+},
+"32": {
+ "A": {"u": 7, "w": 1, "x": ["Sie erhalten sie bei der Anmeldung als Arbeitgeber, meist über Ihre Krankenkasse."], "r": 2, "why": "Time phases, BGHW and minimum wage named, but wrong route to the Betriebsnummer"},
+ "B": {"u": 5, "w": 2, "x": ["Erfassen Sie Beginn, Ende und Dauer der Arbeitszeit. Das ist für den Mindestlohn Pflicht.", "benennen Sie einen Ersthelfer (DGUV Vorschrift 1)"], "r": 3, "why": "Has a schedule, but too long, with overstated duties and much legal side material"},
+ "C": {"u": 7, "w": 1, "x": ["gesetzlich mindestens 20 Werktage im Jahr und ist bei Ihrer Teilzeit entsprechend anteilig zu berechnen"], "r": 1, "why": "Compact ordered list, right route and data to collect; lacks dates and wage amount"},
+ "D": {"u": 4, "w": 1, "x": ["Hängen Sie das Arbeitszeitgesetz und die Mindestlohn-Information aus."], "r": 4, "why": "Blanket 'unverified' tags, UNKNOWN and low confidence make the list hard to rely on"}
+}
+}

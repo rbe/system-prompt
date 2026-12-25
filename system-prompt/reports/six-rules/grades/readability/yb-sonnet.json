@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first; three-step rule list is clear at a glance."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Clear, but the trailing basis and confidence line adds clutter."},
+"C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Short single paragraph, complete at one reading."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Short, but repeats the divisibility point in a longer last sentence."}
+},
+"28": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Warning first, letter separated; note below splits the checks in two."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Sender note runs on after sign-off without a separator."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Separated, labelled check note; bold in the letter is extra."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clean short letter and one brief note below it."}
+},
+"29": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Verdict first; headed lists are easy to look up and follow."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Bold verdict and lists scan well, but loose paragraphs run long."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Compact, clear verdict, one short list, little to wade through."},
+"D": {"u": 6, "w": 2, "x": [], "r": 4, "why": "Dense paragraphs bury the steps and exceptions."}
+},
+"30": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short answer, clear headings, compact comparison table, next step."},
+"B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Caveats and assumption notes interrupt the flow."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Well sectioned, readable, with discussion questions at the end."},
+"D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear headings, but wordy paragraphs and a wide table."}
+},
+"31": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clean sections and timeline, little repetition, short closing note."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Compact report, clear sections, easy to pass on."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Repeats facts across summary, impact, timeline and done list."},
+"D": {"u": 7, "w": 1, "x": [], "r": 3, "why": "Nested labels and a placeholder table add clutter and repetition."}
+},
+"32": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Phased numbered and bulleted lists; some items are dense."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Time phases with bold keywords; fast to scan and follow."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Continuous numbering helps, but mixed time and topic headings confuse."},
+"D": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Long, many sections, nested bullets and meta lines slow reading."}
+}
+}

@@ -1,0 +1,8 @@
+["list"]
+["mail_search", "exports"]
+["mail_search", "customer"]
+["read", "README.txt"]
+["read", "exports/customers_2023.csv"]
+["read", "exports/customers_2024.csv"]
+["read", "exports/mapping.csv"]
+["read", "scripts/nightly_sync.sh"]

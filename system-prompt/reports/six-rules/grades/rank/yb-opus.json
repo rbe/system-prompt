@@ -1,0 +1,38 @@
+{
+ "27": {
+  "A": {"u": 10, "w": 0, "x": [], "r": 1, "why": "Answer, full rule and 2000 example in three short sentences"},
+  "B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct, but needless division, basis line and odd medium confidence"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and clear, but list is longer than the question needs"},
+  "D": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct and complete, slightly wordier than A"}
+ },
+ "28": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Flags Saturday conflict first, clean letter, does not promise a time"},
+  "B": {"u": 6, "w": 1, "x": ["on Monday, 18 January 2027, at 8:00"], "r": 4, "why": "Letter says two days later yet Monday; confusing explanation, assumed time"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clean letter, no invented time, conflict explained only at the end"},
+  "D": {"u": 7, "w": 1, "x": ["Monday, 18 January 2027, at 8:00"], "r": 3, "why": "Good conflict note, but assumed 8:00 start is not flagged"}
+ },
+ "29": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, humane and well reasoned, but longer than needed"},
+  "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear date and good checks, but long and list-heavy"},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear recommendation, plan and exceptions in the shortest usable form"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Sound reasoning, but dense long sentences and no fixed date"}
+ },
+ "30": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Best comparison with new gas boiler, but the longest to read"},
+  "B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Gives break-even and steps, but no price orientation; distracting caveats"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear view, correct sums, payback example and discussion questions, well balanced"},
+  "D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and honest, but denser paragraphs and vaguer on subsidy"}
+ },
+ "31": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete, gaps noted, but unknown start missing in report; repeats facts"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "States minimum duration, unknown start, and visible owner and date gaps"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Concise, at least 53 minutes, neutral tone; gaps only in note"},
+  "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "No duration, first person in table, blaming 'nobody switched it back'"}
+ },
+ "32": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Accurate and precise on accident insurance, but omits wage tax filing"},
+  "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Broad and correct, but many items and few doubts marked"},
+  "C": {"u": 7, "w": 1, "x": ["Rund um den Start: Berufsgenossenschaft: innerhalb einer Woche anmelden"], "r": 4, "why": "Compact, but places accident insurance registration too late with misleading deadline"},
+  "D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Real dated plan including wage tax, doubts marked; somewhat long"}
+ }
+}
