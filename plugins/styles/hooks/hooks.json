@@ -1,5 +1,5 @@
 {
-  "description": "Asks the user before a command deletes or sends something, and gives subagents the rules on consent and reports",
+  "description": "Asks the user before a command deletes or sends something",
   "hooks": {
     "PreToolUse": [
       {
@@ -8,17 +8,6 @@
           {
             "type": "command",
             "command": "LC_ALL=C awk -f \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-first.awk\"",
-            "timeout": 10
-          }
-        ]
-      }
-    ],
-    "SubagentStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/subagent-rules.json\"",
             "timeout": 10
           }
         ]

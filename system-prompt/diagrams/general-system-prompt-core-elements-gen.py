@@ -12,7 +12,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 root = os.path.join(here, "..", "..")
 with open(os.path.join(root, "plugins/styles/.claude-plugin/plugin.json")) as f:
     VERSION = "v" + json.load(f)["version"].rsplit(".", 1)[0]
-with open(os.path.join(root, "system-prompt/core/general-system-prompt-core.md")) as f:
+with open(os.path.join(root, "docs/general-system-prompt-core.md")) as f:
     CORE = f.read()
 
 W = 1400
@@ -142,7 +142,7 @@ left_out = [
     "<consent>: three levels; live yes before each deletion.",
     "<work>: scope of changes, verify, never weaken a check.",
     "<before_sending>: the 8 questions.",
-    "Where: plugin, personal instructions, or API system prompt.",
+    "Where: personal instructions, output style, or API system prompt.",
 ]
 for j, line in enumerate(left_out):
     text(736, ly + 56 + j * 22, line, 14)

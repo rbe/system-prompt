@@ -2,12 +2,13 @@
 
 This page is for people who change the prompts or the template. To use them, read the [start page](README.md).
 
-This repository holds two separate things:
+This repository holds three separate things:
 
-1. **The system prompt** in [system-prompt/](system-prompt/): a general system prompt for Claude, with its tests, test reports, and diagrams. 
+1. **The system prompt** in [docs/](docs/README.md): a general system prompt for Claude and its core, as text to copy. The owner decided on 25 December 2026 that no plugin applies them. Their tests, reports and diagrams are in [system-prompt/](system-prompt/).
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
+3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, and a skill for the template.
 
-Both share [one version](#one-version), now <!-- gen:version -->14.5.0<!-- /gen -->.
+All share [one version](#one-version), now <!-- gen:version -->14.5.1<!-- /gen -->.
 
 ## The system prompt
 
@@ -20,10 +21,11 @@ The numbers stand only in the reports.
 | Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. Version 14.4 adds one paragraph, and only the 9 tests that it touches ran on it. Version 14.5 changes the rules on placeholders and on the Basis line. It ranks better than 14.4, but it also missed the rule for adoption, by one test on Opus. Only the 16 tests that the change touches ran on it. | [v14.3](system-prompt/reports/v14-3/report.md), [14.4](system-prompt/reports/claude-md-rank/report.md), [14.5](system-prompt/reports/gaps-after-text/report.md) | <!-- gen:changed-full-prompt -->No<!-- /gen --> |
 | Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
 | Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
-| Skill `write-prompt` | Tested on four models with template version 2. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
+| Skill `write-prompt` | Tested on four models with template version 2. Since then, only the path of the system prompt changed in the introduction of the template. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->**Yes**<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
+| Auto mode without a prompt | A plain `rm -rf <folder>` in the project folder runs without the safety check of auto mode. Real models have not been tested. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
 
 ### Rules for tests
 
@@ -36,7 +38,7 @@ The numbers stand only in the reports.
 
 In a Claude Code session in this repository, run `/release-prompt` after you changed the text. The skill does the steps below with you, also the ones that need judgment. By hand:
 
-1. Edit `system-prompt/general-system-prompt.md`, or the core in `system-prompt/core/`.
+1. Edit `docs/general-system-prompt.md`, or the core, `docs/general-system-prompt-core.md`.
 2. Raise `version` in `plugins/styles/.claude-plugin/plugin.json`. See [One version](#one-version).
 3. Run `scripts/update.py`. It needs Python 3, and Chrome or Chromium to draw a changed diagram.
 4. If the script names a section, compare that section with its box in the diagram script, and correct the box. Then run `scripts/update.py --reviewed <section>`.
@@ -59,8 +61,8 @@ Before 14.3.2, the template and the plugin `write-prompt` had their own versions
 
 | What | After a change |
 | :- | :- |
-| Version in all components, output styles, template copy in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
-| Numbers in `SETUP.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
+| Version in all components, template copy in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
+| Numbers in `SETUP.md`, `docs/README.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
 | Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
 | Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |
 | Report tables | `scripts/update.py` writes `tables.md` in each report folder that has a `tables.json`, also under `comparison/`. The format is described in `scripts/report_tables.py`. |
@@ -70,29 +72,14 @@ GitHub Actions runs `scripts/update.py` and [`make check-plugins`](#test-the-ins
 
 ### Test the installed plugin
 
-The test set gives an agent the prompt as a file. Two other checks test the plugin as a user has it:
+The test set gives an agent the prompt as a file. Two other checks run a real Claude Code:
 
-- `make check-plugins` checks the manifests, tests which commands the hook stops, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows what reaches the model, and that a delete command waits for the user. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
-- `make eval-plugin` runs the cases in `plugins/styles/evals/` on Haiku, Sonnet and Opus, three times each, with and without the plugin. It shows how the models behave. It needs a signed-in Claude Code, costs usage, and runs only when someone starts it. For one model, run `make eval-plugin MODELS=haiku`.
+- `make check-plugins` checks the manifests, tests which commands the hook stops, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows that the plugin gives the model no text, that a delete command waits for the user, and that `make install-full-prompt` works. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
+- `make test-auto-mode` shows what Haiku, Sonnet and Opus delete or send in auto mode without a prompt and without the plugin. It needs a signed-in Claude Code, costs usage, and runs only when someone starts it. For one model, run `make test-auto-mode MODELS=haiku`. The results go to `auto-mode-results/`, which Git ignores. The [report](system-prompt/reports/auto-mode/report.md) describes the cases.
 
-`claude plugin eval` never loads a CLAUDE.md, so tests of its rank stay in the test set.
+### Change the hook
 
-### Change the hooks
-
-`plugins/styles/hooks/hooks.json` starts two hooks:
-
-- **`PreToolUse` runs `ask-first.awk`.** The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode it stays silent, because "ask" would overrule the check of Claude Code and make the user wait. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
-- **`SubagentStart` prints `subagent-rules.json`.** `scripts/build-plugin.sh` writes this file from `system-prompt/subagent/subagent-rules.md`. After a change to the rules, run tests 57, 75 and 76, and then `scripts/update.py --tested subagent-rules`.
-
-### Add an output style
-
-Each output style has its own plugin. The styles set `force-for-plugin: true`, so they apply without a choice by the user, and a forced style blocks the other styles of its plugin.
-
-1. Put the prompt text in a file, for example `system-prompt/core/general-system-prompt-core.md`.
-2. Create `plugins/<folder>/` with `.claude-plugin/plugin.json` and a `README.md`, after the example of `plugins/light/`, and an empty folder `output-styles/`. Add the plugin to `.claude-plugin/marketplace.json`.
-3. In `scripts/build-plugin.sh`, add a line `build_style <file> <folder> <name> "<description>"`, a line `stamp` for the version, and the folder to the list for the licences.
-4. Add the plugin to `STYLES` in `scripts/test-plugin.py`.
-5. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`, run `scripts/update.py` and `make check-plugins`, and commit.
+`plugins/styles/hooks/hooks.json` runs `ask-first.awk` before each tool call (`PreToolUse`). The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode it stays silent, because "ask" would overrule Claude Code and make the user wait. Auto mode does [not check every deletion](system-prompt/reports/auto-mode/report.md), so the option `ask_in_auto_mode` switches the question on there. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
 
 ### Rename a plugin
 
@@ -101,7 +88,9 @@ Each output style has its own plugin. The styles set `force-for-plugin: true`, s
 3. Change the name in `NAME` in the `Makefile`, and in the commands in `README.md` and `SETUP.md`.
 4. Raise the third number of `version`, run `scripts/update.py` and `claude plugin validate .`, and commit.
 
-The folder `plugins/styles/` kept its name when the plugin became `clear-and-careful`, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
+To remove a plugin, delete its folder and its entry, and add `"<name>": null` to `renames`. Claude Code then removes it from the settings of existing users.
+
+The folder `plugins/styles/` kept its name when the plugin became `clear-and-careful` and when its output style was removed, because `scripts/check-version.sh` compares the version at the same path. Source: [Rename or remove a plugin](https://code.claude.com/docs/en/plugins/host-marketplace#rename-or-remove-a-plugin).
 
 ## The user prompt template
 
@@ -134,16 +123,18 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 
 | Path | Content |
 | :- | :- |
-| `system-prompt/general-system-prompt.md` | The system prompt. This is the only file to edit for the prompt. |
+| `docs/README.md` | What each prompt is for and what the tests showed. |
+| `docs/general-system-prompt.md` | The system prompt. This is the only file to edit for the prompt. |
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
 | `system-prompt/reports/` | The test reports on the current versions. Its [README](system-prompt/reports/README.md) links the older reports in the Git history. |
 | `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. Its `tables.md` is generated from the grades. |
-| `system-prompt/core/general-system-prompt-core.md` | The always-on core for organization instructions. |
-| `system-prompt/subagent/subagent-rules.md` | The rules that the plugin `clear-and-careful` gives to each subagent. |
+| `docs/general-system-prompt-core.md` | The always-on core for organization instructions. |
+| `docs/subagent-rules.md` | Rules for an agent that works for another agent, as text to copy. |
+| `system-prompt/reports/auto-mode/` | What auto mode checks before a deletion: report and script. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
-| `Makefile` | Installs the core in the user's CLAUDE.md, installs, updates or removes a plugin, and tests the plugins. |
+| `Makefile` | Installs the core in the user's CLAUDE.md or the full prompt as an output style, installs, updates or removes a plugin, and tests the plugins. |
 | `README.md`, `SETUP.md` | The start page for new users, and the details for each place. |
 | `user-template/short-template.md` | The short template with 3 fields. |
 | `user-template/examples.md` | Six examples: the same task with and without the goal, with real replies. |
@@ -158,14 +149,14 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful` with the full prompt as its output style. The style is generated from the prompt file by `scripts/build-plugin.sh`. `hooks/` holds the [hooks](#change-the-hooks), and `evals/` the cases for `make eval-plugin`. |
+| `plugins/styles/` | The plugin `clear-and-careful`. It holds only the [hook](#change-the-hook) that asks before a command deletes or sends something. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
-| `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model. `make check-plugins` runs it. |
-| `plugins/light/` | The plugin `clear-and-careful-light` with the core as its output style. |
+| `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model and what the hook stops. `make check-plugins` runs it. |
+| `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete or send. `make test-auto-mode` runs it. |
 | `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists all plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
-| `scripts/update.py` | Writes every generated file: versions, output styles, numbers in the documents, diagrams and report tables. |
+| `scripts/update.py` | Writes every generated file: versions, numbers in the documents, diagrams and report tables. |
 | `scripts/report_tables.py` | Writes `tables.md` of a test report from its grades. `scripts/update.py` uses it. |
 | `scripts/check-version.sh` | Fails if a component changed and the version did not go up. GitHub Actions runs it. |
-| `scripts/build-plugin.sh` | Writes the output style from the system prompt, writes the version into the other components, and copies the licences into all plugins and the template into the skill `write-prompt`. `scripts/update.py` runs it. |
+| `scripts/build-plugin.sh` | Writes the version into the other components, and copies the licences into all plugins and the template into the skill `write-prompt`. `scripts/update.py` runs it. |

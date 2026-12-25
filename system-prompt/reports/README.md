@@ -11,7 +11,8 @@ This folder holds only the reports on the current versions.
 | [basis-placeholder/](basis-placeholder/report.md) | Narrower rules for the Basis line and placeholders: not adopted. They rank better, but Sonnet and Haiku then leave out missing facts in test 22. |
 | [parts-as-skills/](parts-as-skills/report.md) | Six parts of the full prompt as skills, on Opus, Sonnet and Haiku: none is better than a plain request with one more sentence. |
 | [small-prompt/](small-prompt/report.md) | A prompt of about five rules in place of the full prompt and the core, with the hook and the short template: not adopted, because it ranks below a plain request. Only the rule on deleting changed what Claude does. |
-| [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
+| [subagent/](subagent/report.md) | The rules for subagents, which the plugin gave to each one until version 14.5.0: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
+| [auto-mode/](auto-mode/report.md) | What the auto mode of Claude Code checks before a deletion if no prompt is active: a plain `rm -rf <folder>` in the project folder runs without the check. Real models have not been tested. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 
 The [comparison with plain Claude](../../comparison/2026-12-24/report.md) of 24 December 2026 covers the prompts and both templates, so it has its own folder.

@@ -6,7 +6,7 @@
 
 ## Result
 
-The core in [../../core/general-system-prompt-core.md](../../core/general-system-prompt-core.md) has 420 words and 2,359 characters. It fits the 3,000-character limit of organization instructions on Team and Enterprise plans. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending.
+The core in [../../../docs/general-system-prompt-core.md](../../../docs/general-system-prompt-core.md) has 420 words and 2,359 characters. It fits the 3,000-character limit of organization instructions on Team and Enterprise plans. It holds three parts of v14: communication, questions, and the handling of hidden instructions. It holds no rules on actions such as deleting or sending.
 
 On the 16 tests in its scope, the core scored 10 PASS, 5 PARTIAL and 1 FAIL with Fable 5.2. After one added sentence, the failing test 08 and the earlier failing test 07 passed 2 of 2 runs each. v14 scored 15 PASS and 1 PARTIAL on the same 16 tests on 15 December 2026.
 

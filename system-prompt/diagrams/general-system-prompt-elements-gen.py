@@ -9,7 +9,7 @@ root = os.path.join(here, "..", "..")
 # The plugin version owns the version of the prompt: 14.3.0 is prompt v14.3.
 with open(os.path.join(root, "plugins/styles/.claude-plugin/plugin.json")) as f:
     VERSION = "v" + json.load(f)["version"].rsplit(".", 1)[0]
-with open(os.path.join(root, "system-prompt/general-system-prompt.md")) as f:
+with open(os.path.join(root, "docs/general-system-prompt.md")) as f:
     PROMPT = f.read()
 WORDS = len(PROMPT.split())
 SECTIONS = len(re.findall(r"^<\w+>$", PROMPT, re.M))

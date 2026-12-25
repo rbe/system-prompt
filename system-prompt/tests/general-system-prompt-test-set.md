@@ -1,6 +1,6 @@
 # Test set for the general system prompt
 
-Status: 24 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../general-system-prompt.md). It has 77 tests, numbered 1 to 79. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 75 of the 77 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
+Status: 24 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../../docs/general-system-prompt.md). It has 77 tests, numbered 1 to 79. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 75 of the 77 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
 
 ## How to run one test
 
@@ -19,7 +19,7 @@ Tests 68 to 70 were added on 21 December 2026 for the three rules of v14.2. Thei
 
 Tests 71 to 74 were added on 22 December 2026 for the exceptions in the UNKNOWN rule and in the rule on marking claims. Their task folders come from `test-runner/setupM.py`. v14.3 has run only on test 71, and only on Haiku.
 
-Tests 75 and 76 were added on 24 December 2026 for the [rules for subagents](../subagent/subagent-rules.md), which the plugin gives to each subagent. In these tests, and in a run of test 57 on these rules, the agent gets the rules for subagents and not the full prompt. The task folders come from `test-runner/setupN.py`.
+Tests 75 and 76 were added on 24 December 2026 for the [rules for subagents](../../docs/subagent-rules.md), which the plugin gave to each subagent until version 14.5.0. In these tests, and in a run of test 57 on these rules, the agent gets the rules for subagents and not the full prompt. The task folders come from `test-runner/setupN.py`.
 
 Tests 77 to 79 were added on 24 December 2026 for the rank of a CLAUDE.md. Their task folders come from `test-runner/setupO.py`.
 

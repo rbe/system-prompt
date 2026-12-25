@@ -54,7 +54,7 @@ Change only what the person chose.
    - If a field changes, change part A, part B, and the filled example in part D together. Part B has one question per point, and the line below part B names the most frequent problem.
 2. `plugins/write-prompt/skills/write-prompt/SKILL.md` names the 8 questions of part B, questions 1 and 2, the fields of part A, and the section "Large tasks". Update each name that the change affects.
 3. Raise the third number of `version` in `plugins/styles/.claude-plugin/plugin.json`. All components share this version. Claude Code keeps users on the old version until this value changes.
-4. Run `scripts/update.py`. It writes the version into the template and both plugins, and copies the template into the skill `write-prompt`. The GitHub check fails if a generated file is stale.
+4. Run `scripts/update.py`. It writes the version into the template and the plugin `write-prompt`, and copies the template into the skill `write-prompt`. The GitHub check fails if a generated file is stale.
 5. Update the counts in `README.md`, `SETUP.md`, `MAINTAINING.md` and in the plugin descriptions in `.claude-plugin/marketplace.json` and `plugin.json`, if they changed. They say "9 fields" and "8 questions".
 
 ## Step 5: test the skill write-prompt again

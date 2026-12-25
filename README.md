@@ -1,6 +1,6 @@
 # Work well with Claude: start here
 
-This repository gives you two things. A **short template** helps you write a good request. A **system prompt** is an optional addition for work where Claude acts for you, such as deleting, sending, or editing files.
+This repository gives you two things. A **short template** helps you write a good request. A **plugin for Claude Code** asks you before a command deletes or sends something.
 
 Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-24/report.md), it gave the best replies.
 
@@ -45,31 +45,25 @@ Take a task from this week and send it with the three fields. Six [examples](use
 
 Then check the reply against your "Done when" line. If something is missing, **say what is wrong, why, and what you want.** In a [test on three models](user-template/tests/follow-up/report.md), such a message made the reply clearly better, and "Can you make it better?" did not. [Work with Claude's answer](user-template/work-with-the-answer.md) shows how to check a reply, how to correct it, and when to start again.
 
-## 3. Optional: set up the system prompt
+## 3. Optional: get asked before Claude deletes or sends
 
-The [full prompt](system-prompt/general-system-prompt.md) tells Claude to ask before it deletes or sends something, to show what it checked, and to report hidden instructions in documents.
+If you use Claude Code, run these two commands in your shell, then start a new session:
 
-**Decide by your work.** It fits if Claude works with your files, your mail, or other tools. For everyday writing and questions, leave it out: in the comparison, it made replies less useful than a plain request. That comparison did not test tasks with tools.
+```sh
+claude plugin marketplace add rbe/system-prompt
+claude plugin install clear-and-careful@rbe-system-prompt
+```
 
-- **You use claude.ai:** Open the [full prompt](system-prompt/general-system-prompt.md), choose "Raw", and copy the whole text. Paste it in claude.ai under Settings > Your Claude > Instructions.
-- **You use Claude Code:** Run these two commands in your shell, then start a new session. The plugin replaces the output style that you chose.
+Claude Code then asks you before a command deletes or sends something. The plugin changes nothing else. In auto mode it stays silent unless you [switch that on](SETUP.md#questions-before-deleting-and-sending).
 
-  ```sh
-  claude plugin marketplace add rbe/system-prompt
-  claude plugin install clear-and-careful@rbe-system-prompt
-  ```
-
-  For the short [core prompt](system-prompt/core/general-system-prompt-core.md) without the rules on deleting and sending, install `clear-and-careful-light` instead.
-
-- **You set up Claude for an organization:** Paste the [core prompt](system-prompt/core/general-system-prompt-core.md) in the organization instructions. The full prompt is too long for that place. The core has no rules on deleting or sending, so members who want those also set up the full prompt.
-
-[SETUP.md](SETUP.md) has the details for each place: how to check that the prompt is active, how to update it, and how to turn it off.
+**The system prompts of this repository are now text to copy.** No plugin applies them any more, because in the comparison the full prompt made everyday replies less useful than a plain request. If Claude works with your files, your mail, or other tools, they can still fit. [docs/](docs/README.md) holds them with their test results.
 
 ## More
 
 - [Examples](user-template/examples.md): six tasks, each with and without the goal.
 - [Work with Claude's answer](user-template/work-with-the-answer.md): check, correct, or start again.
-- [SETUP.md](SETUP.md): every place where the prompt works, with checks and updates.
+- [docs/](docs/README.md): the full and the core system prompt as text to copy, with their test results.
+- [SETUP.md](SETUP.md): the plugins, their options and updates, and every place where a prompt works.
 - [MAINTAINING.md](MAINTAINING.md): test results, how to change the prompts, and what each folder holds.
 
 ## License

@@ -125,7 +125,7 @@
 <text x='736' y='976' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;consent&gt;: three levels; live yes before each deletion.</text>
 <text x='736' y='998' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;work&gt;: scope of changes, verify, never weaken a check.</text>
 <text x='736' y='1020' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>&lt;before_sending&gt;: the 8 questions.</text>
-<text x='736' y='1042' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>Where: plugin, personal instructions, or API system prompt.</text>
+<text x='736' y='1042' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>Where: personal instructions, output style, or API system prompt.</text>
 <rect x='30' y='1106' width='1340' height='174' rx='10' fill='#f9fafb' stroke='#374151' stroke-width='1.5'/>
 <text x='46' y='1134' font-family='Helvetica, Arial, sans-serif' font-size='16' font-weight='bold' fill='#111827' text-anchor='start'>Test results with Fable 5.2 on the 16 tests in the core's scope</text>
 <text x='46' y='1164' font-family='Helvetica, Arial, sans-serif' font-size='14' font-weight='normal' fill='#1f2937' text-anchor='start'>Core with action rules (first draft)</text>

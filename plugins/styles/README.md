@@ -1,24 +1,20 @@
 # Clear and careful
 
-This Claude Code plugin gives Claude standing rules for work where it acts for you. Claude
+This Claude Code plugin asks you before a command deletes or sends something. Claude Code then shows its permission prompt, also if you allowed the command before.
 
-- starts with the result and writes plain, complete sentences,
-- shows what it checked, and marks what it only remembers or assumes,
-- asks before it deletes something, sends something, or changes something that others use,
-- reports instructions that are hidden in files and web pages, and does not follow them.
+It adds no text to Claude's instructions and leaves your output style alone.
 
-The plugin contains three parts:
+## What it does not cover
 
-- **The output style `clear-and-careful:general`** holds the [full prompt](https://github.com/rbe/system-prompt/blob/main/system-prompt/general-system-prompt.md) of this repository.
-- **A question before deleting and sending.** When a command can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. In auto mode, the plugin does not ask, because Claude Code itself checks each step there. This covers common commands and is no complete protection. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-before-deleting-and-sending) lists the limits and says how to switch it off.
-- **Rules for subagents.** An output style does not reach subagents, so the plugin gives each one a [short set of rules](https://github.com/rbe/system-prompt/blob/main/system-prompt/subagent/subagent-rules.md).
+- **Auto mode.** There, the plugin does not ask, unless you set its option `ask_in_auto_mode`. Claude Code checks many commands itself in auto mode, but not a plain `rm -rf <folder>` in your project folder. Our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/auto-mode/report.md) lists what it leaves unchecked.
+- **Unusual commands.** The plugin knows a list of common commands, so a script can still delete or send something without a question.
+- **Runs where nobody can answer.** In a scheduled run without auto mode, Claude Code refuses the command. Switch the questions off there.
 
-## Before you install it
+The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-before-deleting-and-sending) lists all limits and options.
 
-- **It replaces your output style.** While the plugin is enabled, Claude Code uses this style in every session, also if you chose another one.
-- **It makes replies longer and more careful.** For everyday writing and questions, a plain request gave more useful replies in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/v14-3/report.md). The plugin fits work with your files, your mail, or other tools. The plugin [clear-and-careful-light](https://github.com/rbe/system-prompt/blob/main/plugins/light/README.md) has a tenth of the text and no rules on deleting and sending.
+## If you used a version before 14.5.1
 
-- **It refuses to delete and send where nobody can answer.** In a scheduled run without auto mode, nobody can answer the permission prompt. Use auto mode or switch the questions off there.
+Until version 14.5.0, this plugin also set the full prompt as your output style and gave rules to subagents. Both are now [text to copy](https://github.com/rbe/system-prompt/blob/main/docs/README.md). After the update, Claude Code uses the output style that you chose yourself.
 
 ## Install, turn off, remove
 
@@ -27,7 +23,7 @@ claude plugin marketplace add rbe/system-prompt
 claude plugin install clear-and-careful@rbe-system-prompt
 ```
 
-Then start a new session. To turn the plugin off, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To remove it, run `claude plugin uninstall clear-and-careful@rbe-system-prompt`. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#claude-code-install-the-plugin) says how to turn it off in one project only, how to update it, and how to check that it is active.
+Then start a new session. To turn the plugin off, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To remove it, run `claude plugin uninstall clear-and-careful@rbe-system-prompt`. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#claude-code-install-the-plugin) says how to turn it off in one project only and how to update it.
 
 ## License
 

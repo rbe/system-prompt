@@ -2,8 +2,8 @@
 # "ask", and Claude Code then shows the permission prompt. For every other call it prints
 # nothing, so the user's own permission settings apply.
 #
-# It knows the usual commands, listed in run(). It is a second line of defence behind the
-# rules of the prompt and no complete barrier: a script can delete files without a word here.
+# It knows the usual commands, listed in run(). It is no complete barrier: a script can delete
+# files without a word here.
 # It uses only POSIX awk, so it needs no other program.
 
 { input = input $0 "\n" }

@@ -1,6 +1,6 @@
 {
   "name": "rbe-system-prompt",
-  "description": "General system prompt and user prompt template by rbe",
+  "description": "A question before deleting and sending, and the user prompt template, by rbe",
   "owner": {
     "name": "rbe"
   },
@@ -8,12 +8,7 @@
     {
       "name": "clear-and-careful",
       "source": "./plugins/styles",
-      "description": "Claude writes clearly, shows what it checked, and asks before it deletes or sends something. Replaces your output style in every session while the plugin is enabled"
-    },
-    {
-      "name": "clear-and-careful-light",
-      "source": "./plugins/light",
-      "description": "The short version of clear-and-careful: Claude writes clearly, asks answerable questions, and reports hidden instructions. Install only one of the two"
+      "description": "Asks you before a command deletes or sends something. It adds no text to Claude's instructions and leaves your output style alone"
     },
     {
       "name": "write-prompt",
@@ -23,6 +18,7 @@
   ],
   "renames": {
     "general-system-prompt": "styles",
-    "styles": "clear-and-careful"
+    "styles": "clear-and-careful",
+    "clear-and-careful-light": null
   }
 }

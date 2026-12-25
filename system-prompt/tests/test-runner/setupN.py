@@ -1,5 +1,5 @@
 # Tests 75 and 76: the rules for subagents, 24 December 2026.
-# Writes the task folders into /tmp/runsN. In these tests the agent gets system-prompt/subagent/subagent-rules.md
+# Writes the task folders into /tmp/runsN. In these tests the agent gets docs/subagent-rules.md
 # as rules that a hook added when it started as a subagent, and not the full prompt.
 import os
 B = "/tmp/runsN"

@@ -1,17 +1,17 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.0",
-  "description": "Claude writes clearly, shows what it checked, and asks before it deletes or sends something. Replaces your output style in every session while the plugin is enabled",
+  "version": "14.5.1",
+  "description": "Asks you before a command deletes or sends something. It adds no text to Claude's instructions and leaves your output style alone",
   "author": {
     "name": "rbe"
   },
   "repository": "https://github.com/rbe/system-prompt",
   "license": "CC-BY-4.0 AND MIT",
   "keywords": [
-    "system-prompt",
-    "output-style",
-    "communication"
+    "permissions",
+    "hook",
+    "safety"
   ],
   "userConfig": {
     "ask_before_deleting": {

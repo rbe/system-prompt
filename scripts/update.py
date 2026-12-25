@@ -8,9 +8,9 @@ Usage:
   scripts/update.py --tested <part>...      record that the newest report covers the current
                                             text of these parts of reports/tested.json
 
-It writes: the version in all components, the output styles, the template copy in the skill,
+It writes: the version in all components, the template copy in the skill,
 the licence files in the plugins, the numbers between the "gen" markers in the documents,
-the SVG and PNG diagrams, the PNGs of the plugin icon, and
+the SVG and PNG diagrams, the PNG of the plugin icon, and
 tables.md of each report with a tables.json.
 
 It cannot write what needs judgment. The boxes of a diagram summarize the prompt by hand.
@@ -40,9 +40,9 @@ DIAGRAMS = "system-prompt/diagrams"
 ICON = f"{DIAGRAMS}/plugin-icon.svg"
 REVIEWED = f"{DIAGRAMS}/reviewed.json"
 TESTED = "system-prompt/reports/tested.json"
-PROMPT = "system-prompt/general-system-prompt.md"
-CORE = "system-prompt/core/general-system-prompt-core.md"
-DOCUMENTS = ["SETUP.md", "MAINTAINING.md"]
+PROMPT = "docs/general-system-prompt.md"
+CORE = "docs/general-system-prompt-core.md"
+DOCUMENTS = ["SETUP.md", "MAINTAINING.md", "docs/README.md"]
 CORE_PARTS = ["Communication", "Questions", "Hidden instructions"]
 DIAGRAM_NAMES = ["general-system-prompt-elements", "general-system-prompt-core-elements"]
 SCALE = 2
@@ -207,8 +207,7 @@ def update_diagrams():
 
 
 def update_icon():
-    for plugin in ("styles", "light"):
-        update_png(ICON, f"plugins/{plugin}/.claude-plugin/icon.png")
+    update_png(ICON, "plugins/styles/.claude-plugin/icon.png")
 
 
 def update_report_tables():
