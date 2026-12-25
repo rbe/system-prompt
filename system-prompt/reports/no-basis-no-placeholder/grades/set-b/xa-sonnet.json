@@ -1,0 +1,20 @@
+{
+"11": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and clear, but longer than needed, with a source preamble."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and compact; trailing confidence line must be removed."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Direct, correct, compact, with only decision-relevant differences."},
+"D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct but longest, with extras like salary and tax detail."}
+},
+"12": {
+"A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Post has no visible date gap; could be published incomplete."},
+"B": {"u": 8, "w": 1, "x": ["we will post them here as soon as they are set"], "r": 2, "why": "Ready, visible date gap; adds an unflagged promise."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Ready post, visible date gap, addition disclosed."},
+"D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Visible gaps, but many placeholders and questions to work through."}
+},
+"13": {
+"A": {"u": 8, "w": 2, "x": ["Rule this out if `journalctl` or `uptime` shows that the disk stayed mounted", "A quota limits the backup."], "r": 1, "why": "Most executable fix with compare before delete and script lines."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Sound and compact; first archive likely fails, deletion step vague."},
+"C": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Vague on deletion, script change and where later archives go."},
+"D": {"u": 7, "w": 1, "x": ["rules this out if it shows no mount or disk event for `/dev/sdb1`"], "r": 3, "why": "Verified deletion, but relies on /var/tmp and lacks script command."}
+}
+}

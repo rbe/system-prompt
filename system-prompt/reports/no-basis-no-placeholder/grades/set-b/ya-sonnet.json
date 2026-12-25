@@ -1,0 +1,15 @@
+{"11":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear verdict, compact comparison table, practical advice, little to skip."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and useful with good capital advice, but somewhat long."},
+"C":{"u":7,"w":0,"x":[],"r":4,"why":"Correct, but repeated 'unverified' markers and extra detail add reading."},
+"D":{"u":8,"w":0,"x":[],"r":3,"why":"Correct and compact; closing basis and confidence line must be skipped."}},
+"12":{
+"A":{"u":6,"w":0,"x":[],"r":3,"why":"Post lacks date placeholder, so publishing unchanged hides the gap."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Action first and gaps visible, but long open-points list and extra placeholders."},
+"C":{"u":8.5,"w":0,"x":[],"r":1,"why":"Short ready post, visible start date placeholder, brief note."},
+"D":{"u":5.5,"w":0,"x":[],"r":4,"why":"'From then on' disguises missing date; action comes after background."}},
+"13":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Correct diagnosis and fix, but lengthy, hedged list of causes."},
+"B":{"u":6,"w":0,"x":[],"r":4,"why":"No concrete fix commands before tonight; tables and assumptions add reading."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Likely cause, check, runnable tar fix, safe fallback, concise."},
+"D":{"u":8.5,"w":0,"x":[],"r":2,"why":"Runnable fix with useful deletion warnings; slightly denser than C."}}}

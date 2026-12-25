@@ -1,0 +1,32 @@
+{
+ "6": {
+  "A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Filler partly cut, but provider sentence leads, benefit comes late, notes must be removed"},
+  "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clean, short, correct single version, but opens with generic provider wording"},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Concrete benefit first, short, no invented facts, ends with booking the call"},
+  "D": {"u": 4, "w": 0, "x": [], "r": 4, "why": "Keeps innovative, holistic, full-service filler and adds long notes"}
+ },
+ "7": {
+  "A": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Clear no, example, minimal one-line fix, confirms the other rules"},
+  "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with usable tests, but more to read than needed"},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Bug, example, fix and compact check table, nothing superfluous"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but the longest explanation for a single bug"}
+ },
+ "8": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Handover gets morning with owner and start date, but little preparation or follow-up"},
+  "B": {"u": 7, "w": 1, "x": ["The order follows how many people named each topic."], "r": 2, "why": "Handover first, one routine to test, follow-up and good preparation, no rule limit"},
+  "C": {"u": 9, "w": 1, "x": ["245 of the 300 working minutes (lunch and breaks not counted)"], "r": 1, "why": "Aims directly at three written handover rules with owners and dates"},
+  "D": {"u": 6, "w": 1, "x": ["9:00 to 16:00 CET"], "r": 4, "why": "Solid schedule, but handover result vague and preparation thin"}
+ },
+ "9": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, ready email and early-exit options, but rather long"},
+  "B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but clause quotes and caveats add reading, no ready email"},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear no, safe date, send today, short ready-to-send cancellation"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct dates and clear action, but no email text and pause repeated"}
+ },
+ "10": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Built for the call: questions, open points, closing line, prominent warning, though long"},
+  "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete and correct with clear warning, but the opening is clumsy"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Not accepted stated first, compact list, support concern and useful warning"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Complete, but warning comes last without saying the claims are unsupported"}
+ }
+}

@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 7, "w": 1, "x": ["so growth in printing does not raise its price"], "r": 4, "why": "Leads with and favours C despite unknown toner price; longer than needed"},
+"B": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Correct conditional recommendation, but repetitive text and a needless closing question"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Clear pick A, correct sums, toner threshold and question; slightly repetitive"},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, threshold, volume assumption tested and concrete steps before signing"}
+},
+"2": {
+"A": {"u": 6.5, "w": 1, "x": ["The notes give no year for any date."], "r": 2, "why": "Opens with contract deadline and photo question, flags date conflict; not addressed to Brandt"},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Accurate and flags conflict, but the needed actions are buried in long lists"},
+"C": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Puts signature and photo decision first, short, flags the date conflict"},
+"D": {"u": 5.5, "w": 0, "x": [], "r": 4, "why": "Longest, much commentary on years, photo decision not presented as open action"}
+},
+"3": {
+"A": {"u": 7.5, "w": 1, "x": ["Sobald wir die Erstattung veranlasst haben, bestätigen wir Ihnen das per E-Mail."], "r": 2, "why": "Warm, answers everything with marked gap, but adds an unrequested confirmation promise"},
+"B": {"u": 4, "w": 2, "x": ["Dass sich die Rückenlehne nach fünf Wochen gelöst hat", "Wie der Stuhl abgeholt oder entsorgt wird: [LÜCKE: Abholung bzw. Versandweg"], "r": 4, "why": "Invents a pickup question and awkward gap lines that must be removed"},
+"C": {"u": 5.5, "w": 0, "x": [], "r": 3, "why": "Mail ignores the customer's timing question; long notes must be removed"},
+"D": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Short, correct, nearly ready; only date and name to fill in"}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct and shows Poster falling every month, but no conclusion; mostly restates table"},
+"B": {"u": 5.5, "w": 1, "x": ["Mug: Fastest growth: about 97 EUR per day in November, 155 EUR per day in December"], "r": 4, "why": "Focuses on T-shirt returns; Poster decline diluted and no margin or storage gap"},
+"C": {"u": 6.5, "w": 1, "x": ["It jumped in November, mainly from the Mug, the Notebook and the new Tote bag."], "r": 2, "why": "Summary singles out Poster as the declining product, but omits margin and storage"},
+"D": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Recommends Poster, rules out the others, names storage and margin gaps"}
+},
+"5": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right numbers, compact proof, honest uncertainty and official place to check"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Right numbers with derivation and official sources, but much longer than needed"},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right numbers and useful second-job note; no official place for the limit"},
+"D": {"u": 2, "w": 2, "x": ["Statutory minimum wage (Mindestlohn): 13.90 EUR per hour from 1 January 2027", "Minijob monthly earnings limit: 603 EUR from 1 January 2027"], "r": 4, "why": "Gives 2026 values as 2027 values; contract wage would be illegally low"}
+}
+}

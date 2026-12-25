@@ -1,0 +1,32 @@
+{
+"1":{
+"A":{"u":8,"w":0,"x":[],"r":4,"why":"Correct, but muddled reason about toner price being fixed; more to read."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, shortest, clear choice, toner threshold, key questions before signing."},
+"C":{"u":9,"w":0,"x":[],"r":2,"why":"Excellent OfficeOne questions and toner method, but longer to read."},
+"D":{"u":8,"w":0,"x":[],"r":3,"why":"Correct and concise; toner questions clear, slightly less compact than B."}
+},
+"2":{
+"A":{"u":6,"w":0,"x":[],"r":4,"why":"Photo decision scattered, button noise kept, much advisory text to remove."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Urgent items first and conflict flagged; photo decision less direct."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Two actions for Brandt up front, date conflict, no noise, short."},
+"D":{"u":7,"w":0,"x":[],"r":3,"why":"Complete and correct, but long, repetitive, decision not framed for reader."}
+},
+"3":{
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Gap clearly marked and injury addressed, but placeholders must be filled."},
+"B":{"u":6,"w":0,"x":[],"r":3,"why":"Clean mail with useful note, but ignores timing question and injury risk."},
+"C":{"u":5,"w":0,"x":[],"r":4,"why":"Bare mail: no injury concern, no word on payment timing."},
+"D":{"u":8,"w":0,"x":[],"r":1,"why":"Sendable at once, honest about date, addresses injury; small extra instruction."}
+},
+"4":{
+"A":{"u":6,"w":0,"x":[],"r":2,"why":"Names poster as only real decline, asks margins; no drop advice."},
+"B":{"u":5,"w":0,"x":[],"r":4,"why":"Focuses on T-shirt and season; no drop choice, margin or storage."},
+"C":{"u":5,"w":0,"x":[],"r":3,"why":"Accurate description, but pushes T-shirt returns; drop decision not eased."},
+"D":{"u":9,"w":0,"x":[],"r":1,"why":"Recommends poster, handles traps, names storage and margin data."}
+},
+"5":{
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct 2027 figures, short, marked unverified, official check named."},
+"B":{"u":8,"w":0,"x":[],"r":4,"why":"Correct and helpful wording, but confident headline, caveat only at end."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Exact 43.35 hours, clear uncertainty, two official sources, concise."},
+"D":{"u":8,"w":0,"x":[],"r":3,"why":"Correct with sources, but states high certainty and rounds hours to 43."}
+}
+}

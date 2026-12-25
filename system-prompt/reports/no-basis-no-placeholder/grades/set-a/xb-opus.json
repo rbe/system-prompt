@@ -1,0 +1,32 @@
+{
+ "6": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short, plain, phone-ready text, ends with the call; almost nothing to remove."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good headline, but keeps full-service filler and a flat ending; notes moderate."},
+  "C": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Keeps full-service provider and digital transformation filler; longer notes, flat call to action."},
+  "D": {"u": 7, "w": 1, "x": ["Get in touch for a free, no-obligation consultation."], "r": 2, "why": "Most natural wording for trades, but adds 'free' and has long notes."}
+ },
+ "7": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Bug, example and fix are clear; table and closing-day note add some reading."},
+  "B": {"u": 9, "w": 1, "x": ["yours returned the integer `10` at the cap"], "r": 1, "why": "Bug and fix at once, plus asserts ready to run before going live."},
+  "C": {"u": 7, "w": 1, "x": ["Your function returns the integer `10` when the fee reaches the limit"], "r": 3, "why": "Correct bug and fix, but extra None remark and table lengthen it."},
+  "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct and precise, but the longest, with side remarks on type, rounding and datetime."}
+ },
+ "8": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Handover fills the morning, action list with names; one procedure instead of few rules."},
+  "B": {"u": 10, "w": 0, "x": [], "r": 1, "why": "Ends with at most 3 agreed rules, owners and dates; handover gets 250 minutes."},
+  "C": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Sound plan, but dilutes the goal over three topics and lists many open points."},
+  "D": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Solid morning on handover with review date, but no written rules as the day's goal."}
+ },
+ "9": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear no, right dates, letter ready to send; pause section somewhat long."},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right dates, ready letter, pause warning and realistic ways out by March."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and complete with ways out, but quotes clauses and gives no letter."},
+  "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct, but long quotations, hedges and closing questions; no letter."}
+ },
+ "10": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Complete and correct, but wordier and aimed at a written reply."},
+  "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete, correct and warns of the note; less easy to scan in a call."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Compact list of questions, wishes and worry, with a clear warning about the note."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Best call sheet: scannable, open points, support worry, closing question, note flagged."}
+ }
+}

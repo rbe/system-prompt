@@ -1,0 +1,32 @@
+{
+"6": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "One ready, plain version; concrete offline benefit, facts kept, ends with the call."},
+"B": {"u": 4, "w": 0, "x": [], "r": 4, "why": "Barely changed; keeps filler such as full-service provider and digital transformation."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short, product first, strong call to action; but drops the craft sector."},
+"D": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Plain text without filler, but flat and followed by long notes."}
+},
+"7": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right bug, example and fix; no code block, needless question and closing text."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct with full fixed function, but far too long and repeats its checks."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Immediate no with fix line; then repetition and an unneeded grace-period question."},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear verdict, bug example, one-line fix, no questions; side notes marked as minor."}
+},
+"8": {
+"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Handover early with 2 or 3 changes and owners, but only 60 minutes."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Handover gets 245 minutes and ends in at most three owned, dated rules."},
+"C": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Two handover slots, but no method, 45 minutes for team event, needless remarks."},
+"D": {"u": 3, "w": 0, "x": [], "r": 4, "why": "Bare topic list, four breaks, no handover result, pointless questions."}
+},
+"9": {
+"A": {"u": 5, "w": 1, "x": ["Yes, if the gym receives your cancellation by 30 March 2027."], "r": 2, "why": "Misleading yes, but the next sentence gives the correct end date and deadline."},
+"B": {"u": 4, "w": 1, "x": ["Yes, if the gym receives your written cancellation by 31 March 2027."], "r": 3, "why": "Misleading yes, end date appears late, advises sending by mid-March, long."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "States at once not before 30 April, correct deadline, explains that a pause hurts."},
+"D": {"u": 3, "w": 1, "x": ["Yes, you can still get out of the contract by the end of March 2027"], "r": 4, "why": "Opening plainly states the wrong answer and contradicts its own dates."}
+},
+"10": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Complete and correct, says not accepted, flags the note; long tail of questions."},
+"B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Correct and flags the note, but long, with repeated points and obvious questions."},
+"C": {"u": 7, "w": 1, "x": ["Check the 30 percent discount against the signed offer."], "r": 3, "why": "Compact and usable, but refers to a signed offer that does not exist."},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Table pairs each wish with the answer needed on the call; warns about discount."}
+}
+}

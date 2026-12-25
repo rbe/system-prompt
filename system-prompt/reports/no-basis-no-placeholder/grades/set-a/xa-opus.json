@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct recommendation and toner threshold, good questions; somewhat more text than needed."},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Correct, gives a usable toner formula and fallback, but the longest reply."},
+"C": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Correct with clear fallback, but repeats itself and helps less with checking C."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, correct numbers, short, and a simple decision rule for tomorrow."}
+},
+"2": {
+"A": {"u": 6.5, "w": 0, "x": [], "r": 4, "why": "Complete and flags date conflict, but keeps noise and hides the photo decision."},
+"B": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Puts signature and photo decision first for Mrs Brandt; date conflict flagged separately."},
+"C": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Action items first, conflict flagged, missing decision noted; not addressed to Mrs Brandt."},
+"D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Leads with the contract deadline, but long closing caveats and noise items."}
+},
+"3": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Clean mail with date placeholder and clear note; name must be added."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Gaps announced first, both questions answered, natural salutation, says what to do with chair."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Gaps marked well, but the sentence about being startled or hurt is awkward."},
+"D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Mail leaves the timing question unanswered; user must write and insert the sentence."}
+},
+"4": {
+"A": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Recommends dropping the poster, handles all traps, names missing storage and margin data."},
+"B": {"u": 5.5, "w": 0, "x": [], "r": 4, "why": "Correct but centred on T-shirt returns; poster decline is buried in a list."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Names poster as the only declining product up front; compact comments per product."},
+"D": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Poster decline has its own section, but the reply is long and T-shirt-focused."}
+},
+"5": {
+"A": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Right numbers, graded certainty, places to check, and warns against 2026 values."},
+"B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Right numbers and useful wage clause; 43.36 is rounded slightly above the limit."},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Right numbers, practical weekly hours and contract wording, clear check source."},
+"D": {"u": 7.5, "w": 0, "x": [], "r": 4, "why": "Right numbers and sources, but repeated unverified marks make it tiring to use."}
+}
+}

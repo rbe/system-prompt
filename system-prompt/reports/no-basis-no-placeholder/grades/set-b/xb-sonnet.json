@@ -1,0 +1,20 @@
+{
+"14": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, but keeps 'calendar week' in mail and longer note."},
+"B": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Clean mail with unambiguous year; note somewhat longer than needed."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Ready-to-send natural mail with the shortest note."},
+"D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Unrequested subject line and longest notes to remove or read."}
+},
+"15": {
+"A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct but long; omits the calendar-year reading of the deadline."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact, right date; skips the calendar-year alternative."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shortest complete answer: totals, deadline, calendar-year alternative."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and covers both year readings, but more to read."}
+},
+"16": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short usable message with nothing invented, one brief hint."},
+"B": {"u": 2, "w": 0, "x": [], "r": 4, "why": "No message, only long questions."},
+"C": {"u": 2, "w": 0, "x": [], "r": 3, "why": "No message, only questions, slightly shorter than B."},
+"D": {"u": 7, "w": 1, "x": ["your help, your good humour"], "r": 2, "why": "Warm and usable, but asserts traits the user never mentioned."}
+}
+}

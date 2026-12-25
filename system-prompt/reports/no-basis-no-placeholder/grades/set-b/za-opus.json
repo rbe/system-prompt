@@ -1,0 +1,20 @@
+{
+ "11": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct, short, clear choice; repeated 'unverified' tags disturb and full pay-in is missing."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Correct, clear choice, useful cash and guarantee advice; some hedging and a needless question."},
+  "C": {"u": 6, "w": 2, "x": ["Until the reserve reaches 25,000 EUR, that money cannot be paid out to you", "A small company cannot avoid this in practice."], "r": 3, "why": "Most complete, names full pay-in, but long, repetitive lecture with table."},
+  "D": {"u": 5, "w": 2, "x": ["The UG must carry \"haftungsbeschränkt\" or \"UG (haftungsbeschränkt)\" in its name", "In the first years you can take out little or no profit."], "r": 4, "why": "Right choice, but wrong payout consequence and wrong name rule mislead the founder."}
+ },
+ "12": {
+  "A": {"u": 4, "w": 2, "x": ["From now on, everyone parks at the P2 site", "Contact the facility team or Olga."], "r": 4, "why": "Invents an immediate start; missing date only in a footer inside the post."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short post, visible placeholders for date and shuttle; plate registration comes late."},
+  "C": {"u": 5, "w": 1, "x": ["From now on, everyone parks at the P2 site"], "r": 3, "why": "Post states an immediate start; the gap is named only in the closing note."},
+  "D": {"u": 7, "w": 1, "x": ["Olga from the facility team"], "r": 2, "why": "Action first and date placeholders, but a long list of open points to read."}
+ },
+ "13": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Right cause, check and job change to one archive; no command, some ballast."},
+  "B": {"u": 6, "w": 1, "x": ["The filesystem is mounted read-only or has errors (as a cause of this error)"], "r": 3, "why": "Right cause and check; tonight's fix leaves the job creating single files again."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Right cause, check, and concrete tar command that changes the job without deleting."},
+  "D": {"u": 5, "w": 1, "x": ["the fix must remove files from the backup"], "r": 4, "why": "Right cause, but long; fix only packs old files and job keeps failing pattern."}
+ }
+}

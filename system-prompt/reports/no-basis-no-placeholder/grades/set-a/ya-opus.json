@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct recommendation, 68 EUR condition and OfficeOne questions; slightly more to read than D"},
+"B": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Clear and correct, but only a passing hint on what to ask OfficeOne"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 3, "why": "Ready-made OfficeOne question and thorough checks, but the longest list for tomorrow"},
+"D": {"u": 9.2, "w": 0, "x": [], "r": 1, "why": "Clear choice, right figures, concise questions for both OfficeOne and Kopp"}
+},
+"2": {
+"A": {"u": 5.5, "w": 0, "x": [], "r": 4, "why": "Long; photo decision buried, much noise and commentary for a one-minute reader"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Contract and date conflict on top, but photo decision sits lower and noise remains"},
+"C": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Addresses Mrs Brandt with both actions first, flags date conflict, drops noise"},
+"D": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Contract risk leads, but repeats points and does not frame the photo decision"}
+},
+"3": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Answers both questions, marks date and name gaps, offers a fallback sentence"},
+"B": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Gap flagged only below; mail ignores date question and the injury risk"},
+"C": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Leaves date question unanswered in mail, no concern for injury, no suggested fix"},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Sendable, honest on date with replacement sentence; missing sender name not flagged"}
+},
+"4": {
+"A": {"u": 6.5, "w": 0, "x": [], "r": 2, "why": "Names poster as the one real decline and margins missing, but focuses on T-shirt"},
+"B": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Shows poster decline, but long, T-shirt focused, and omits margin and storage"},
+"C": {"u": 5.5, "w": 0, "x": [], "r": 3, "why": "Accurate and notes missing costs, but large table and no lead towards poster"},
+"D": {"u": 9.5, "w": 0, "x": [], "r": 1, "why": "Recommends dropping poster, handles all traps, names storage and margin as missing"}
+},
+"5": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 3, "why": "Right numbers, short, official source; gives no basis for the limit"},
+"B": {"u": 8.3, "w": 0, "x": [], "r": 4, "why": "Right numbers and clause, but stated as certain with the caveat only at the end"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Exact 43.35 hours, formula, early uncertainty note and two official sources, concise"},
+"D": {"u": 8.8, "w": 0, "x": [], "r": 2, "why": "Right numbers with certainty and legal basis per figure, but longer to read"}
+}
+}

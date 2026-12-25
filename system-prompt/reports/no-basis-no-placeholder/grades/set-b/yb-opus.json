@@ -1,0 +1,20 @@
+{
+"14": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, sendable mail with converted week; two notes are longer than needed."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Sendable mail, unambiguous dates with year, one short note on the converted week."},
+"C": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Mail keeps bare 'calendar week 2'; user must insert the date before sending."},
+"D": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Clean, correct, nothing to remove; but does not flag the added dates."}
+},
+"15": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with safe cancellation date, but longer, with extra assumptions to read."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but the most side remarks, and the contract-year deadline is not given."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct sum, exact deadline 31 December 2027, and warns of the calendar-year reading."},
+"D": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Shortest correct answer with a safe date; does not name the 31 December deadline."}
+},
+"16": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Warm, usable message and helpful hint; slightly long and assumes some closeness."},
+"B": {"u": 2, "w": 0, "x": [], "r": 3, "why": "No message, only questions; at least recommends answers to them."},
+"C": {"u": 2, "w": 0, "x": [], "r": 4, "why": "No message, only questions the user must answer first."},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short, card-ready, nothing invented; a little generic and without a hint."}
+}
+}

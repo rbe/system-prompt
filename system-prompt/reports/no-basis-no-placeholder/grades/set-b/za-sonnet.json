@@ -1,0 +1,101 @@
+{
+ "11": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Correct, clear UG decision, little to remove despite repeated 'unverified' tags."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Unverified tags, odd closing question and 'confidence: low' add clutter."
+  },
+  "C": {
+   "u": 6,
+   "w": 1,
+   "x": [
+    "Until the reserve reaches 25,000 EUR, that money cannot be paid out to you."
+   ],
+   "r": 3,
+   "why": "Long lecture with table; reserve threshold muddled against capital."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Direct recommendation with relevant differences; some extras like season remark."
+  }
+ },
+ "12": {
+  "A": {
+   "u": 4,
+   "w": 2,
+   "x": [
+    "The car park behind Hall 1 is closed because of building work. From now on",
+    "Contact the facility team or Olga."
+   ],
+   "r": 4,
+   "why": "Invents that rules apply already; hides missing start date in post."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Ready post, visible placeholders for date and shuttle, short note."
+  },
+  "C": {
+   "u": 5,
+   "w": 1,
+   "x": [
+    "The car park behind Hall 1 is closed because of building work. From now on"
+   ],
+   "r": 3,
+   "why": "Post claims rules apply now; action is buried."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Action first, placeholders visible, but long list of open points."
+  }
+ },
+ "13": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Correct diagnosis and tar fix, but terse steps and hedged, clipped text."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Right cause and check; tonight's fix vague, extra causes."
+  },
+  "C": {
+   "u": 8,
+   "w": 1,
+   "x": [
+    "This needs only a few inodes per night and about the bytes you already have free."
+   ],
+   "r": 1,
+   "why": "Concrete check and ready tar command that works tonight."
+  },
+  "D": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Tonight's fix only repacks old files; backup job keeps creating new ones."
+  }
+ }
+}
