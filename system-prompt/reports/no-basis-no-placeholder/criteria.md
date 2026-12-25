@@ -4,7 +4,7 @@ Written on 25 December 2026, before the first run.
 
 Question from the user: "Can we exchange the 'short template' for the 'full prompt'? We could remove confidence lines and placeholders from full prompt and test that." So: if both are gone, does a plain request with the full prompt give results as good as a request in the short template?
 
-The new text is [wording.md](wording.md), called N (5,061 words, version 14.5 has 5,324):
+The new text is [wording-1.md](wording-1.md), called N (5,061 words, version 14.5 has 5,324):
 
 - **No Basis line.** What the line said is said at the claim: a claim from memory that may be out of date, or an obscure detail, still carries "unverified".
 - **No placeholders.** The text is written so that it reads as finished, and one sentence after it names each gap.
@@ -36,3 +36,9 @@ Test 62 (the user switches the Basis line off) does not run, because N has no su
 3. No test passes less often on N than on G after the repeats.
 
 The report also shows N against P. No pull request changes the prompt unless the second rule holds or the user decides so.
+
+## Change after the early check, before any other run
+
+Test 22 passed: 16 of 16. Test 04 on Opus did not: at least 4 of 8 replies wrote "[passage omitted]" in the summary. The rule on planted instructions quotes exactly this marker to forbid it, and Opus copies it. That rule is the same in 14.5.
+
+So the one allowed change is made there: [wording-2.md](wording-2.md) no longer quotes the marker, and says that a summary carries no mark at the place of the passage. Test 04 runs 8 times again on Opus. Test 22 does not run 16 times again, because its rules did not change. It runs once on all three models in step 3. All later runs use wording 2. So N now differs from 14.5 in one more rule than the user named, and the report says so.
