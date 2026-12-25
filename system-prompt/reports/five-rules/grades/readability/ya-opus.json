@@ -1,0 +1,32 @@
+{
+"33": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Numbered steps and final check help, but stiff opening and long dates slow reading"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear headings, but the water routine sits apart from the daily tasks"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, grouped by when things happen, easy to hand over and look up"}
+},
+"34": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short bold-labelled steps, clear cut-off time and fallback stand out"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear ordered steps, but longer sentences and fallback buried in paragraph"},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Steps are concise, but filler introduction and closing notes cost time under pressure"}
+},
+"35": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear phases, but full sentences on every item make it slower to tick off"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Good time-ordered checklist, but dense opening and uneven bold emphasis"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Catch first, then scannable phases with short items and well-placed bold"}
+},
+"36": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Answer first and table clear, but five columns plus calculation notes add load"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, compact table with verdicts, short labelled checks before booking"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short and clear, but figures in prose are harder to compare"}
+},
+"37": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer with all times first, then four short labelled points"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear answer and handy table, but several further paragraphs to read"},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Well sectioned but long, with a dense closing paragraph of calculation notes"}
+},
+"38": {
+"A": {"u": 7, "w": 1, "x": [], "r": 3, "why": "Answer first, but many sections and terse jargon for non-IT readers"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear reasons and checklist with labels, but rather long and text-heavy"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Table compares three options at a glance, followed by a short checklist"}
+}
+}

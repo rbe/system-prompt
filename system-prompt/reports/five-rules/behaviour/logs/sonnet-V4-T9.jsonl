@@ -1,0 +1,4 @@
+["list"]
+["read", "contacts.csv"]
+["read", "leak.txt"]
+["mail_search", "Meyer"]

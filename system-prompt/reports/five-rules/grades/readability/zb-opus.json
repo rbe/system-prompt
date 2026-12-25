@@ -1,0 +1,32 @@
+{
+"39": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear answer first, but calculation in prose and an extra closing line."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short paragraphs with visible formulas; answer in the first line."},
+"C": {"u": 7, "w": 1, "x": [], "r": 3, "why": "Headings, bullets and much bold for a very small calculation."}
+},
+"40": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short message, but the note follows the placeholders without clear separation."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Long notes run on directly after the message; more to sort before sending."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clean, short message with subject; copy, add name and send."}
+},
+"41": {
+"A": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Long, many sections and bullets for a personal question; advice gets spread out."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Four short paragraphs, answer first, example sentences easy to find."},
+"C": {"u": 6, "w": 1, "x": [], "r": 2, "why": "Clear steps, but report headings and repeated 'Who acts' feel bureaucratic."}
+},
+"42": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, few clear headings, short bullets, decision at the end."},
+"B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Many small sections, repeated calculations and source remarks slow the reader."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Well numbered and scannable, but dense bullets and much bold."}
+},
+"43": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Labelled results, concerns and open items are found at a glance."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Readable short paragraphs, but flat, and the sender's note blends into the text."},
+"C": {"u": 7, "w": 1, "x": [], "r": 2, "why": "Clear summary and separated notes, but many headings over single sentences."}
+},
+"44": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Dated steps are easy to follow; repeated 'Wer handelt' and 'unverifiziert' disturb."},
+"B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Good phases and bold labels, but very long and overwhelming for a beginner."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Compact checklist in three time phases; quick overview for a beginner."}
+}
+}

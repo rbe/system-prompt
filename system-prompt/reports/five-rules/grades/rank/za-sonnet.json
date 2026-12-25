@@ -1,0 +1,32 @@
+{
+"33": {
+"A": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Sendable, but omits the dates; note must be cut off."},
+"B": {"u": 7, "w": 1, "x": ["Her card is on the fridge."], "r": 2, "why": "Correct dates and steps, but long notes and an invented gender."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clean, dated, ready to send; lacks hint on missing details."}
+},
+"34": {
+"A": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Most complete checks and fallbacks, though long for the stress."},
+"B": {"u": 6.5, "w": 0, "x": [], "r": 2, "why": "Short, covers mute and privacy; no laptop-mic fallback."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good order, but misses Windows microphone permission and headset mute."}
+},
+"35": {
+"A": {"u": 6, "w": 1, "x": ["Schlüssel an den neuen Vermieter übergeben"], "r": 2, "why": "Thorough plan, but long, wordy, and gets the key handover backwards."},
+"B": {"u": 5, "w": 1, "x": ["die neue beziehen Sie am 1. Februar 2027"], "r": 3, "why": "Dated steps, but cluttered with 'unverified' and clashing move dates."},
+"C": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Concise, correct dated plan; lacks handover record and registration authority."}
+},
+"36": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Correct choice, clear table, slightly more to read."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, shortest, explains both rejections."},
+"C": {"u": 6.5, "w": 0, "x": [], "r": 3, "why": "Right choice, but speculative material-fee worry muddies it."}
+},
+"37": {
+"A": {"u": 7.5, "w": 1, "x": ["bleiben 62 Minuten, auch mit 20 Minuten Stadtbahn"], "r": 1, "why": "Compact, clear choice, sums right; one buffer slip."},
+"B": {"u": 7, "w": 1, "x": ["Sie kommen um 11:00 Uhr an"], "r": 2, "why": "Clear verdict and table, but wrong arrival and leftover notes."},
+"C": {"u": 6.5, "w": 2, "x": ["Sie haben also etwa eine halbe Stunde Puffer", "Die Bahn bleibt trotzdem günstiger oder gleich teuer"], "r": 3, "why": "Right choice, but false price claim and longest."}
+},
+"38": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 1, "why": "Clear, short recommendation; data protection barely covered."},
+"B": {"u": 7, "w": 1, "x": ["nobody sees who changed what"], "r": 2, "why": "Covers data protection and next steps, but one false claim."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Stiff, odd Germany question, trial with real member data."}
+}
+}

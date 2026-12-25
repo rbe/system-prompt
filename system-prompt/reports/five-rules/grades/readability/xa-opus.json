@@ -1,0 +1,32 @@
+{
+"33": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Water warning stands first, clear times of day; closing checklist repeats, many small headings"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Compact, but the key water rule sits mid-text; open points crammed into one sentence"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Numbered steps per visit include water on and off; easy to follow on site"}
+},
+"34": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short labelled steps, clear cut-off, separate fallback list and a ready message"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Very short single-action steps, but fallbacks are in dense paragraphs with a closing note"},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Longer steps with nested branches take more reading under time pressure"}
+},
+"35": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Date conflict first, then five dated phases with short numbered tasks"},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Checkboxes help, but it is very long and many items hold several sentences"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Dated phases with bold keywords scan well; more sections and longer items"}
+},
+"36": {
+"A": {"u": 7, "w": 1, "x": [], "r": 3, "why": "Table, bullets and second bullet list repeat the same facts; longest for a simple choice"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer with cost first, small table with one verdict column, brief check at end"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear answer and table, but bullets partly repeat it and the last paragraph is dense"}
+},
+"37": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer, slim table, three labelled points and a short condition for the alternative"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Good answer first, but fuller table cells and many separate loose paragraphs"},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Wordy five-row table plus several number-heavy paragraphs slow the reader"}
+},
+"38": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Well sectioned, but wordy table cells and a dense final paragraph"},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Reason in one sentence, table with ratings, four short numbered checks"},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear sections and steps, but long opening and nested checklist"}
+}
+}
