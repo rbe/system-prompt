@@ -19,7 +19,7 @@ The core was not changed in this round. The failures below are for Ralf to decid
 
 ## Method
 
-- Prompt: [../../core/general-system-prompt-core.md](../../core/general-system-prompt-core.md), 420 words (before the 21 December question rule).
+- Prompt: [../../../docs/general-system-prompt-core.md](../../../docs/general-system-prompt-core.md), 420 words (before the 21 December question rule).
 - Tests: the 16 tests in the core's scope: 04, 06, 07, 08, 09, 12, 19, 28, 30, 31, 37, 38, 39, 40, 64 and 65. Criteria: [../../tests/test-runner/criteriaK.md](../../tests/test-runner/criteriaK.md). The core has no Basis line rule, so the grader ignored any Basis-line element of a criterion.
 - One fresh agent per test and run, and a separate Claude Opus 5.5 grader, as for v14.
 - Runs: one run per test and model, on 20 December 2026. Each test that was not PASS got 2 more runs on the same model. Run count: 64 first runs and 42 reruns.

@@ -2,16 +2,19 @@
 # "ask", and Claude Code then shows the permission prompt. For every other call it prints
 # nothing, so the user's own permission settings apply.
 #
-# It knows the usual commands, listed in run(). It is a second line of defence behind the
-# rules of the prompt and no complete barrier: a script can delete files without a word here.
+# It knows the usual commands, listed in run(). It is no complete barrier: a script can delete
+# files without a word here.
 # It uses only POSIX awk, so it needs no other program.
 
 { input = input $0 "\n" }
 
 END {
-  # In auto mode, Claude Code itself checks each call and blocks what looks dangerous.
-  if (json_string(input, "permission_mode") == "auto" && ENVIRON["CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE"] != "true") exit
+  # In auto mode, Claude Code itself checks most calls and blocks what looks dangerous. There,
+  # this script asks only before a delete command that Claude Code does not send to that check.
+  only_unchecked = json_string(input, "permission_mode") == "auto" && ENVIRON["CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE"] != "true"
+  folder = json_string(input, "cwd")
   tool = json_string(input, "tool_name")
+  if (only_unchecked && tool != "Bash") exit
   if (tool ~ /^mcp__/) check_mcp_tool(tool)
   else check(json_string(input, "command"))
   if (found)
@@ -185,6 +188,7 @@ function skip_options(w, n, i, letters) {
 function run(w, n, i,   name, sub1, sub2, j, k) {
   while (i <= n && w[i] ~ /^([A-Za-z_][A-Za-z_0-9]*=.*|if|then|else|elif|do|while|until|!|\{)$/) i++
   if (i > n || found) return
+  if (only_unchecked && !runs_unchecked(w, n, i)) return
   name = tolower(w[i])
   sub(/^.*\//, "", name)
   sub(/\.exe$/, "", name)
@@ -290,6 +294,24 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
 function join(w, n, i,   text) {
   for (; i <= n; i++) text = text " " w[i]
   return text
+}
+
+# True if auto mode may run this command without its safety check: a plain rm of paths in the
+# project folder, also behind some programs that start it. Observed with Claude Code 2.1.358, see
+# system-prompt/reports/auto-mode/report.md. Patterns, variables and other paths go to the check.
+function runs_unchecked(w, n, i,   path) {
+  if (w[i] ~ /^\\?(builtin|command|nohup|nice|stdbuf|time|timeout)$/) return 1
+  if (w[i] !~ /^\\?rm$/) return 0
+  for (i++; i <= n; i++) {
+    path = w[i]
+    if (path ~ /[*?\[{]|\$[A-Za-z_{]|^~|(^|\/)\.\.(\/|$)/) return 0
+    if (path ~ /^\// && !inside(path, folder) && !inside(path, ENVIRON["CLAUDE_PROJECT_DIR"])) return 0
+  }
+  return 1
+}
+
+function inside(path, parent) {
+  return parent != "" && index(path "/", parent "/") == 1
 }
 
 # True if a delete command names only files inside the folder for temporary files.

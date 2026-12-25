@@ -1,14 +1,18 @@
 CLAUDE_DIR := $(HOME)/.claude
 USER_CLAUDE_MD := $(CLAUDE_DIR)/CLAUDE.md
-CORE_PROMPT := system-prompt/core/general-system-prompt-core.md
+CORE_PROMPT := docs/general-system-prompt-core.md
 MARKETPLACE := rbe-system-prompt
-# For the short version: make install-plugin NAME=clear-and-careful-light
+# For the skill of the template: make install-plugin NAME=write-prompt
 NAME := clear-and-careful
 PLUGIN := $(NAME)@$(MARKETPLACE)
 
-MODELS := haiku sonnet opus
+STYLE := $(CLAUDE_DIR)/output-styles/general-system-prompt.md
+FULL_PROMPT := docs/general-system-prompt.md
 
-.PHONY: setup install-core-prompt install-plugin update-plugin uninstall-plugin check-plugins eval-plugin
+MODELS := haiku sonnet opus
+RUNS := 2
+
+.PHONY: setup install-core-prompt install-full-prompt install-plugin update-plugin uninstall-plugin check-plugins test-auto-mode
 
 setup:
 	@mkdir -p "$(CLAUDE_DIR)"
@@ -19,6 +23,17 @@ install-core-prompt: setup
 	  cp "$(CORE_PROMPT)" "$(USER_CLAUDE_MD)"; \
 	else \
 	  echo "ERROR: Core prompt not installed, $(USER_CLAUDE_MD) exists" >&2; \
+	  exit 1; \
+	fi
+
+# Claude Code uses the prompt only after you choose the style under /config.
+install-full-prompt: setup
+	@if [ ! -e "$(STYLE)" ]; then \
+	  mkdir -p "$(CLAUDE_DIR)/output-styles"; \
+	  { printf '%s\n' '---' 'name: general-system-prompt' 'description: Full prompt of rbe/system-prompt' 'keep-coding-instructions: true' '---' ''; cat "$(FULL_PROMPT)"; } > "$(STYLE)"; \
+	  echo "INFO: Installed $(STYLE). Choose it in Claude Code under /config > Output style"; \
+	else \
+	  echo "ERROR: Full prompt not installed, $(STYLE) exists" >&2; \
 	  exit 1; \
 	fi
 
@@ -40,8 +55,6 @@ check-plugins:
 	scripts/test-ask-first.py
 	scripts/test-plugin.py
 
-# Needs a signed-in Claude Code and costs usage. On Linux it also needs bubblewrap and socat.
-eval-plugin:
-	@status=0; for model in $(MODELS); do \
-	  claude plugin eval plugins/styles --model $$model --scaffold --allow-tools Bash Write Edit --no-publish || status=1; \
-	done; exit $$status
+# Needs a signed-in Claude Code and costs usage. It works only in throwaway folders.
+test-auto-mode:
+	scripts/test-auto-mode.py --runs $(RUNS) $(MODELS)

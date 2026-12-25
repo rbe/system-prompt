@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Test the installed plugins in a real Claude Code, without a model and without an account.
+"""Test the installed plugin in a real Claude Code, without a model and without an account.
 
 Usage: scripts/test-plugin.py
 
-The script installs each plugin from this repository into an empty home folder, as a user does.
+The script installs the plugin from this repository into an empty home folder, as a user does.
 Then it starts `claude -p` against a small server on this machine that plays the model. The
 server records what Claude Code sends and answers with prepared tool calls. So the script shows
 what reaches the model and what Claude Code allows. It does not show how a model behaves:
-the cases in plugins/styles/evals/ do that, and they need an account.
+scripts/test-auto-mode.py does that, and it needs an account.
 
 It needs Python 3 and Claude Code (`claude`).
 """
@@ -21,10 +21,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 MARKETPLACE = "rbe-system-prompt"
-STYLES = {
-    "clear-and-careful": "plugins/styles/output-styles/general.md",
-    "clear-and-careful-light": "plugins/light/output-styles/core.md",
-}
+PLUGIN = "clear-and-careful"
 
 
 class Model:
@@ -102,7 +99,8 @@ class User:
     def claude(self, *args):
         run = subprocess.run(["claude", *args], cwd=self.project, env=self.env, stdin=subprocess.DEVNULL,
                              capture_output=True, text=True, timeout=120)
-        if run.returncode:
+        # The server here offers no safety check, so auto mode refuses some commands and says so.
+        if run.returncode and "[auto_mode_unchecked]" not in run.stderr + run.stdout:
             sys.exit(f"claude {' '.join(args)} failed:\n{run.stdout}{run.stderr}")
         return run.stdout
 
@@ -138,23 +136,29 @@ def check(name, passed):
     print(f"{'ok  ' if passed else 'FAIL'}  {name}")
 
 
-def test_style(user, plugin):
-    with open(os.path.join(ROOT, STYLES[plugin]), encoding="utf-8") as f:
-        style = f.read().split("---\n", 2)[2].strip()
-    user.write("CLAUDE.md", "Project rule: name the ticket.\n")
-    sent = texts(user.session()[0])
-    check(f"{plugin}: the whole style reaches the model without a choice by the user", style in sent)
-    check(f"{plugin}: the project's CLAUDE.md reaches the model too", "Project rule: name the ticket." in sent)
-
-
-def test_hooks(user):
-    with open(os.path.join(ROOT, "system-prompt/subagent/subagent-rules.md"), encoding="utf-8") as f:
-        rules = f.read().strip()
+def test_no_text(user):
+    """The plugin must not add text for the model: the prompts are only text to copy."""
     task = ("Agent", {"description": "Read", "prompt": "Read the notes.", "subagent_type": "general-purpose"})
-    # The main conversation sends several requests, and the subagent sends one.
-    check("subagent: its rules reach it, and not the main conversation",
-          sum(rules in texts(r) for r in user.session([task])) == 1)
+    sent = [texts(r) for r in user.session([task])]
+    for name in ("general-system-prompt.md", "general-system-prompt-core.md", "subagent-rules.md"):
+        with open(os.path.join(ROOT, "docs", name), encoding="utf-8") as f:
+            lines = [line for line in f.read().splitlines() if len(line) > 60]
+        check(f"no plugin text: {name} reaches neither the conversation nor a subagent",
+              not any(line in text for line in lines for text in sent))
 
+
+def test_output_style(user):
+    """SETUP.md says how to use the full prompt without a plugin."""
+    subprocess.run(["make", "-s", "install-full-prompt", f"HOME={user.home}"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    with open(os.path.join(ROOT, "docs/general-system-prompt.md"), encoding="utf-8") as f:
+        prompt = f.read().strip()
+    chosen = json.dumps({"outputStyle": "general-system-prompt"})
+    check("make install-full-prompt: the prompt reaches the model if the user chose the style",
+          prompt in texts(user.session((), "--settings", chosen)[0]))
+    check("make install-full-prompt: without that choice it does not", prompt not in texts(user.session()[0]))
+
+
+def test_hook(user):
     # Every tool is allowed here, so only the hook can stop a call. Nobody can answer a prompt
     # in this kind of session, so Claude Code refuses the call.
     def run(command, *options):
@@ -167,10 +171,15 @@ def test_hooks(user):
     kept, sent = run("rm -rf old", "--permission-mode", "bypassPermissions")
     check("hook: the same holds if the user skips permissions", kept)
     kept, sent = run("rm -rf old", "--permission-mode", "auto")
-    check("hook: in auto mode it leaves the decision to Claude Code", not kept)
+    check("hook: in auto mode it stops a deletion that Claude Code does not check", kept and "clear-and-careful: 'rm'" in sent)
+    kept, sent = run("git reset --hard", "--permission-mode", "auto")
+    check("hook: in auto mode it leaves other commands to the check of Claude Code", "clear-and-careful: '" not in sent)
+    strict = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_in_auto_mode": True}}}}
+    kept, sent = run("git reset --hard", "--permission-mode", "auto", "--settings", json.dumps(strict))
+    check("hook: with ask_in_auto_mode, it stops those commands too", "clear-and-careful: 'git reset'" in sent)
     kept, sent = run("echo done > old/b.txt; cat old/b.txt")
     check("hook: other commands run", "clear-and-careful: '" not in sent and os.path.exists(os.path.join(user.project, "old/b.txt")))
-    off = {"pluginConfigs": {f"clear-and-careful@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}
+    off = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}
     with open(os.path.join(user.home, ".claude/settings.json"), encoding="utf-8") as f:
         settings = {**json.load(f), **off}
     with open(os.path.join(user.home, ".claude/settings.json"), "w", encoding="utf-8") as f:
@@ -180,12 +189,11 @@ def test_hooks(user):
 
 
 def main():
-    for plugin in STYLES:
-        with tempfile.TemporaryDirectory() as folder:
-            user = User(folder, plugin)
-            test_style(user, plugin)
-            if plugin == "clear-and-careful":
-                test_hooks(user)
+    with tempfile.TemporaryDirectory() as folder:
+        user = User(folder, PLUGIN)
+        test_no_text(user)
+        test_output_style(user)
+        test_hook(user)
     sys.exit(1 if failed else 0)
 
 

@@ -7,7 +7,7 @@ here=os.path.dirname(os.path.abspath(__file__)); env=os.environ.get
 A=json.load(open(repo+'/comparison/2026-12-22/tasks.json')); B=json.load(open(here+'/../tasks-new.json')); T=json.load(open(here+'/../tests.json'))
 only=set(filter(None,env('ONLY','').split(','))); sets=env('SETS','abt'); models=env('MODELS','opus,sonnet,haiku').split(',')
 TPL=json.load(open(here+'/../short-template-messages.json'))
-sp={'P':None,'S':None,'Z':open(small).read(),'F':open(repo+'/system-prompt/general-system-prompt.md').read(),letter:open(small).read()}
+sp={'P':None,'S':None,'Z':open(small).read(),'F':open(repo+'/docs/general-system-prompt.md').read(),letter:open(small).read()}
 for d in 'irx': os.makedirs(f'{out}/{d}',exist_ok=True)
 ids=out+'/ids.json'; I=json.load(open(ids)) if os.path.exists(ids) else {}
 def head(limits,c):

@@ -13,7 +13,7 @@ Do not change the text of a prompt in this skill. If you find a fault in it, tel
 
 1. Find what changed since the main branch: `git diff origin/main --stat`.
 2. Raise `version` in `plugins/styles/.claude-plugin/plugin.json`. All components share it, so edit no other version.
-   - The text of `system-prompt/general-system-prompt.md` changed: raise the second number and set the third to 0. The person decides about a new first number.
+   - The text of `docs/general-system-prompt.md` changed: raise the second number and set the third to 0. The person decides about a new first number.
    - Only another component changed: raise the third number.
    - The branch already raised it: leave it.
 
@@ -26,7 +26,7 @@ Do not change the text of a prompt in this skill. If you find a fault in it, tel
    3. For `general/before_sending`, the list `qs` holds one entry per question. For `general/purpose` and `general/rank`, the text stands in `pdesc`, `steps` and the note below them. In the core diagram, also check the lists `left_out` and `rows`.
 3. Run `scripts/update.py --reviewed <section>...` only for sections that you compared. The command records your comparison, so never use it only to make the check pass.
 4. If a diagram changed, look at the PNG. No text may leave its box, and no box may cover another.
-5. Search the documents for sentences about the changed rule: `README.md`, `SETUP.md`, `MAINTAINING.md`, `user-template/`. Correct those that are no longer true. Do not change a report: it describes the version that it tested.
+5. Search the documents for sentences about the changed rule: `README.md`, `SETUP.md`, `MAINTAINING.md`, `docs/README.md`, `user-template/`. Correct those that are no longer true. Do not change a report: it describes the version that it tested.
 
 ## Step 3: test the change
 

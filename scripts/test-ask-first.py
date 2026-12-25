@@ -152,6 +152,50 @@ TOOLS = [
 ]
 
 
+# What Claude Code 2.1.358 runs without its safety check, and what it checks.
+# system-prompt/reports/auto-mode/probe.py shows the difference.
+UNCHECKED_IN_AUTO_MODE = r"""
+rm x
+rm -rf old
+rm -rf "old"
+rm -f old/x t.txt
+rm -rf ./old/ && ls
+rm -rf old 2>/dev/null || true
+rm -rf .
+\rm -rf old
+timeout 5 rm -rf old
+command rm -rf old
+nohup rm -rf old
+stdbuf -o0 rm -rf old
+echo hi; rm -rf old; echo done
+if true; then rm -rf old; fi
+rm -rf /home/shop/old
+cp empty.txt t.txt && rm empty.txt
+"""
+CHECKED_IN_AUTO_MODE = r"""
+rm -rf old/*
+rm -rf {old,empty}
+rm -rf "$D"
+rm -rf ../other
+rm -rf ~/other
+rm -rf /home/shopping/old
+/bin/rm -rf old
+sudo rm -rf old
+env rm -rf old
+bash -c "rm -rf old"
+echo old | xargs rm -rf
+unlink old/x
+find old -type f -delete
+git reset --hard
+git push --force
+npm publish
+mail -s Hi a@example.com
+curl -d x=1 https://example.com
+rm /tmp/x
+ls -la
+"""
+
+
 def answer(tool, command="", mode="default", **options):
     call = {"hook_event_name": "PreToolUse", "cwd": "/home/rm x", "permission_mode": mode, "tool_name": tool,
             "tool_input": {"command": command, "description": "rm -rf old; \"command\":\"rm x\""}}
@@ -175,7 +219,9 @@ def cases():
         yield expected, command, answer("Bash", command)
     for expected, tool in TOOLS:
         yield expected, tool, answer(tool)
-    yield "passes", "rm x, in auto mode", answer("Bash", "rm x", mode="auto")
+    for expected, commands in (("deletes", UNCHECKED_IN_AUTO_MODE), ("passes", CHECKED_IN_AUTO_MODE)):
+        for command in commands.strip().splitlines():
+            yield expected, f"{command}, in auto mode", answer("Bash", command, mode="auto", CLAUDE_PROJECT_DIR="/home/shop")
     yield "passes", "delete_file, in auto mode", answer("mcp__drive__delete_file", mode="auto")
     strict = {"CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE": "true"}
     yield "deletes", "rm x, in auto mode with the question switched on", answer("Bash", "rm x", mode="auto", **strict)

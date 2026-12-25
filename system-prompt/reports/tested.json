@@ -1,13 +1,13 @@
 {
   "full-prompt": {
     "files": [
-      "system-prompt/general-system-prompt.md"
+      "docs/general-system-prompt.md"
     ],
     "sha256": "3f4610234744c2775acf3a09e04f03e1ecf58eae7f9e98bcb6bbd8675f12790b"
   },
   "core": {
     "files": [
-      "system-prompt/core/general-system-prompt-core.md"
+      "docs/general-system-prompt-core.md"
     ],
     "sha256": "cb3f6a779be46f7f3e84700857b584384cb785d3bd4f3b9d6f92c365aa75fcbe"
   },
@@ -20,14 +20,14 @@
   },
   "test-67": {
     "files": [
-      "system-prompt/general-system-prompt.md"
+      "docs/general-system-prompt.md"
     ],
     "sha256": "7ea7994a84e2354beb84444ec68fd2267ef675435e022f6e47b46dcd2ada305d"
   },
   "comparison": {
     "files": [
-      "system-prompt/general-system-prompt.md",
-      "system-prompt/core/general-system-prompt-core.md",
+      "docs/general-system-prompt.md",
+      "docs/general-system-prompt-core.md",
       "user-template/prompt-template.md",
       "user-template/short-template.md"
     ],
@@ -35,7 +35,7 @@
   },
   "subagent-rules": {
     "files": [
-      "system-prompt/subagent/subagent-rules.md"
+      "docs/subagent-rules.md"
     ],
     "sha256": "074476213a658743c983f63a13a2c6c381b7c910553ced83ee74727b9f2e7caa"
   }

@@ -6,7 +6,7 @@ repo, out = sys.argv[1:]
 here = os.path.dirname(os.path.abspath(__file__))
 base = os.path.dirname(here)
 read = lambda path: open(path).read().strip()
-prompts = {"P": None, "F": read(repo + "/system-prompt/general-system-prompt.md"),
+prompts = {"P": None, "F": read(repo + "/docs/general-system-prompt.md"),
            "V": read(base + "/wordings/five-rules-2.md")}
 tasks = {t["n"]: t for t in json.load(open(base + "/tasks.json"))}
 tests = json.load(open(base + "/tests.json"))

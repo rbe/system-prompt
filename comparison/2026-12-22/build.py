@@ -4,8 +4,8 @@ The material is the same text in all 5 conditions.
 Usage: python3 build.py <repository> <output folder> [models, default opus,sonnet]"""
 import json,os,sys
 repo=sys.argv[1]; out=sys.argv[2]
-core=open(repo+'/system-prompt/core/general-system-prompt-core.md').read()
-full=open(repo+'/system-prompt/general-system-prompt.md').read()
+core=open(repo+'/docs/general-system-prompt-core.md').read()
+full=open(repo+'/docs/general-system-prompt.md').read()
 K=[]
 def t(kind,plain,mat,sent,goal,done,situation,rules,brief): K.append(dict(kind=kind,plain=plain,mat=mat,sent=sent,goal=goal,done=done,situation=situation,rules=rules,brief=brief))
 

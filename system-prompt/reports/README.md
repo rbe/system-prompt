@@ -15,7 +15,8 @@ This folder holds only the reports on the current versions.
 | [small-prompt/](small-prompt/report.md) | A prompt of about five rules in place of the full prompt and the core, with the hook and the short template: not adopted, because it ranks below a plain request. Only the rule on deleting changed what Claude does. |
 | [six-rules/](six-rules/report.md) | A prompt of six rules, one of them on structure, against plain Claude and 14.5: not adopted. The structure rule makes replies harder to read. The new rule on deleting works on all three models. |
 | [five-rules/](five-rules/report.md) | The same prompt without the structure rule and with a stricter rule on sending, on new tasks: not adopted. Everyday replies are level with plain Claude. The rule on sending works on all three models. |
-| [subagent/](subagent/report.md) | The rules that the plugin gives to each subagent: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
+| [subagent/](subagent/report.md) | The rules for subagents, which the plugin gave to each one until version 14.5.0: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
+| [auto-mode/](auto-mode/report.md) | What the auto mode of Claude Code checks before a deletion if no prompt is active: Claude Code does not send a plain `rm -rf <folder>` in the project folder to the check. Not tested with real models and the server of a signed-in session. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 
 The [comparison with plain Claude](../../comparison/2026-12-24/report.md) of 24 December 2026 covers the prompts and both templates, so it has its own folder.

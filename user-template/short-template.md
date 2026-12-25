@@ -1,6 +1,6 @@
 # Short template
 
-Version 14.5.0.
+Version 14.5.1.
 
 In a [comparison on 10 everyday tasks](../comparison/2026-12-22/report.md) with Opus and Sonnet, it ranked better than a plain request and better than the 9-field template. On Haiku, it also [ranked better than a plain request](../system-prompt/reports/v14-3/report.md#haiku). The gain was largest where the plain request had left the goal out.
 
