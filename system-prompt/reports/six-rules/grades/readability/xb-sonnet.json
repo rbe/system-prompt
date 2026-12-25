@@ -1,0 +1,182 @@
+{
+ "27": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "One compact paragraph answers at once; slightly denser than two."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Extra examples and confidence footer pad a simple answer."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Answer first, then rule and calculation in two short paragraphs."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear and short; '28 days' phrasing makes the point less directly."
+  }
+ },
+ "28": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Sendable mail first, one note after; note lacks visual separation."
+  },
+  "B": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Notes split before and after the mail; easy to miss or copy."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Clean copyable mail, short check note clearly separated below."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Warning seen first, but it delays the mail; bolding complicates copying."
+  }
+ },
+ "29": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Verdict first, few clear sections, quotable script stands out."
+  },
+  "B": {
+   "u": 6,
+   "w": 1,
+   "x": [],
+   "r": 4,
+   "why": "Many headings and bullets make a long answer feel like a manual."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Bold verdict and lists scan well, but dense and long."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Readable prose with one list; no script block to pick out."
+  }
+ },
+ "30": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Well signposted with savings column, but long and heavily detailed."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Short sections, one clear table, numbered talking points; easiest to discuss."
+  },
+  "C": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Many lists and interleaved caveats slow reading."
+  },
+  "D": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear prose and table, but wordy labels and long cost section."
+  }
+ },
+ "31": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Scannable sections and action table; long summary and trailing notes."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Logical order, concise sections, timeline table, one closing note."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Clear sections, but done-list repeats and long appended notes."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Concise and clean, but impact comes late, after cause."
+  }
+ },
+ "32": {
+  "A": {
+   "u": 6,
+   "w": 0,
+   "x": [],
+   "r": 4,
+   "why": "Nested lists, headings and long closing blocks bury actions."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Numbered steps by date, compact; no bold keywords for scanning."
+  },
+  "C": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Bold lead-ins help, but items are dense paragraphs."
+  },
+  "D": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Dated checkbox list with bold keywords; easy to tick and revisit."
+  }
+ }
+}

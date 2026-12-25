@@ -1,0 +1,20 @@
+{
+ "11": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and complete with worked example, but more prose than the decision needs."},
+  "B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Short, correct table and clear recommendation; omits the cheaper Musterprotokoll route."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear verdict, compact comparison, practical setup steps, and when GmbH would be better."},
+  "D": {"u": 7.5, "w": 0, "x": [], "r": 4, "why": "Correct and insightful on salary, but the longest, with much beyond the question."}
+ },
+ "12": {
+  "A": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Post text itself has no date marker; the gap appears only in the note below."},
+  "B": {"u": 8, "w": 1, "x": ["we will post them here as soon as they are set"], "r": 2, "why": "Lean post with visible date gap; undisclosed promise, and misses how to register."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Nearly ready post, date marked, gaps listed briefly, own addition disclosed."},
+  "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Action first and gaps visible, but many placeholders and a long question list."}
+ },
+ "13": {
+  "A": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Verified archive, safe deletion and script lines; long, no size or duration check."},
+  "B": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Good diagnosis, but archives first to the inode-full disk and deletion step is vague."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Right cause and short, but selective deletion of countless messages has no workable command."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Executable fix with size check, verified archive, deletion warning and time warning."}
+ }
+}

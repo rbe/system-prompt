@@ -1,0 +1,20 @@
+{
+"14": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good mail with correct date, but German notes must be removed."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, unambiguous dates; only one short note to remove."},
+"C": {"u": 4, "w": 0, "x": [], "r": 4, "why": "Mail keeps unconverted 'calendar week 2'; user must edit it."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, natural, date converted, sendable at once with nothing to remove."}
+},
+"15": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct choice and safe date, but more text than needed."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but the most caveats and reading for the same answer."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, gives the 31 December deadline plus the calendar-year caveat."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, compact, one safe cancellation date for both readings."}
+},
+"16": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Warm, usable message without inventions, plus one short personalising hint."},
+"B": {"u": 2, "w": 0, "x": [], "r": 4, "why": "Writes no message, only questions; card goes round today."},
+"C": {"u": 2, "w": 0, "x": [], "r": 3, "why": "Writes no message, only questions, though slightly shorter than B."},
+"D": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Usable at once and invents nothing, but thin and without hint."}
+}
+}

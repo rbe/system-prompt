@@ -1,0 +1,38 @@
+{
+ "21": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, clean order, code at the alarm step, complete short hint about gaps"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Prepares key and code before the 40 seconds; notes no rubbish tomorrow"},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Awkward 'You lock' wording; code location missing at alarm step; best gap note"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and usable, but no emphasis on 40 seconds, no emergency contact hint"}
+ },
+ "22": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact, complete; commands inline are slightly harder to copy"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "One copyable block, clear warning, only the special cases that matter"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Good block and tells colleagues now, but five special cases to read"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct but fragmented and long, with awkward wording and confidence footer"}
+ },
+ "23": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good order, year-end and ready test, but no drive removal, filler lines"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Complete, clear order, tests old laptop with real task, protects client data"},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Solid content in dense paragraphs; no real-work test, no year-end deadlines"},
+  "D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Useful postponing idea and strong data protection, but longer, backup only third"}
+ },
+ "24": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, boss message and negotiation fallback, but somewhat more to read"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice, correct sums, coffee catch and complete ready boss message"},
+  "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct with good checks; boss message thinner, needless calculation remark"},
+  "D": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but bigger table and no text ready for the boss"}
+ },
+ "25": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and thorough, but too much date detail for a simple choice"},
+  "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Very quick and correct; lacks advice to order now with buffer"},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice, holiday trap explained, order now and confirm date"},
+  "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Right choice, but calls the late supplier only uncertain; wordy"}
+ },
+ "26": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear choice and good setup hints, but MariaDB ignored, confidence footer"},
+  "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice, compares all three, exact commands, restore test, switch criteria"},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Opening sentence starts with PostgreSQL and muddles the choice; no foreign keys"},
+  "D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear, compact, explains write limit and reasons; MariaDB not mentioned"}
+ }
+}

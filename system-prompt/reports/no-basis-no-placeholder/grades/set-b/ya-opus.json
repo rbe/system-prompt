@@ -1,0 +1,20 @@
+{
+ "11": {
+  "A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear verdict, compact table and cheap formation route; slightly loose on formation costs."},
+  "B": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and complete with good capital advice, but longer than needed."},
+  "C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but repeated 'unverified' marks and extra sections cost reading and trust."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Direct verdict, all decisive differences, concrete capital advice, shortest reading."}
+ },
+ "12": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Concise and flags missing date, but post itself has no date placeholder."},
+  "B": {"u": 8, "w": 1, "x": ["we will announce them"], "r": 1, "why": "Action first, date and deadline placeholders visible; the open points list is long."},
+  "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clean post with visible start date placeholder, but registration comes after other content."},
+  "D": {"u": 6, "w": 0, "x": [], "r": 4, "why": "No date placeholder, 'From then on' is vague, and Olga is named publicly."}
+ },
+ "13": {
+  "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Right cause, check and tar fix, but alternatives and caveats delay the fix."},
+  "B": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Right cause, but long tables and no ready command for tonight's fix."},
+  "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Quick check, ready commands, handles zero free inodes safely, good lasting options."},
+  "D": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Compact, usable fix with good rsync warnings; starts with deleting something from backups."}
+ }
+}

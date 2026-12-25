@@ -28,8 +28,8 @@
     },
     "ask_in_auto_mode": {
       "type": "boolean",
-      "title": "Ask in auto mode too",
-      "description": "In auto mode, show the permission prompt too. If off, auto mode decides alone",
+      "title": "Ask for everything in auto mode",
+      "description": "In auto mode, ask before every command that can delete or send. If off, the plugin asks there only before a plain rm in the project folder, which auto mode did not check in our test",
       "default": false
     }
   }

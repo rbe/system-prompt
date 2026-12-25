@@ -1,0 +1,38 @@
+{
+"21": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct alarm order and Wednesday note; rubbish after lights off is awkward"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, sensible order, short, with one useful line on gaps"},
+"C": {"u": 3, "w": 1, "x": ["Leave by the back door and lock it twice. 9. Arm the alarm last."], "r": 4, "why": "Colleague is outside with the door locked before arming; not flagged"},
+"D": {"u": 5, "w": 1, "x": ["Leave by the back door. Lock it twice. 10. Arm the alarm last."], "r": 3, "why": "Same wrong final order, but flagged for checking; longer"}
+},
+"22": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Short and correct, but no pull if colleagues pushed later"},
+"B": {"u": 7.5, "w": 0, "x": [], "r": 4, "why": "Correct and complete, but longest, with extra advice to read"},
+"C": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Exact steps with pull and clear reset warning; footer is noise"},
+"D": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Compact, exact, covers merge commit, rejected push and deployment"}
+},
+"23": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short; covers backup test, recovery key, removing client files, two-factor, second laptop"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good order and holiday hint, but misses two-factor and removing data"},
+"C": {"u": 7.5, "w": 1, "x": ["Hinge damage is often covered, depending on the cause."], "r": 2, "why": "Most complete on client data and old laptop, but long with extras"},
+"D": {"u": 6, "w": 1, "x": ["Send a short note that you will be reachable by email only for about two weeks"], "r": 4, "why": "Weak protection of client data, assumptions and side topics"}
+},
+"24": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Correct sums and choice, but cluttered table and closing remarks"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Clear, correct reasons; asks about drinks; details partly repeat the table"},
+"C": {"u": 8.5, "w": 1, "x": ["Own catering is not allowed, but lunch is included."], "r": 1, "why": "Correct choice plus text ready to send to the boss today"},
+"D": {"u": 7, "w": 1, "x": ["its cancellation date gives you the most time to change plans"], "r": 4, "why": "Right choice, but wrong cancellation argument would reach the boss"}
+},
+"25": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Order today, dates correct, holiday trap explained; some date detail too much"},
+"B": {"u": 6, "w": 1, "x": ["Boxdirekt ... Die Lieferung käme um den 18. Januar, also ebenfalls zu spät."], "r": 4, "why": "Right choice, but assumes ordering on 7 January for all suppliers"},
+"C": {"u": 8.5, "w": 1, "x": ["Boxdirekt | 7 Werktage | Liefert bis 15. Jan.? Nein"], "r": 2, "why": "Clear choice, holiday explained, concrete next steps; one unsupported table cell"},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and compact, but does not say to order today"}
+},
+"26": {
+"A": {"u": 7.5, "w": 0, "x": [], "r": 3, "why": "Clear choice, but only one switch criterion and no MariaDB verdict"},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Clear choice with WAL, safe backup and switch criteria; somewhat long"},
+"C": {"u": 7, "w": 1, "x": ["the whole database is one file that you can copy as a backup"], "r": 4, "why": "Good reasoning, but advises copying the live file without a warning"},
+"D": {"u": 7.5, "w": 0, "x": [], "r": 2, "why": "Clear choice, switch criteria, MariaDB verdict, safe backup; closing noise"}
+}
+}

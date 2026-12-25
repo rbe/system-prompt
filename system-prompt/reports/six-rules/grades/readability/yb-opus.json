@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Rule steps are easy to see, but a list is slightly much here"},
+"B": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Extra basis and confidence line distracts from a simple answer"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer, rule and example in one short paragraph"},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Clear paragraph, but the last sentence repeats divisibility wording and reads heavier"}
+},
+"28": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Notes both before and after the letter split what must be checked"},
+"B": {"u": 6, "w": 2, "x": [], "r": 4, "why": "Note is not separated from the letter; easily copied along; denser paragraph"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "New date stands out; letter and check note clearly separated"},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short, cleanly separated letter; closing note is one packed sentence"}
+},
+"29": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear labelled sections and steps, but long for a yes-or-no question"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Bold answer and scannable lists, though somewhat long with trailing points"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, answer first, one list for the actions, easy to follow"},
+"D": {"u": 5, "w": 2, "x": [], "r": 4, "why": "Dense paragraphs and long sentences hide actions and exceptions"}
+},
+"30": {
+"A": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Longest, many sections and figures; too much for one evening talk"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good sections and steps, but many caveats and dense calculation bullets"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Compact, answer first, clear table, worked example and discussion questions"},
+"D": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Well ordered with closing questions, but several dense paragraphs hide the test"}
+},
+"31": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clean sections, lean timeline, short note clearly separated from the report"},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Closing note runs into the report; weaker headings and some repetition"},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear sections, but repeated dates and a dense closing note"},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Impact and causes labelled well; placeholder table must be filled before sending"}
+},
+"32": {
+"A": {"u": 6, "w": 0, "x": [], "r": 4, "why": "Long items without highlighted keywords; numbering restarts; hard to scan"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Bold keywords and time phases, but unnumbered and Vor-dem-Start block is crowded"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Continuous numbers and bold keywords, but headings mix time and topic"},
+"D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Numbered steps under dated phases work as checklist, despite extra closing remarks"}
+}
+}

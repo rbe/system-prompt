@@ -1,0 +1,38 @@
+{
+"27": {
+ "A": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Heading, bullets and bold are too much; the conclusion appears twice."},
+ "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Answer first, clear prose, but the rule and conclusion run a little long."},
+ "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer first, names the missing rule, then one short, easy explanation."},
+ "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Very short, but the basis and confidence line distracts and raises doubt."}
+},
+"28": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Subject and clearly separated note, but placeholders and a long note delay sending."},
+ "B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Note is separated, but no subject and the date placeholder must be filled."},
+ "C": {"u": 5, "w": 2, "x": [], "r": 4, "why": "Note follows the signature without separation and could be sent by accident."},
+ "D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Subject, new date up front, clean letter; only the name is missing."}
+},
+"29": {
+ "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer and reason, then four short steps; read in one pass."},
+ "B": {"u": 7, "w": 1, "x": [], "r": 3, "why": "Clear, but headings over single bullets break up a short argument."},
+ "C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Answer first, reasons and steps separated well, but somewhat long."},
+ "D": {"u": 5, "w": 1, "x": [], "r": 4, "why": "Long, many bold labels and lists; the core advice gets diluted."}
+},
+"30": {
+ "A": {"u": 5, "w": 1, "x": [], "r": 4, "why": "Repeated unverified notes and a dense wide table interrupt the reading."},
+ "B": {"u": 6, "w": 2, "x": [], "r": 3, "why": "Good content flow, but section titles are plain lines and hard to find."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Compact, two clear headings, one simple table; easy to discuss together."},
+ "D": {"u": 7, "w": 1, "x": [], "r": 2, "why": "Easy headings, clear table and questions for tonight, but too many sections."}
+},
+"31": {
+ "A": {"u": 6, "w": 2, "x": [], "r": 4, "why": "Timeline as separate sentences is slow to scan; short sections feel scattered."},
+ "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Summary, timeline table and ranked causes let management find everything fast."},
+ "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short summary and clear sections; numbered timeline is slightly harder than a table."},
+ "D": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Compact and clear, but bold labels guide less than headings; summary is dense."}
+},
+"32": {
+ "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "One ordered list to work through, but without keywords or time groups."},
+ "B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Seven sections of bullets are long; the useful schedule comes only at the end."},
+ "C": {"u": 5, "w": 0, "x": [], "r": 4, "why": "Bold keywords help, but repeated English unverified tags disturb every item."},
+ "D": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Numbered steps with keywords, grouped by deadline; easy to tick off."}
+}
+}

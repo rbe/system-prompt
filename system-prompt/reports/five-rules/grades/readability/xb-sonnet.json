@@ -1,0 +1,140 @@
+{
+ "39": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Verdict bold, two-line calculation visible at a glance, error explained briefly."
+  },
+  "B": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Short clear prose; calculation sits inside a sentence, slightly slower."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Clear, but repeated units and an extra tool remark add clutter."
+  }
+ },
+ "40": {
+  "A": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Date warning first, message quoted; extra notes follow and split attention."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Message unmarked; crucial date check comes after it, easy to miss."
+  },
+  "C": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Warning first, then clean quoted message ready to copy, nothing after."
+  }
+ },
+ "41": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Long, many sections; scripts in plain text are harder to spot."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Quoted scripts and outcome bullets clear; extra closing paragraphs lengthen it."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Answer first, quoted scripts, outcome bullets; slightly tighter than others."
+  }
+ },
+ "42": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Well sectioned with table and questions, but long and many parts."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Recommendation first, compact table, short sections; quickest to discuss."
+  },
+  "C": {
+   "u": 6,
+   "w": 1,
+   "x": [],
+   "r": 3,
+   "why": "Large headings, five-column table, much bold and numbering; feels heavy."
+  }
+ },
+ "43": {
+  "A": {
+   "u": 9,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Forwardable summary clearly separated; checks numbered and easy to act on."
+  },
+  "B": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Cramped headings without spacing make the summary harder to scan."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Clean summary, but sender notes are one dense paragraph."
+  }
+ },
+ "44": {
+  "A": {
+   "u": 7,
+   "w": 0,
+   "x": [],
+   "r": 3,
+   "why": "Very long with dense table cells and many sections to navigate."
+  },
+  "B": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 2,
+   "why": "Compact table and dated phases; easy to follow, numbering partly unneeded."
+  },
+  "C": {
+   "u": 8,
+   "w": 0,
+   "x": [],
+   "r": 1,
+   "why": "Topic bullets, timeline table and ready phone sentence make lookup easy."
+  }
+ }
+}

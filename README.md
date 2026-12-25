@@ -54,7 +54,7 @@ claude plugin marketplace add rbe/system-prompt
 claude plugin install clear-and-careful@rbe-system-prompt
 ```
 
-Claude Code then asks you before a command deletes or sends something. The plugin changes nothing else. In auto mode it stays silent unless you [switch that on](SETUP.md#questions-before-deleting-and-sending).
+Claude Code then asks you before a command deletes or sends something. The plugin changes nothing else. In auto mode, it asks only before deletions that Claude Code does not check itself. [SETUP.md](SETUP.md#questions-before-deleting-and-sending) explains this and the options.
 
 **The system prompts of this repository are now text to copy.** No plugin applies them any more, because in the comparison the full prompt made everyday replies less useful than a plain request. If Claude works with your files, your mail, or other tools, they can still fit. [docs/](docs/README.md) holds them with their test results.
 

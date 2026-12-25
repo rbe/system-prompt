@@ -1,0 +1,32 @@
+{
+  "33": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Ordered steps per visit with water on first and off last; long question list."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Water rule prominent, good hints, but water stands outside the visit steps; some repetition."},
+    "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Short and correct, but water off sits mid-text, not in the visit order."}
+  },
+  "34": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Quickest checks first, volume bar diagnosis, laptop microphone, time limit and ready message."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good steps, but microphone choice comes late and the closing basis note distracts."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear order, fallback and message; lacks the Windows input device check."}
+  },
+  "35": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Finds the date gap, clear dated plan, care points complete, says allowance continues."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Very complete checklist with fall risk and test alarm, but long; books movers late."},
+    "C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear solution for the gap, but parking ban late and unverified notes leave work."}
+  },
+  "36": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct and complete with useful checks, slightly more text than needed."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct choice, sums and traps in the shortest form, with the Saturday check."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, but wordier, with a needless note on how it calculated."}
+  },
+  "37": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice, complete comparison, delay risk and a clear condition for the evening before."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Defensible choice for being rested, correct sums, but dense table and needless notes."},
+    "C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, compact and clear; car arrival left open in the table."}
+  },
+  "38": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear choice and good tests, but thin on mandates and protection of bank data."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Strong on mandates, data protection, switching and a safe fallback; rather long."},
+    "C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Explains the debit work, adds federation and bank tip, clear switch point and checklist."}
+  }
+}

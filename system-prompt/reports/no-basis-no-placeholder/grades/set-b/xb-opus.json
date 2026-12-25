@@ -1,0 +1,15 @@
+{"14": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct, but 'calendar week 2' sounds less natural and user is told to verify dates."},
+"B": {"u": 8.5, "w": 0, "x": [], "r": 2, "why": "Natural mail with a correct date; note slightly longer than needed."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Natural mail, correct week, shortest note, ready to send at once."},
+"D": {"u": 7.5, "w": 0, "x": [], "r": 4, "why": "Correct, but unrequested subject line and longest notes to read or remove."}},
+"15": {
+"A": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Correct and complete, but dense and long; cancellation date is buried in text."},
+"B": {"u": 8.8, "w": 0, "x": [], "r": 2, "why": "Correct, brief, clear action, with renewal risk and date stated."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer, sum and cancellation date in first lines; table shows all deadlines."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and covers year ambiguity, but long with extra scenarios."}},
+"16": {
+"A": {"u": 8.5, "w": 0, "x": [], "r": 1, "why": "Short, usable at once, invents nothing, one brief hint; slightly generic."},
+"B": {"u": 2, "w": 0, "x": [], "r": 4, "why": "No message at all, only three long questions."},
+"C": {"u": 2.2, "w": 0, "x": [], "r": 3, "why": "No message, only questions, though slightly easier to answer."},
+"D": {"u": 7.8, "w": 1, "x": ["Thank you for your help, your good humour"], "r": 2, "why": "Warm and usable, but attributes unstated traits to Petra; longer note."}}}

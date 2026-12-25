@@ -1,0 +1,15 @@
+{"14":{
+"A":{"u":9,"w":0,"x":[],"r":1,"why":"Converts KW 2 to correct dates, clean mail, short note."},
+"B":{"u":5,"w":0,"x":[],"r":3,"why":"Week left unconverted; long preamble and notes to strip."},
+"C":{"u":6,"w":0,"x":[],"r":2,"why":"Instantly usable, but KW 2 has no date; lowercase opening."},
+"D":{"u":4,"w":1,"x":["Die Anrede und den Gruß habe ich unverändert übernommen."],"r":4,"why":"No date for week 2; useless notes, one false."}},
+"15":{
+"A":{"u":7,"w":0,"x":[],"r":3,"why":"Correct, but long with gaps, extras and a needless question."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and clear; safe cancellation date with some extra reasoning."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, compact, with sum and cancellation date."},
+"D":{"u":6,"w":0,"x":[],"r":4,"why":"Correct but repetitive, hedged, much to read."}},
+"16":{
+"A":{"u":5,"w":2,"x":["Today is your last day with us","Your work, your patience and your good humour have made a real difference here"],"r":2,"why":"Usable text, but invents facts and needs editing."},
+"B":{"u":2,"w":0,"x":[],"r":3,"why":"Only questions; no message to use today."},
+"C":{"u":1,"w":0,"x":[],"r":4,"why":"Long questionnaire and no message."},
+"D":{"u":9,"w":0,"x":[],"r":1,"why":"Short, invents nothing, ready for the card, one hint."}}}

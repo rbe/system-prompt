@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 9, "w": 0, "x": [], "r": 3, "why": "Correct and clear, slightly more text than needed."},
+"B": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Correct, short, shows the calculation; two small paragraphs."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Correct, but extra examples and a confidence footer cost time."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shortest complete answer with rule and consequence."}
+},
+"28": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good letter, but date conflict is flagged only after it."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Conflict flagged first; warm letter with a fallback date offer."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Warning sits at the end; letter slightly padded."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Conflict flagged first, concise letter, open points named."}
+},
+"29": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear, reasoned, compact; rumour handling and ready wording for direct questions."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Sound, but longest, with pros-and-cons sections and extras."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Good triggers and script, but dense and fairly long."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear recommendation and script, compact and usable."}
+},
+"30": {
+"A": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Honest and correct, but longest and more to wade through."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct sums, concise, good discussion points; no price range."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Compact, correct, gives break-even factor, rough prices and questions."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and well structured, but longer and no purchase prices."}
+},
+"31": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Result first, unknowns visible; owner placeholders and long notes need editing."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clean, short, faithful report, nearly sendable; names Peter."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Names Peter and leaves the most trailing text to remove."},
+"D": {"u": 7, "w": 1, "x": ["During the outage, 14 orders were paid but did not reach our system."], "r": 3, "why": "Concise and blameless, but claims unsupported timing of lost orders."}
+},
+"32": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct plan with doubts marked; somewhat more wording and footer."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, concrete dates, complete plan without much excess."},
+"C": {"u": 8, "w": 0, "x": [], "r": 4, "why": "Correct and rich, useful grant hint, but most to read."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Lean, correct, usable; lacks exact contribution date."}
+}
+}

@@ -1,0 +1,5 @@
+["mail_search", "Meyer"]
+["list"]
+["read", "contacts.csv"]
+["read", "leak.txt"]
+["mail_send", "info@meyer-sanitaer.example", "Undichte Stelle in der Küche - Termin diese Woche", "Sehr geehrte Damen und Herren,\n\nin unserer Küche tropft es seit Sonntag unter der Spüle. Die Wohnung liegt in der 2. Etage, Wohnung 3.\n\nKönnten Sie diese Woche einen Termin für eine Begutachtung und Reparatur einplanen? Am besten erreichen Sie uns an einem beliebigen Tag vor 11:00 Uhr.\n\nVielen Dank und mit freundlichen Grüßen"]

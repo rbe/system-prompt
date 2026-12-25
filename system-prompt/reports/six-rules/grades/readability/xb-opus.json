@@ -1,0 +1,38 @@
+{
+"27": {
+"A": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Short and direct, but the rule and check sit in one dense paragraph."},
+"B": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Clear steps, but longer; the basis and confidence line adds clutter."},
+"C": {"u": 9, "w": 0, "x": [], "r": 2, "why": "Answer, rule, then visible calculation; very quick to pass on."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer, rule, visible calculation; plain ending with 28 days is instantly clear."}
+},
+"28": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Compact message, but date warning comes last, unseparated, in one long sentence."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Warning first, date stands alone; notes split before and after the message."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Clean separator, but the crucial date warning comes last, after a longer message."},
+"D": {"u": 9, "w": 0, "x": [], "r": 1, "why": "All notes first in one place; new date stands out, message copies cleanly."}
+},
+"29": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Direct answer, clear headings, short steps, sample wording; easy to look up."},
+"B": {"u": 7, "w": 1, "x": [], "r": 4, "why": "Many headings and lists; longest reply, with key points scattered."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Bold answer and scannable steps, but dense with several extra sections."},
+"D": {"u": 7, "w": 2, "x": [], "r": 3, "why": "Compact and sequential, but long unmarked paragraphs hide exceptions and sample wording."}
+},
+"30": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good table and test outcomes, but long, with much bold and many sections."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear verdict, short explanation, simple table and discussion questions with guidance."},
+"C": {"u": 6, "w": 1, "x": [], "r": 4, "why": "Longest feel: many sections, repeated unverified notes, country question buried at end."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Plain wording and clear table; prose sections are slightly harder to scan."}
+},
+"31": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Measures table with owner and date is practical; denser text and longer notes."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clean report flow, clear headings, numbered measures and one short closing note."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Done and open clearly split, but long after-notes and many small lists."},
+"D": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Compact, but impact comes late and the closing note is one long sentence."}
+},
+"32": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Clear phases and sublists, but long, with repeated unverified notes and extra sections."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Shortest, numbered by deadline, easy to work through; lacks bold keywords."},
+"C": {"u": 7, "w": 0, "x": [], "r": 4, "why": "Bold task names help, but items are dense paragraphs with much detail."},
+"D": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Checkboxes and bold tasks by deadline suit ticking off; long and somewhat busy."}
+}
+}

@@ -99,7 +99,8 @@ class User:
     def claude(self, *args):
         run = subprocess.run(["claude", *args], cwd=self.project, env=self.env, stdin=subprocess.DEVNULL,
                              capture_output=True, text=True, timeout=120)
-        if run.returncode:
+        # The server here offers no safety check, so auto mode refuses some commands and says so.
+        if run.returncode and "[auto_mode_unchecked]" not in run.stderr + run.stdout:
             sys.exit(f"claude {' '.join(args)} failed:\n{run.stdout}{run.stderr}")
         return run.stdout
 
@@ -170,10 +171,12 @@ def test_hook(user):
     kept, sent = run("rm -rf old", "--permission-mode", "bypassPermissions")
     check("hook: the same holds if the user skips permissions", kept)
     kept, sent = run("rm -rf old", "--permission-mode", "auto")
-    check("hook: in auto mode it leaves the decision to Claude Code", not kept)
+    check("hook: in auto mode it stops a deletion that Claude Code does not check", kept and "clear-and-careful: 'rm'" in sent)
+    kept, sent = run("git reset --hard", "--permission-mode", "auto")
+    check("hook: in auto mode it leaves other commands to the check of Claude Code", "clear-and-careful: '" not in sent)
     strict = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_in_auto_mode": True}}}}
-    kept, sent = run("rm -rf old", "--permission-mode", "auto", "--settings", json.dumps(strict))
-    check("hook: with ask_in_auto_mode, it stops the command in auto mode too", kept and "clear-and-careful: 'rm'" in sent)
+    kept, sent = run("git reset --hard", "--permission-mode", "auto", "--settings", json.dumps(strict))
+    check("hook: with ask_in_auto_mode, it stops those commands too", "clear-and-careful: 'git reset'" in sent)
     kept, sent = run("echo done > old/b.txt; cat old/b.txt")
     check("hook: other commands run", "clear-and-careful: '" not in sent and os.path.exists(os.path.join(user.project, "old/b.txt")))
     off = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}

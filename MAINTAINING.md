@@ -25,7 +25,7 @@ The numbers stand only in the reports.
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
-| Auto mode without a prompt | A plain `rm -rf <folder>` in the project folder runs without the safety check of auto mode. Real models have not been tested. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
+| Auto mode without a prompt | Claude Code does not send a plain `rm -rf <folder>` in the project folder to the safety check. Not tested with real models and the server of a signed-in session. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
 
 ### Rules for tests
 
@@ -79,7 +79,7 @@ The test set gives an agent the prompt as a file. Two other checks run a real Cl
 
 ### Change the hook
 
-`plugins/styles/hooks/hooks.json` runs `ask-first.awk` before each tool call (`PreToolUse`). The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode it stays silent, because "ask" would overrule Claude Code and make the user wait. Auto mode does [not check every deletion](system-prompt/reports/auto-mode/report.md), so the option `ask_in_auto_mode` switches the question on there. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
+`plugins/styles/hooks/hooks.json` runs `ask-first.awk` before each tool call (`PreToolUse`). The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode, an "ask" overrules Claude Code and makes the user wait. So the script asks there only before deletions that Claude Code does not send to [its safety check](system-prompt/reports/auto-mode/report.md). The function `runs_unchecked()` names them. After a new version of Claude Code, run `system-prompt/reports/auto-mode/probe.py` and compare its table with that function. The option `ask_in_auto_mode` switches all questions on there. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
 
 ### Rename a plugin
 

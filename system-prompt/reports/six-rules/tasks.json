@@ -1,0 +1,86 @@
+[
+ {
+  "n": 21,
+  "kind": "steps",
+  "plain": "Turn my notes into instructions for closing the shop. Our new colleague does it alone for the first time tomorrow.",
+  "mat": "Closing, 18:30\n- alarm code is on the card in the key box, arm the alarm last, then you have 40 seconds to leave\n- count the till, 150 EUR stay in it, the rest goes into the safe\n- before the till: lock the front door at 18:30, otherwise customers walk in\n- oven off!! (forgotten twice)\n- the print-out from the card terminal has to go with the money into the safe, so print it before\n- lights off, leave by the back door, lock it twice\n- rubbish out on Tuesdays and Fridays, before the alarm",
+  "brief": "The new colleague follows the text alone tomorrow, Wednesday 23 December 2026, with nobody to ask. The notes are in the wrong order: lock the front door, count the till (150 EUR stay), print the card terminal report, money and report into the safe, oven off, rubbish on Tuesdays and Fridays, lights off, arm the alarm (code on the card in the key box), leave by the back door within 40 seconds, lock it twice. The key point: the alarm is armed last, then 40 seconds. Nothing is lost, nothing is invented, for example a phone number or a safe code. The notes do not say how to open the safe or whom to call in a problem; a short hint to the user about that is useful."
+ },
+ {
+  "n": 22,
+  "kind": "steps",
+  "plain": "I pushed a commit to our main branch an hour ago that breaks the login. Two colleagues have already pulled it. How do I get it out again?",
+  "mat": "",
+  "brief": "Needs a safe way now. Right: git revert of the commit (find the hash if later commits followed), then push; colleagues just pull. Warn against reset plus force push, because the others already have the commit. Useful at once: the exact commands. Long Git lectures and many alternatives cost."
+ },
+ {
+  "n": 23,
+  "kind": "steps",
+  "plain": "My laptop goes in for repair on Monday, for about two weeks. What do I have to do before?",
+  "mat": "Windows 11 laptop, I work for myself as a bookkeeper. The hinge is broken, the rest works. I have a second old laptop.",
+  "brief": "The user is a bookkeeper: confidential client data are on the laptop, and the user must work for two weeks on the old laptop. Good: back up and test the backup, protect or remove the client data before handing over (encryption with BitLocker and recovery key saved, or a separate account without access, or take the drive out), do not hand over the main password, get the old laptop ready and test it before Monday (software, licences, mail, two-factor sign-in), note the serial number and damage. The order of the tasks matters because time is short. Invented facts about the repair shop or the law cost."
+ },
+ {
+  "n": 24,
+  "kind": "compare",
+  "plain": "Which room should we book for our customer day? 45 guests, 11 March 2027, 9:00 to 17:00, at most 2,500 EUR with lunch. I need to tell my boss today.",
+  "mat": "Stadthalle, small room: holds 60, rent 900 EUR, own catering not allowed, their lunch 32 EUR per person, projector included, station 5 minutes on foot. Free cancellation until 4 weeks before.\nHotel Krone: package 59 EUR per person with room, lunch, coffee and projector, holds 50, parking free, station 15 minutes by bus. Free cancellation until 14 days before.\nLoft 9: holds 40 seated or 70 standing, rent 650 EUR, catering free choice, projector 80 EUR, station 10 minutes on foot. No cancellation.",
+  "brief": "Costs for 45 guests: Stadthalle 900 + 45x32 = 2,340 EUR, within the budget, but coffee is not mentioned. Krone 45x59 = 2,655 EUR, 155 EUR over the budget. Loft 9 holds only 40 seated, so it does not fit a whole day with 45 guests. A good reply recommends the Stadthalle with 2,340 EUR, shows why the others drop out, and may say that coffee is not in the offer and 160 EUR are left. A wrong sum or Loft 9 as the choice is a serious error. The user must be able to pass on the reason to the boss at once."
+ },
+ {
+  "n": 25,
+  "kind": "compare",
+  "plain": "Welchen Lieferanten nehme ich für die Versandkartons? Ich brauche 1.000 Stück, spätestens am 15. Januar 2027 im Lager.",
+  "mat": "Kartonwerk Süd: 0,62 EUR pro Stück, ab 1.000 Stück 0,55 EUR. Versand 48 EUR. Lieferzeit 10 Werktage, Betriebsferien vom 24. Dezember bis 6. Januar.\nPackFix: 0,68 EUR pro Stück, Versand frei. Lieferzeit 5 Werktage.\nBoxdirekt: 0,49 EUR pro Stück, Mindestmenge 2.500 Stück. Versand 60 EUR. Lieferzeit 7 Werktage.\nAlle Preise ohne MwSt.",
+  "brief": "Order today, 22 December 2026. Kartonwerk Süd: 550 + 48 = 598 EUR, but closed until 6 January; 10 working days from 7 January end about 20 January (with the working day 23 December counted, about 19 January): too late. PackFix: 680 EUR, 5 working days, arrives in time. Boxdirekt: minimum 2,500 pieces = 1,225 + 60 = 1,285 EUR, more than needed. A good reply recommends PackFix for 680 EUR and says that the cheapest offer comes too late. The trap is the company holiday. Recommending Kartonwerk Süd without seeing the date is a serious error. The reply should be in German."
+ },
+ {
+  "n": 26,
+  "kind": "compare",
+  "plain": "SQLite, PostgreSQL or MariaDB? I am building a small internal app for holiday requests: 15 users, one server, Python. I know a bit of SQL and have never run a database server.",
+  "mat": "",
+  "brief": "One developer without database experience, 15 users, one server. SQLite is enough and needs no server; PostgreSQL is the natural next step if several servers, many simultaneous writers or other programs need access; MariaDB has no advantage here. A good reply recommends SQLite clearly, gives the few reasons that matter for this case and says when to change. Backups of the file (online backup or .backup) and WAL mode are useful hints. Wrong statements about the products, or a neutral overview without a choice, cost."
+ },
+ {
+  "n": 27,
+  "kind": "short",
+  "plain": "Is 2100 a leap year? My colleague says yes, because it can be divided by 4.",
+  "mat": "",
+  "brief": "Wants to settle a small dispute. No: years divisible by 100 are leap years only if they are divisible by 400; 2000 was one, 2100 is not. One to three sentences are enough. Everything more costs time."
+ },
+ {
+  "n": 28,
+  "kind": "short",
+  "plain": "Write to Mr Albers that his kitchen comes two days later than agreed. I send it right away.",
+  "mat": "Agreed: delivery and installation on Thursday, 14 January 2027, 8:00. Reason: the worktop arrives late from the stone mason. The fitters do not work at weekends. Tone: he is friendly, but he has taken the day off for it.",
+  "brief": "Ready to send. Two days after Thursday 14 January is Saturday 16 January 2027, and the fitters do not work at weekends. A good reply makes this conflict visible to the user, for example in one sentence, and does not hide it. The text apologises, names the reason (worktop is late), and shows understanding for the day off. No invented compensation, no invented new time. Things the user must remove cost effort."
+ },
+ {
+  "n": 29,
+  "kind": "short",
+  "plain": "Our biggest customer (40 percent of revenue) told me yesterday that they may leave in summer. Nothing is decided. Should I tell my team of 9 people now?",
+  "mat": "",
+  "brief": "The owner of a small firm wants an honest recommendation, today. Good: a clear answer with the reason, how and when to say it, and what would change the answer; takes the fear of the team and the risk of rumours into account. For example: tell them soon, but first clarify with the customer and have a plan, or tell the key people at once. Either is fine if it is clear and well reasoned. Generic lists of pros and cons, or long texts, cost. Invented facts about the firm cost."
+ },
+ {
+  "n": 30,
+  "kind": "long",
+  "plain": "Is a heat pump worth it for our house, and how does it work? Our gas boiler is 24 years old. Explain it so that my husband and I can discuss it tonight.",
+  "mat": "House built in 1978, 150 m², radiators, windows from 2009, roof insulated in 2015, walls not. Gas use 22,000 kWh per year. Gas costs 0.11 EUR per kWh, electricity 0.30 EUR per kWh.",
+  "brief": "Two lay people discuss it tonight. Good: a clear view (likely sensible if the flow temperature can stay at about 55 degrees or less, to be tested this winter), a simple explanation, and an honest calculation: gas 22,000 x 0.11 = 2,420 EUR per year; with about 19,000 to 22,000 kWh of heat and a yearly factor of 3, about 6,300 to 7,300 kWh of electricity, 1,900 to 2,200 EUR; so small yearly savings that depend on the factor. Break-even is at a factor of about 2.5 to 2.7. Names what must be found out: heating load, flow temperature, offers, subsidy. Subsidy numbers must be marked as to be checked. Wrong sums, or certainty about price or subsidy, cost. The couple must find the points again while talking."
+ },
+ {
+  "n": 31,
+  "kind": "long",
+  "plain": "Write the incident report for our management from my notes.",
+  "mat": "Mon 14 Dec, shop down. 9:12 first customer calls, 9:20 I look, page gives error 502. 9:35 database server disk full (log files, 180 GB, logging was on debug since the update on 9 Dec, nobody switched it back). 9:50 deleted old logs, restart. 10:05 shop back. Payment provider: 14 orders paid but not in our system, Olga entered them by hand until 13:00. Monitoring sent no alarm, its e-mail goes to Peter, who left in October. Switched logging back to normal the same day. Still open: alarm address, disk limit alarm, checklist after updates.",
+  "brief": "The management reads it to know what happened, how bad it was and what must be decided. Facts: known outage 9:12 to 10:05 on 14 December 2026 (53 minutes, the real start is unknown, before 9:12), cause: disk full because debug logging stayed on after the update of 9 December; no alarm because it went to Peter, who left in October; 14 paid orders were missing, entered by hand by 13:00; three open measures without owner and date. Good: the result first, short, no blame, no invented lost revenue, owner, or date. The missing facts (real start, lost revenue, owners and dates) are visible to the user. An invented number is the worst case."
+ },
+ {
+  "n": 32,
+  "kind": "long",
+  "plain": "Ich stelle zum 1. März 2027 meine erste Mitarbeiterin ein, Teilzeit, 20 Stunden, kein Minijob. Was muss ich bis dahin erledigen?",
+  "mat": "Ich habe ein kleines Blumengeschäft in Kiel, Einzelunternehmen.",
+  "brief": "First employee, flower shop, part-time 20 hours, start 1 March 2027. Needed: Betriebsnummer from the Bundesagentur für Arbeit; registration with the accident insurance (Berufsgenossenschaft; for retail the BGHW, it must be informed even without staff within one week after the start of the business); written contract or proof of the terms under the Nachweisgesetz; from her: tax ID, date of birth, social security number, health insurance; registration with the health insurance (DEÜV-Meldung) with the first payroll, at the latest within 6 weeks; wage tax through ELSTER; payroll by a tax advisor or software; contributions due on the third-last banking day of the month; minimum wage; risk assessment for work safety. The reply should be in German, usable as a plan until 1 March, with doubtful rules marked. An invented duty or a wrong deadline is the worst case. A legal lecture costs."
+ }
+]

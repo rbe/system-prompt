@@ -51,7 +51,7 @@ To check that the plugin is active, run `claude plugin list` in your shell. The 
 
 When a command or a tool can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. It recognizes common commands such as `rm`, `git reset --hard`, `git push --force`, `mail`, `npm publish`, and `curl` with data, and tools of MCP servers whose name says that they delete or send.
 
-**In auto mode, the plugin does not ask.** Auto mode is the normal start mode of Claude Code since version 2.1.283. There, Claude Code sends many commands to its own safety check, which is meant to block dangerous steps such as a force push. But a plain `rm -rf <folder>` in your project folder ran without that check in our [test](system-prompt/reports/auto-mode/report.md). To be asked in auto mode too, set `ask_in_auto_mode` to `true`. You then wait for a question more often. To change the mode, press Shift+Tab in the terminal. Source: [Permission modes](https://code.claude.com/docs/en/permission-modes).
+**In auto mode, the plugin asks only before a plain `rm` in your project folder,** such as `rm -rf old`. Auto mode is the normal start mode of Claude Code since version 2.1.283. There, Claude Code sends most risky commands to its own safety check, but in our [test](system-prompt/reports/auto-mode/report.md) it let a plain `rm` pass. With a signed-in account, the server may still stop it, but we have not tested that. So the plugin asks for these commands and leaves the rest to Claude Code. To be asked before every command that can delete or send, set `ask_in_auto_mode` to `true`. You then wait for a question more often. To change the mode, press Shift+Tab in the terminal. Source: [Permission modes](https://code.claude.com/docs/en/permission-modes).
 
 The plugin's question is no complete protection:
 
@@ -60,7 +60,7 @@ The plugin's question is no complete protection:
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
-If nobody can answer, for example with `claude -p` in a scheduled job without auto mode, Claude Code refuses the command. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
+If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
 
 ```json
 {
