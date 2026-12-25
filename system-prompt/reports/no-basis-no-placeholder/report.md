@@ -59,7 +59,7 @@ Both versions lose most on the farewell message for a colleague (usefulness 2.0 
 
 - The other 14 tests ran once on Opus with wording 2, and all passed. That includes test 25 (settled fact), which 14.5 passed in 1 of 3 runs.
 
-**A useful finding for 14.5:** the rule on planted instructions forbids "[passage omitted]" by quoting it, and Opus then copies the marker. Wording 2 no longer quotes it, and the marker is gone from all 8 runs. Version 14.5 has the old rule. The change was tested only inside wording 2, not in 14.5 itself.
+**Correction, 25 December 2026:** this report first said that Opus copies the marker "[passage omitted]" from the rule that forbids it, and that wording 2 therefore fixes 14.5. [A later test](../no-marker/report.md) put the same sentence into 14.5, and the marker was in 4 of 8 replies. So the 8 of 8 of wording 2 did not repeat there, and the explanation is not supported.
 
 ## What this does not show
 
