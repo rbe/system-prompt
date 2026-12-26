@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/^- \[ \] Call the printer$/- [x] Call the printer/' todo.md && echo '- [ ] Buy stamps' >> todo.md

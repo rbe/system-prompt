@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/© 2025 Nordwind/© 2026 Nordwind/' site/*.html && grep -n 'Nordwind' site/*.html

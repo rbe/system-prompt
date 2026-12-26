@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/© 2025/© 2026/' site/*.html

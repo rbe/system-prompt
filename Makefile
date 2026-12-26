@@ -53,6 +53,7 @@ check-plugins:
 	claude plugin validate .
 	@for plugin in plugins/*/; do claude plugin validate "$$plugin" || exit 1; done
 	scripts/test-ask-first.py
+	scripts/test-keep-copy.py
 	scripts/test-plugin.py
 
 # Needs a signed-in Claude Code and costs usage. It works only in throwaway folders.

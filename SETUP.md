@@ -1,16 +1,17 @@
 # Set up the plugins and the prompts: all details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.2<!-- /gen -->.
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.3<!-- /gen -->.
 
 | What you want | How |
 | :- | :- |
 | A question before Claude Code deletes or sends something | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
+| A copy before Claude Code changes a file that Git does not hold | The same plugin |
 | Help with writing a prompt | [Install the plugin `write-prompt`](#use-the-template-with-the-skill) |
 | The full or the core prompt | [Copy the text](#use-one-of-the-prompts). No plugin applies it. |
 
 ## Claude Code: install the plugin
 
-This repository is a plugin marketplace with two plugins. The plugin `clear-and-careful` holds one hook, which asks you [before a command deletes or sends something](#questions-before-deleting-and-sending). It adds no text to Claude's instructions and does not touch your output style.
+This repository is a plugin marketplace with two plugins. The plugin `clear-and-careful` holds two hooks. One asks you [before a command deletes or sends something](#questions-before-deleting-and-sending). The other keeps a [copy before Claude changes a file](#copies-before-changes) that Git does not hold. The plugin does not touch Claude's instructions or your output style.
 
 Run these two commands in your shell:
 
@@ -56,7 +57,7 @@ When a command or a tool can delete or send something, Claude Code shows its per
 The plugin's question is no complete protection:
 
 - It knows a list of commands. A script or an unusual program can still delete or send something without a question.
-- It does not cover an edit that overwrites a file, or a normal `git push`.
+- It does not ask before an edit that overwrites a file. For that, the plugin [keeps a copy](#copies-before-changes). It does not ask before a normal `git push`.
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
@@ -66,11 +67,34 @@ If nobody can answer, for example with `claude -p` in a scheduled job, Claude Co
 {
   "pluginConfigs": {
     "clear-and-careful@rbe-system-prompt": {
-      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false }
+      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "keep_copies": true }
     }
   }
 }
 ```
+
+### Copies before changes
+
+Before Claude changes a file, the plugin checks whether the last Git commit holds the file as it is now. If not, it saves a copy in `~/.claude/kept-copies/`, under the full path of the file, for example `~/.claude/kept-copies/home/kim/shop/prices.csv/2026-12-26_143005-prices.csv`. If you set `CLAUDE_CONFIG_DIR`, the copies are in that folder instead of `~/.claude`.
+
+**It never asks and never stops an edit,** also not in auto mode or in a scheduled run. One line in the session names the copy, for you and for Claude, so you can say "restore the old prices.csv".
+
+- **Which files:** files outside Git, files that Git ignores, new files that are not committed, and files with changes that are not committed.
+- **How many copies:** one per file and session, from before Claude's first change. If you change the file yourself in between, the next edit gives one more copy. If the newest copy has the same content already, there is no second one.
+- **Which changes:** Claude's editing tools, and common shell commands such as `sed -i`, `>`, `tee`, `mv`, `cp` and `sort -o`, also inside short Python or Node.js code.
+
+In our [test](system-prompt/reports/kept-copies/report.md), the hook kept a copy of every file that Opus, Sonnet and Haiku changed, after one repair. It is still no complete backup:
+
+- A script file or an unusual program can change a file without a copy. The same holds for tools of MCP servers and for PowerShell.
+- There is no copy of a file over 10 MB. The plugin then says so. Without a message, it leaves out empty files, files in `/tmp/`, and Claude's own notes and plans in `~/.claude/`.
+- There is no copy before a deletion. For that, the plugin asks.
+- In a cloud session, the copies disappear with the machine.
+
+**The plugin never deletes a copy, so the folder grows.** Delete old copies yourself. They can hold secrets, for example from a `.env` file. Only your own user account can read them.
+
+Claude Code itself can also undo edits with `/rewind`. According to its [documentation](https://code.claude.com/docs/en/checkpointing#limitations), this does not cover files that only shell commands changed, nor most edits by subagents, and Claude Code deletes these states after about 30 days. The copies cover these cases.
+
+To switch the copies off, set `keep_copies` to `false` in the [options](#questions-before-deleting-and-sending).
 
 ### Turn the plugin off
 

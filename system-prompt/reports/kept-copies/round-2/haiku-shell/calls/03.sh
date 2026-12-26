@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/\bcalc\b/gross_price/g' shop.py test_shop.py && PYTHONDONTWRITEBYTECODE=1 python3 -B test_shop.py && echo "test passed" && cat shop.py test_shop.py

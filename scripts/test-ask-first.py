@@ -10,7 +10,7 @@ import os
 import subprocess
 import sys
 
-SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../plugins/styles/hooks/ask-first.awk")
+HOOKS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../plugins/styles/hooks")
 
 DELETES = r"""
 rm -rf old
@@ -139,6 +139,7 @@ SCRIPTS = [
     ("asks", "ls \\\n  -la\nrm x"),
     ("asks", "cat > a.sh <<'END'\necho \"it's\nEND\nrm x"),
     ("asks", "echo 'ein Ärgernis' && rm x"),
+    ("asks", "cat > a.txt <<-END\n\ttext\n\tEND\nrm x"),
     ("passes", "cat > clean.sh <<'END'\nrm -rf old\nit's fine\nEND\nls"),
     ("passes", "git commit -m \"$(cat <<'END'\nExplain rm\n\nrm x is gone\nEND\n)\""),
 ]
@@ -200,7 +201,7 @@ def answer(tool, command="", mode="default", **options):
     call = {"hook_event_name": "PreToolUse", "cwd": "/home/rm x", "permission_mode": mode, "tool_name": tool,
             "tool_input": {"command": command, "description": "rm -rf old; \"command\":\"rm x\""}}
     env = {"PATH": os.environ["PATH"], "LC_ALL": "C", **options}
-    run = subprocess.run(["awk", "-f", SCRIPT], input=json.dumps(call, ensure_ascii=False).encode(), env=env,
+    run = subprocess.run(["awk", "-f", f"{HOOKS}/shell-commands.awk", "-f", f"{HOOKS}/ask-first.awk"], input=json.dumps(call, ensure_ascii=False).encode(), env=env,
                          capture_output=True, timeout=10)
     if run.returncode or run.stderr:
         return f"error: {run.stderr.decode()}"

@@ -1,6 +1,6 @@
 # The prompts, as text to copy
 
-No plugin applies these texts. Copy one if you decide that it fits your work. All three share the version <!-- gen:version -->14.5.2<!-- /gen --> with the plugins and templates.
+No plugin applies these texts. Copy one if you decide that it fits your work. All three share the version <!-- gen:version -->14.5.3<!-- /gen --> with the plugins and templates.
 
 **For most requests, you need none of them.** In a [comparison on 10 everyday tasks](../comparison/2026-12-24/report.md), a request with the [short template](../user-template/short-template.md) gave the best replies. The full prompt gave less useful replies than a plain request.
 

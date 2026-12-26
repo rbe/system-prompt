@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/Sundholm GmbH/Sundholm AG/g' letters/*.txt

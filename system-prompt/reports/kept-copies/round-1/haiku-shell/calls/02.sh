@@ -1,0 +1,1 @@
+cd PROJECT && awk -F, 'BEGIN{OFS=","} NR==1{print; next} {printf "%s,%.2f\n", $1, $2*1.05}' prices.csv > prices.csv.new && mv prices.csv.new prices.csv && cat prices.csv

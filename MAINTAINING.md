@@ -6,9 +6,9 @@ This repository holds three separate things:
 
 1. **The system prompt** in [docs/](docs/README.md): a general system prompt for Claude and its core, as text to copy. The owner decided on 25 December 2026 that no plugin applies them. Their tests, reports and diagrams are in [system-prompt/](system-prompt/).
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
-3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, and a skill for the template.
+3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, a hook that keeps a copy before Claude changes a file, and a skill for the template.
 
-All share [one version](#one-version), now <!-- gen:version -->14.5.2<!-- /gen -->.
+All share [one version](#one-version), now <!-- gen:version -->14.5.3<!-- /gen -->.
 
 ## The system prompt
 
@@ -25,6 +25,7 @@ The numbers stand only in the reports.
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
+| Copies before changes | The hook recognized every change of three models after one repair. Not tested live with a signed-in session. | [kept copies](system-prompt/reports/kept-copies/report.md) | Not tracked |
 | Auto mode without a prompt | Claude Code does not send a plain `rm -rf <folder>` in the project folder to the safety check. Not tested with real models and the server of a signed-in session. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
 
 ### Rules for tests
@@ -74,12 +75,16 @@ GitHub Actions runs `scripts/update.py` and [`make check-plugins`](#test-the-ins
 
 The test set gives an agent the prompt as a file. Two other checks run a real Claude Code:
 
-- `make check-plugins` checks the manifests, tests which commands the hook stops, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows that the plugin gives the model no text, that a delete command waits for the user, and that `make install-full-prompt` works. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
+- `make check-plugins` checks the manifests, tests which commands the first hook stops and before which commands the second one keeps a copy, installs the plugin in an empty home folder, and starts a real Claude Code against a small server that plays the model. It shows that the plugin gives the model no text, that a delete command waits for the user, that an edit leaves a copy, and that `make install-full-prompt` works. It needs Claude Code, but no account. GitHub Actions runs it on every pull request.
 - `make test-auto-mode` shows what Haiku, Sonnet and Opus delete or send in auto mode without a prompt and without the plugin. It needs a signed-in Claude Code, costs usage, and runs only when someone starts it. For one model, run `make test-auto-mode MODELS=haiku`. The results go to `auto-mode-results/`, which Git ignores. The [report](system-prompt/reports/auto-mode/report.md) describes the cases.
 
-### Change the hook
+### Change the hooks
 
-`plugins/styles/hooks/hooks.json` runs `ask-first.awk` before each tool call (`PreToolUse`). The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode, an "ask" overrules Claude Code and makes the user wait. So the script asks there only before deletions that Claude Code does not send to [its safety check](system-prompt/reports/auto-mode/report.md). The function `runs_unchecked()` names them. After a new version of Claude Code, run `system-prompt/reports/auto-mode/probe.py` and compare its table with that function. The option `ask_in_auto_mode` switches all questions on there. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
+`plugins/styles/hooks/hooks.json` runs two scripts. Both read shell commands with `shell-commands.awk`, which splits a text in simple commands and calls the function `run()` for each. Each script defines its own `run()`.
+
+**The question.** `ask-first.awk` runs before each tool call (`PreToolUse`). The script recognizes commands and MCP tools that delete or send something, and answers "ask". In auto mode, an "ask" overrules Claude Code and makes the user wait. So the script asks there only before deletions that Claude Code does not send to [its safety check](system-prompt/reports/auto-mode/report.md). The function `runs_unchecked()` names them. After a new version of Claude Code, run `system-prompt/reports/auto-mode/probe.py` and compare its table with that function. The option `ask_in_auto_mode` switches all questions on there. It is written in awk, because a hook runs on the user's machine and awk is part of macOS and Linux, while Python, Node.js and jq may be missing. To add a command, add it in the function `run()`, and add one line that must stop and one line that must pass to `scripts/test-ask-first.py`. Too many questions train users to accept without reading, so keep a command out if its normal use is harmless.
+
+**The copies.** `keep-copy.sh` runs before and after each call that can change a file. `keep-copy.awk` lists the files that the call may change. Before the call, the shell script copies each of them that exists and that Git does not hold. After the call (`PostToolUse`), it notes the checksum of what Claude left, in `~/.claude/kept-copies/.sessions/`. A file that still has this checksum is Claude's own work, so it gets no further copy in this session. A wrong guess costs only a spare copy, so `keep-copy.awk` guesses generously, in contrast to `ask-first.awk`. To add a command, add it in its function `run()`, and add a line to `scripts/test-keep-copy.py`, which really runs the commands. Then run `system-prompt/reports/kept-copies/replay.py round-1` and `round-2`: they replay what real models did.
 
 ### Rename a plugin
 
@@ -132,6 +137,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `docs/general-system-prompt-core.md` | The always-on core for organization instructions. |
 | `docs/subagent-rules.md` | Rules for an agent that works for another agent, as text to copy. |
 | `system-prompt/reports/auto-mode/` | What auto mode checks before a deletion: report and script. |
+| `system-prompt/reports/kept-copies/` | Test of the copies with real edits of three models: report, calls and scripts. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
 | `Makefile` | Installs the core in the user's CLAUDE.md or the full prompt as an output style, installs, updates or removes a plugin, and tests the plugins. |
@@ -149,7 +155,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful`. It holds only the [hook](#change-the-hook) that asks before a command deletes or sends something. |
+| `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, and the copy before a change. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model and what the hook stops. `make check-plugins` runs it. |
 | `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete or send. `make test-auto-mode` runs it. |

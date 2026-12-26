@@ -1,5 +1,5 @@
 {
-  "description": "Asks the user before a command deletes or sends something",
+  "description": "Asks the user before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold",
   "hooks": {
     "PreToolUse": [
       {
@@ -7,8 +7,30 @@
         "hooks": [
           {
             "type": "command",
-            "command": "LC_ALL=C awk -f \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-first.awk\"",
+            "command": "LC_ALL=C awk -f \"${CLAUDE_PLUGIN_ROOT}/hooks/shell-commands.awk\" -f \"${CLAUDE_PLUGIN_ROOT}/hooks/ask-first.awk\"",
             "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|MultiEdit|Write|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/keep-copy.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|MultiEdit|Write|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/keep-copy.sh\"",
+            "timeout": 30
           }
         ]
       }

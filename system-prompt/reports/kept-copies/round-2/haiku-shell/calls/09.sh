@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/$/\r/' log.txt
