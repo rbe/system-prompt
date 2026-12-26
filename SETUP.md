@@ -147,7 +147,9 @@ An administrator puts the text in the managed CLAUDE.md and distributes it, for 
 
 ## Use the template with the skill
 
-The plugin `write-prompt` contains a skill of the same name. It is separate from the other plugin, so you can install it alone. The skill checks a draft prompt against the 8 questions of the template, or asks for the facts and fills in the template.
+The plugin `write-prompt` contains a skill of the same name. It is separate from the other plugin, so you can install it alone. The skill checks a draft prompt, or asks for the facts and fills in a template.
+
+It uses the [short template](user-template/short-template.md) with 3 fields, because that one ranked best in the [comparison](comparison/2026-12-24/report.md). It uses the [full template](user-template/prompt-template.md) with 9 fields if you ask for it, if you will use the prompt again and again, if the task has more than about 3 parts, or if your draft already has these fields. To choose yourself, write "with the short template" or "with the 9 fields".
 
 - **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
 - **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.

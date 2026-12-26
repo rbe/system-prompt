@@ -17,7 +17,7 @@
       "user-template/short-template.md",
       "plugins/write-prompt/skills/write-prompt/SKILL.md"
     ],
-    "sha256": "f538a2773a3375d82d7cff2d2cf22e5c6b5532b07815dd5c87f9f84bdf978783"
+    "sha256": "c0ce6364fdbff2f4f38fedd705a73e358152a3971381b2bfedc5c53f861fe60d"
   },
   "test-67": {
     "files": [

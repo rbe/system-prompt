@@ -2,7 +2,7 @@
   "name": "write-prompt",
   "displayName": "Write prompt",
   "version": "14.5.2",
-  "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions",
+  "description": "Writes a task prompt with you or checks your draft, with the short template (goal, material, done when) or the full one with 9 fields",
   "author": {
     "name": "rbe"
   },
