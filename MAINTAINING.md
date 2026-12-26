@@ -8,7 +8,7 @@ This repository holds three separate things:
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, and a skill for the template.
 
-All share [one version](#one-version), now <!-- gen:version -->14.5.1<!-- /gen -->.
+All share [one version](#one-version), now <!-- gen:version -->14.5.2<!-- /gen -->.
 
 ## The system prompt
 

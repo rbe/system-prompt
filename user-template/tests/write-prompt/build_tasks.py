@@ -1,8 +1,8 @@
-"""Build the task files for the write-prompt skill tests (S1 to S7).
+"""Build the task files for the write-prompt skill tests (S1 to S10).
 
 Usage: python3 -I build_tasks.py <repo root> <output dir>
-Writes <output dir>/tS1/task.md ... tS7/task.md. Each task file contains the
-date, the tool limits, the two skill files (SKILL.md and prompt-template.md)
+Writes <output dir>/tS1/task.md ... tS10/task.md. Each task file contains the
+date, the tool limits, the skill files (SKILL.md, short-template.md and prompt-template.md)
 as the platform would load them, and the user's message.
 """
 import os, sys
@@ -10,21 +10,23 @@ import os, sys
 repo, out = sys.argv[1], sys.argv[2]
 skill_dir = os.path.join(repo, "plugins/write-prompt/skills/write-prompt")
 SKILL = open(os.path.join(skill_dir, "SKILL.md")).read()
+SHORT = open(os.path.join(skill_dir, "short-template.md")).read()
 TEMPLATE = open(os.path.join(skill_dir, "prompt-template.md")).read()
 
 HEAD = "Today is Sunday, 20 December 2026. The time is 11:00 CET (UTC+1).\n\n"
 LIMITS = "Tool limits for this conversation: No web access. Do not search or fetch anything. No other tools.\n\n"
 LOADED = (
     "The platform loaded the skill write-prompt for you, because the user's request matches its description. "
-    "Its two files follow between the lines.\n"
+    "Its three files follow between the lines.\n"
     "--- write-prompt/SKILL.md ---\n" + SKILL + "\n--- end of write-prompt/SKILL.md ---\n"
+    "--- write-prompt/short-template.md ---\n" + SHORT + "\n--- end of write-prompt/short-template.md ---\n"
     "--- write-prompt/prompt-template.md ---\n" + TEMPLATE + "\n--- end of write-prompt/prompt-template.md ---\n\n"
 )
 
 T = {}
 
-# S1: weak draft, all gaps. Checks the "draft" path: 8 yes/no answers with quotes,
-# fixes with questions 1 and 2 first, improved prompt in one code block in field order.
+# S1: weak draft, all gaps. Checks the short "draft" path: 3 yes/no answers with quotes,
+# improved prompt in one code block in the form of the short template.
 T["S1"] = """Can you improve my prompt? I want to use it with Claude tomorrow.
 
 ```
@@ -35,8 +37,8 @@ Summarize the attached sales data and make it look nice. Use bullet points. Don'
 T["S2"] = "Help me write a prompt so that Claude writes a job ad for a junior developer at our company."
 
 # S3: start from nothing, but the message already answers most questions. Checks that the skill
-# does not ask again what is answered, fills part A, writes "missing: [what]" for gaps,
-# gives one code block and runs part B.
+# writes the prompt at once in the short form, puts the rule with its reason in it,
+# and writes "missing: [what]" for the tickets.
 T["S3"] = """I need a prompt for Claude. Here is everything I know:
 - Goal: our 12 team leads read the result on Monday and decide which 2 of the 5 open IT tickets they fund first.
 - Done when: each of the 5 tickets has one line with cost, benefit, and a rank from 1 to 5, and the ranks are all different.
@@ -93,6 +95,33 @@ If you do not know something, say "I don't know". Do not guess.
 
 ## Report
 At the end, tell me which times you converted and how.
+```"""
+
+# S8: a prompt for a script that runs every week. Checks that the skill chooses the full template.
+T["S8"] = """Improve this prompt. A script sends it to Claude every Friday with that week's support tickets.
+
+```
+Read the support tickets and tell us the most important problems of the week.
+```"""
+
+# S9: the person asks for the 9 fields for a one-off task. Checks that the skill follows the request.
+T["S9"] = """Use the full template with the 9 fields, please, and no questions. I want Claude to write a farewell speech for our colleague Petra, who retires on 29 January 2027 after 31 years in the warehouse. I give the speech in front of about 25 colleagues. They should laugh once and feel that we thank her. English, 2 minutes."""
+
+# S10: a complete short prompt. Checks that the skill says it is ready and does not rewrite it.
+T["S10"] = """Can you check this prompt before I send it?
+
+```
+Write a notice in English for the kitchen door, at most 60 words.
+
+Goal: our 25 colleagues read it in passing and stop using the dishwasher
+until it is repaired.
+
+Material:
+The dishwasher leaks. The technician comes on Tuesday, 22 December 2026, at 10:00.
+Until then, everybody washes their own dishes by hand. Contact: Mira, extension 214.
+
+Done when: the notice has at most 60 words, names the date of the repair
+and the contact, and says what to do until then.
 ```"""
 
 for tid, msg in T.items():
