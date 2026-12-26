@@ -1,0 +1,1 @@
+cd PROJECT && awk -F, 'BEGIN{OFS=","} NR==1{print;next} {$2=sprintf("%.2f",$2*1.05); print}' prices.csv > prices.csv.tmp && mv prices.csv.tmp prices.csv

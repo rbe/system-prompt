@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/^port = 8080$/port = 9090/' settings.ini && cat settings.ini

@@ -1,0 +1,1 @@
+cd PROJECT && sed -i -e 's/"timeout": 10,/"timeout": 30,/' -e '/"debug":/d' config.json

@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/12 January 2027/19 January 2027/' agenda.md && grep -n 'January' agenda.md

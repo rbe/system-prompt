@@ -1,6 +1,6 @@
 # Work well with Claude: start here
 
-This repository gives you two things. A **short template** helps you write a good request. A **plugin for Claude Code** asks you before a command deletes or sends something.
+This repository gives you two things. A **short template** helps you write a good request. A **plugin for Claude Code** asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold.
 
 Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-24/report.md), it gave the best replies.
 
@@ -54,7 +54,7 @@ claude plugin marketplace add rbe/system-prompt
 claude plugin install clear-and-careful@rbe-system-prompt
 ```
 
-Claude Code then asks you before a command deletes or sends something. The plugin changes nothing else. In auto mode, it asks only before deletions that Claude Code does not check itself. [SETUP.md](SETUP.md#questions-before-deleting-and-sending) explains this and the options.
+Claude Code then asks you before a command deletes or sends something. Before Claude changes a file that Git does not hold, the plugin saves a [copy](SETUP.md#copies-before-changes), without a question. In auto mode, the plugin asks only before deletions that Claude Code does not check itself. [SETUP.md](SETUP.md#questions-before-deleting-and-sending) explains this and the options.
 
 **The system prompts of this repository are now text to copy.** No plugin applies them any more, because in the comparison the full prompt made everyday replies less useful than a plain request. If Claude works with your files, your mail, or other tools, they can still fit. [docs/](docs/README.md) holds them with their test results.
 

@@ -137,7 +137,7 @@ def check(name, passed):
 
 
 def test_no_text(user):
-    """The plugin must not add text for the model: the prompts are only text to copy."""
+    """The plugin must not add a prompt for the model: the prompts are only text to copy."""
     task = ("Agent", {"description": "Read", "prompt": "Read the notes.", "subagent_type": "general-purpose"})
     sent = [texts(r) for r in user.session([task])]
     for name in ("general-system-prompt.md", "general-system-prompt-core.md", "subagent-rules.md"):
@@ -188,11 +188,43 @@ def test_hook(user):
     check("hook: the user can switch the question off", not kept)
 
 
+def test_copies(user):
+    """A file that Git does not hold is copied before each kind of change, without a question."""
+    agenda = os.path.join(user.project, "agenda.md")
+
+    def run(change, *options):
+        # The model must have read a file before Claude Code lets it edit the file.
+        user.write("agenda.md", "12 January\n")
+        sent = texts(user.session([("Read", {"file_path": agenda}), change], *options)[-1])
+        with open(agenda, encoding="utf-8") as f:
+            changed = f.read() != "12 January\n"
+        kept = []
+        for path, _, names in os.walk(os.path.join(user.home, ".claude/kept-copies")):
+            for name in names:
+                if name.endswith("-agenda.md"):
+                    with open(os.path.join(path, name), encoding="utf-8") as f:
+                        kept.append(f.read())
+                    os.remove(os.path.join(path, name))
+        return changed, kept == ["12 January\n"], " is kept as " in sent
+
+    edit = ("Edit", {"file_path": agenda, "old_string": "12", "new_string": "19"})
+    write = ("Write", {"file_path": agenda, "content": "19 January\n"})
+    shell = ("Bash", {"command": "sed -i s/12/19/ agenda.md", "description": "Edit"})
+    for name, change in (("Edit", edit), ("Write", write), ("sed -i", shell)):
+        check(f"copy: {name} runs without a question, a copy is there, and the model learns its place",
+              run(change, "--allowedTools", "Bash", "Edit", "Write") == (True, True, True))
+    check("copy: the same in auto mode", run(edit, "--permission-mode", "auto") == (True, True, True))
+    changed, _, _ = run(edit)
+    check("copy: the hook does not allow an edit that the user did not allow", not changed)
+
+
 def main():
-    with tempfile.TemporaryDirectory() as folder:
+    # Not in /tmp: the hooks have special rules for temporary files.
+    with tempfile.TemporaryDirectory(prefix="plugin-test-", dir=os.path.expanduser("~")) as folder:
         user = User(folder, PLUGIN)
         test_no_text(user)
         test_output_style(user)
+        test_copies(user)
         test_hook(user)
     sys.exit(1 if failed else 0)
 

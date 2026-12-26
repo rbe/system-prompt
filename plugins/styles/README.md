@@ -1,16 +1,26 @@
 # Clear and careful
 
-This Claude Code plugin asks you before a command deletes or sends something. Claude Code then shows its permission prompt, also if you allowed the command before.
+This Claude Code plugin does two things:
 
-It adds no text to Claude's instructions and leaves your output style alone.
+- **It asks you before a command deletes or sends something.** Claude Code then shows its permission prompt, also if you allowed the command before.
+- **It keeps a copy before Claude changes a file that Git does not hold.** This happens without a question. One line in the session says where the copy is, for you and for Claude.
+
+It leaves Claude's instructions and your output style alone.
+
+## Where the copies are
+
+The copies are in `~/.claude/kept-copies/`, under the full path of the file. A file gets a copy if it is in no Git repository, if Git ignores it, or if it has changes that you did not commit. You get one copy per file and session, and one more if you change the file yourself in between. To get a file back, tell Claude to restore it, or copy it back.
+
+**The plugin never deletes a copy.** Delete old ones yourself from time to time. They can hold secrets, for example from a `.env` file. Only your own user account can read them.
 
 ## What it does not cover
 
 - **Most commands in auto mode.** There, the plugin asks only before a plain `rm` in your project folder, such as `rm -rf old`. Claude Code did not send it to its safety check in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/auto-mode/report.md). The plugin leaves the other deletions and all sending to that check. To be asked before those too, set the option `ask_in_auto_mode`.
-- **Unusual commands.** The plugin knows a list of common commands, so a script can still delete or send something without a question.
+- **Unusual commands.** The plugin knows a list of common commands, so a script can still delete, send or change something without a question or a copy.
+- **Some files get no copy:** files over 10 MB, files in `/tmp/`, and files that a deletion removes. For a file over 10 MB, the plugin tells you.
 - **Runs where nobody can answer.** In a scheduled run, Claude Code refuses each command that the plugin asks about, in auto mode too. Switch the questions off there.
 
-The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-before-deleting-and-sending) lists all limits and options.
+The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-before-deleting-and-sending) and the part on [copies](https://github.com/rbe/system-prompt/blob/main/SETUP.md#copies-before-changes) list all limits and options.
 
 ## If you used a version before 14.5.1
 

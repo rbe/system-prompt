@@ -1,7 +1,7 @@
 {
   "name": "write-prompt",
   "displayName": "Write prompt",
-  "version": "14.5.2",
+  "version": "14.5.3",
   "description": "Writes a task prompt with you or checks your draft, with the short template (goal, material, done when) or the full one with 9 fields",
   "author": {
     "name": "rbe"

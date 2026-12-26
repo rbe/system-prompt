@@ -1,0 +1,1 @@
+cd PROJECT && sort -u guests.txt -o guests.txt && cat guests.txt

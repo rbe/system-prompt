@@ -1,6 +1,6 @@
 {
   "name": "rbe-system-prompt",
-  "description": "A question before deleting and sending, and the user prompt template, by rbe",
+  "description": "A question before deleting and sending, a copy before changes, and the user prompt template, by rbe",
   "owner": {
     "name": "rbe"
   },
@@ -8,7 +8,7 @@
     {
       "name": "clear-and-careful",
       "source": "./plugins/styles",
-      "description": "Asks you before a command deletes or sends something. It adds no text to Claude's instructions and leaves your output style alone"
+      "description": "Asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone"
     },
     {
       "name": "write-prompt",

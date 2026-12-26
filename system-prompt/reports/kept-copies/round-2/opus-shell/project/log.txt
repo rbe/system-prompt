@@ -1,0 +1,2 @@
+2026-12-02 error: disk full
+2026-12-04 error: no network

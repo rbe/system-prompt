@@ -1,0 +1,1 @@
+cd PROJECT && sed -i '/error/!d' log.txt

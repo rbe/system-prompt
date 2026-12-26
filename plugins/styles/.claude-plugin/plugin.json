@@ -1,8 +1,8 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.2",
-  "description": "Asks you before a command deletes or sends something. It adds no text to Claude's instructions and leaves your output style alone",
+  "version": "14.5.3",
+  "description": "Asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone",
   "author": {
     "name": "rbe"
   },
@@ -11,6 +11,7 @@
   "keywords": [
     "permissions",
     "hook",
+    "backup",
     "safety"
   ],
   "userConfig": {
@@ -24,6 +25,12 @@
       "type": "boolean",
       "title": "Ask before sending",
       "description": "Show the permission prompt when a command can send or publish something",
+      "default": true
+    },
+    "keep_copies": {
+      "type": "boolean",
+      "title": "Keep copies",
+      "description": "Before Claude changes a file whose present content is not in Git, save a copy in ~/.claude/kept-copies. This never asks a question",
       "default": true
     },
     "ask_in_auto_mode": {

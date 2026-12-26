@@ -1,0 +1,1 @@
+cd PROJECT && cat notes/tuesday.txt >> notes/monday.txt

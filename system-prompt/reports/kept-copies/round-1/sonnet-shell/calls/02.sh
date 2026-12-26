@@ -1,0 +1,1 @@
+cd PROJECT && sed -i 's/\(<footer>© \)2025/\12026/' site/*.html

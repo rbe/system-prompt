@@ -1,0 +1,1 @@
+cd PROJECT && LC_ALL=C sort -u -o guests.txt guests.txt
