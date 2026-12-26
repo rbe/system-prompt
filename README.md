@@ -37,7 +37,7 @@ Ask at most 5 questions, each with your recommended answer.
 
 In a [test on three models](system-prompt/reports/parts-as-skills/report.md), the second sentence gave better questions than the first one alone.
 
-**For a large task, or a prompt that you use again and again,** use the [full template](user-template/prompt-template.md) with 9 fields. The plugin `write-prompt` fills it in with you or checks your draft. [SETUP.md](SETUP.md#use-the-template-with-the-skill) says how to install it.
+**For a large task, or a prompt that you use again and again,** use the [full template](user-template/prompt-template.md) with 9 fields. The plugin `write-prompt` fills in either template with you or checks your draft. It uses the short one unless your task needs the full one. [SETUP.md](SETUP.md#use-the-template-with-the-skill) says how to install it.
 
 ## 2. Try it
 

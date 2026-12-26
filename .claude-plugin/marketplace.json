@@ -13,7 +13,7 @@
     {
       "name": "write-prompt",
       "source": "./plugins/write-prompt",
-      "description": "Walks you through the user prompt template: writes a task prompt with you, or checks your draft against the template's 8 questions"
+      "description": "Writes a task prompt with you or checks your draft, with the short template (goal, material, done when) or the full one with 9 fields"
     }
   ],
   "renames": {

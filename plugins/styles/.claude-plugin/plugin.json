@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.1",
+  "version": "14.5.2",
   "description": "Asks you before a command deletes or sends something. It adds no text to Claude's instructions and leaves your output style alone",
   "author": {
     "name": "rbe"

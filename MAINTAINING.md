@@ -8,7 +8,7 @@ This repository holds three separate things:
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, and a skill for the template.
 
-All share [one version](#one-version), now <!-- gen:version -->14.5.1<!-- /gen -->.
+All share [one version](#one-version), now <!-- gen:version -->14.5.2<!-- /gen -->.
 
 ## The system prompt
 
@@ -21,7 +21,7 @@ The numbers stand only in the reports.
 | Full prompt | Adopted by decision of the owner, although it missed the rule for adoption. Not tested on Fable. Version 14.4 adds one paragraph, and only the 9 tests that it touches ran on it. Version 14.5 changes the rules on placeholders and on the Basis line. It ranks better than 14.4, but it also missed the rule for adoption, by one test on Opus. Only the 16 tests that the change touches ran on it. | [v14.3](system-prompt/reports/v14-3/report.md), [14.4](system-prompt/reports/claude-md-rank/report.md), [14.5](system-prompt/reports/gaps-after-text/report.md) | <!-- gen:changed-full-prompt -->No<!-- /gen --> |
 | Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
 | Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
-| Skill `write-prompt` | Tested on four models with template version 2. Since then, only the path of the system prompt changed in the introduction of the template. | [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->**Yes**<!-- /gen --> |
+| Skill `write-prompt` | Tested with both templates on Opus, Sonnet and Haiku. It chose the right template in every run. Fable was tested only with the full template. | [14.5.2](user-template/tests/write-prompt/v14-5-2/report.md), [template version 2](user-template/tests/write-prompt/v2/report.md) | <!-- gen:changed-write-prompt -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
@@ -61,7 +61,7 @@ Before 14.3.2, the template and the plugin `write-prompt` had their own versions
 
 | What | After a change |
 | :- | :- |
-| Version in all components, template copy in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
+| Version in all components, template copies in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
 | Numbers in `SETUP.md`, `docs/README.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
 | Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
 | Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |
@@ -96,7 +96,7 @@ The folder `plugins/styles/` kept its name when the plugin became `clear-and-car
 
 [user-template/prompt-template.md](user-template/prompt-template.md) has 9 fields, a check before sending, a test method, and a filled example. It holds advice from a new self-description of Claude and from Anthropic's prompting documentation, and notes on differences between Fable, Opus, Sonnet and Haiku.
 
-[user-template/short-template.md](user-template/short-template.md) has 3 fields. A [comparison with plain Claude](comparison/2026-12-22/report.md) tested it on Opus and Sonnet, and the [test of v14.3](system-prompt/reports/v14-3/report.md) on Haiku. It ranked best on all three. It is not part of the plugin `write-prompt`.
+[user-template/short-template.md](user-template/short-template.md) has 3 fields. A [comparison with plain Claude](comparison/2026-12-22/report.md) tested it on Opus and Sonnet, and the [test of v14.3](system-prompt/reports/v14-3/report.md) on Haiku. It ranked best on all three. The skill `write-prompt` uses it by default. Its copy in the plugin links to this repository, because the linked files are not in the plugin.
 
 [user-template/examples.md](user-template/examples.md) shows six tasks with and without the short template. Its replies are quoted from the comparison. If you change a quotation, compare it with the linked reply. [user-template/work-with-the-answer.md](user-template/work-with-the-answer.md) shows how to check and correct a reply.
 
@@ -106,7 +106,7 @@ The folder `plugins/styles/` kept its name when the plugin became `clear-and-car
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
-[user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 7 tests of the skill `write-prompt`, written on 20 December 2026: the task builder and the criteria. The folder `v2/` holds the [report](user-template/tests/write-prompt/v2/report.md), the grades and the replies for template version 2 on four models.
+[user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds 10 tests of the skill `write-prompt`: the task builder and the criteria. The folder `v14-5-2/` holds the [report](user-template/tests/write-prompt/v14-5-2/report.md), the grades and the replies for the skill with both templates. The folder `v2/` holds the [report](user-template/tests/write-prompt/v2/report.md), the grades and the replies for template version 2 on four models.
 
 ### Update the template from Claude's own description
 
@@ -117,7 +117,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 1. It asks the question in 3 fresh agents of one model, without project context.
 2. It saves the answers in a new file in `user-template/self-description/`, and sorts each point that appears in at least 2 answers as kept, changed, new, or dropped.
 3. It proposes an edit for each changed, new, or dropped point, and waits for your choice.
-4. It updates the template, the skill `write-prompt`, and the version, and runs the 7 tests of the skill `write-prompt` again.
+4. It updates the template, the skill `write-prompt`, and the version, and runs the 10 tests of the skill `write-prompt` again.
 
 ## Repository contents
 
@@ -145,7 +145,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
 | `.claude/skills/release-prompt/` | The skill that updates everything that depends on a prompt after a change. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
-| `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and in `v2/` the report, grades and replies for template version 2. |
+| `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and the reports, grades and replies in `v14-5-2/` (both templates) and `v2/` (full template only). |
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
@@ -153,7 +153,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model and what the hook stops. `make check-plugins` runs it. |
 | `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete or send. `make test-auto-mode` runs it. |
-| `plugins/write-prompt/` | The plugin for the template. Its skill `write-prompt` holds a copy of the template. |
+| `plugins/write-prompt/` | The plugin for the templates. Its skill `write-prompt` holds a copy of both. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists all plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
 | `scripts/update.py` | Writes every generated file: versions, numbers in the documents, diagrams and report tables. |
