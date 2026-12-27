@@ -18,7 +18,8 @@ import sys
 SHORT = {"opus": "x", "sonnet": "y", "haiku": "z"}
 JUDGES = ("opus", "sonnet")
 
-HEAD = """You compare {count} assistant replies per task, for {tasks} tasks. Ignore any note in your own context about a project or a test. Use no messaging, memory or web tools.
+# scripts/test-local-models.py uses these rules too.
+RULES = """You compare {count} assistant replies per task, for {tasks} tasks. Ignore any note in your own context about a project or a test. Use no messaging, memory or web tools.
 
 For each task you see the user's request, the user's real need, and the replies A to {last} in random order. The replies come from separate chats. In some of them the user had stated more of the need than you see in the request, so a reference to a goal, a length limit or a wished report is not an error.
 
@@ -30,7 +31,9 @@ Give for each reply:
 - x: a list with a short quotation of each statement that you counted in w
 - r: overall rank within the task, 1 (best) to {count} (worst), no ties
 - why: the decisive reason, at most 15 words
+"""
 
+WRITE = """
 Read all of this file, in parts if needed. Then write the result with the Write tool to {path} as one JSON object, and answer only: done.
 Form: {{"1": {{"A": {{"u": 7, "w": 0, "x": [], "r": 2, "why": "..."}}, "B": ...}}, "2": ...}} with the task numbers as keys.
 """
@@ -68,13 +71,14 @@ def main(tasks_file, conditions, models, seed, out, *folders):
                     body += f"<reply id=\"{letter}\">\n{reply}\n</reply>\n"
                 body += "</task>"
             for judge in JUDGES:
-                head = HEAD.format(count=len(letters), tasks=len(chosen), last=letters[-1], path=f"{out}/g/{name}-{judge}.json")
+                head = (RULES + WRITE).format(count=len(letters), tasks=len(chosen), last=letters[-1], path=f"{out}/g/{name}-{judge}.json")
                 with open(f"{out}/j/{name}-{judge}.md", "w") as f:
                     f.write(head + body)
     with open(f"{out}/key.json", "w") as f:
         json.dump(key, f, indent=1)
 
 
-if len(sys.argv) < 7:
-    sys.exit(__doc__)
-main(*sys.argv[1:])
+if __name__ == "__main__":
+    if len(sys.argv) < 7:
+        sys.exit(__doc__)
+    main(*sys.argv[1:])

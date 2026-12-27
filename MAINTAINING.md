@@ -154,6 +154,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and the reports, grades and replies in `v14-5-2/` (both templates) and `v2/` (full template only). |
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
+| `comparison/local-models.md`, `scripts/test-local-models.py` | The same comparison and four behaviour tests for models on your own machine, such as Gemma or Qwen with Ollama or oMLX. It has not run with a real model yet. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
 | `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, and the copy before a change. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
