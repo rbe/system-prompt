@@ -6,6 +6,8 @@
 BEGIN {
   # Words that can stand before the name of the program.
   LEADING = "^([A-Za-z_][A-Za-z_0-9]*=.*|if|then|else|elif|do|while|until|!|[{])$"
+  # Programs that can run a program text from the command line.
+  INTERPRETER = "^(python[0-9.]*|node|perl|ruby|deno|bun)$"
 }
 
 { input = input $0 "\n" }
@@ -163,6 +165,9 @@ function started_command(w, n, i, name,   j) {
     run(w, n, skip_options(w, n, i, name == "xargs" ? "InPLdsaE" : "ugpCnSioe"))
   else if (name == "timeout") run(w, n, skip_options(w, n, i, "sk") + 1)
   else if (name ~ /^(sh|bash|zsh|dash|ksh|fish|eval|pwsh|powershell)$/) for (j = i + 1; j <= n; j++) check(w[j])
+  else if (name == "find") {
+    for (j = i + 1; j <= n; j++) if (w[j] ~ /^-(exec|execdir|ok|okdir)$/) run(w, n, j + 1)
+  }
   else return 0
   return 1
 }

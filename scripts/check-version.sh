@@ -23,9 +23,7 @@ if [ "$old" = "$new" ] || [ "$highest" != "$new" ]; then
   echo "A component changed, but \"version\" in $manifest did not go up ($old, now $new). Raise it and run scripts/update.py." >&2
   exit 1
 fi
-# Before 14.5.1, the prompt stood in system-prompt/.
-if git cat-file -e "$base:$prompt" 2>/dev/null; then old_prompt=$prompt; else old_prompt=system-prompt/general-system-prompt.md; fi
-if ! git show "$base:$old_prompt" | cmp -s - "$prompt" && [ "${old%.*}" = "${new%.*}" ]; then
+if ! git diff --quiet "$base" -- "$prompt" && [ "${old%.*}" = "${new%.*}" ]; then
   echo "The text of $prompt changed. Raise the first or second number of the version ($old, now $new)." >&2
   exit 1
 fi

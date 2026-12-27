@@ -20,8 +20,8 @@ stamp user-template/prompt-template.md "s/^Version [0-9.]*\.\$/Version $version.
 stamp user-template/short-template.md "s/^Version [0-9.]*\.\$/Version $version./"
 
 # An installed plugin holds only its own folder, so the licence texts must be inside it.
-for plugin in styles write-prompt; do
-  cp "$root/LICENSE" "$root/LICENSE-CODE" "$root/plugins/$plugin/"
+for plugin in "$root"/plugins/*/; do
+  cp "$root/LICENSE" "$root/LICENSE-CODE" "$plugin"
 done
 
 skill="$root/plugins/write-prompt/skills/write-prompt"

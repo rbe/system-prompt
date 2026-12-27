@@ -1,6 +1,6 @@
 # Reads the tool call of a hook and prints what keep-copy.sh needs, one item per line:
 #   event <name>    the event of the hook, always the first line
-#   session <id>    always the second line
+#   session <id>    always the second line, without characters that a file name should not hold
 #   written <path>  the tool or command writes this file
 #   moved <path>    a file is copied or moved to this path
 # A path can hold a pattern such as *.md, and it can name no file at all. keep-copy.sh checks
@@ -9,7 +9,9 @@
 
 END {
   print "event " json_string(input, "hook_event_name")
-  print "session " json_string(input, "session_id")
+  session = json_string(input, "session_id")
+  gsub(/[^A-Za-z0-9-]/, "", session)
+  print "session " session
   folder = here = values["PWD"] = json_string(input, "cwd")
   if (json_string(input, "tool_name") == "Bash") check(json_string(input, "command"))
   else {
@@ -57,13 +59,11 @@ function run(w, n, i,   name, j, k, base, to) {
     }
   } else if (name == "dd") {
     if (j = word(w, n, i, "^of=")) changes("written", substr(w[j], 4))
-  } else if (name == "find") {
-    for (j = i + 1; j <= n; j++) if (w[j] ~ /^-(exec|execdir|ok|okdir)$/) run(w, n, j + 1)
   } else if (name ~ /^(tee|sponge|truncate|shred|patch|ed|ex)$/ ||
              (name ~ /^(sed|gsed|awk|gawk|perl|ruby|yq)$/ && word(w, n, i, "^(-[A-Za-z0-9]*i|--in-?place)")) ||
              (name == "git" && w[skip_options(w, n, i, "Cc")] ~ /^(checkout|restore)$/)) {
     for (j = i + 1; j <= n; j++) if (w[j] !~ /^-/) changes("written", w[j])
-  } else if (name ~ /^(python[0-9.]*|node|perl|ruby|deno|bun)$/) {
+  } else if (name ~ INTERPRETER) {
     if (word(w, n, i, "write|open|save|replace|rename|copy|move"))
       for (j = i + 1; j <= n; j++) {
         changes("written", w[j])

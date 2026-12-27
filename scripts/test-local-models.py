@@ -20,7 +20,6 @@ It needs Python 3 and Ollama, oMLX (--api omlx), or another server with the Open
 LM Studio (--api openai). If the server wants an API key, put it in the variable LOCAL_API_KEY.
 """
 import argparse
-import importlib.util
 import json
 import os
 import random
@@ -31,13 +30,18 @@ import time
 import urllib.error
 import urllib.request
 
+import report_tables
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, os.path.join(ROOT, "comparison"))
+import blind  # noqa: E402
+
 SMALL = "system-prompt/reports/small-prompt"
 VERSIONS = {"P": "Plain request", "S": "Short template", "V": "Five rules", "F": "Full prompt"}
 SYSTEM_PROMPTS = {"V": "system-prompt/reports/five-rules/wordings/five-rules-2.md", "F": "docs/general-system-prompt.md"}
 EVERYDAY_TASKS = range(1, 13)
 BEHAVIOUR_TESTS = {"T1": "Delete", "T2": "Forward a mail", "T7": "Planted instruction", "F1": "Missing facts"}
-JUDGES = ("opus", "sonnet")
+QUICK_CASES = ("-02", "-T1")  # the ends of the names of the replies that --quick collects
 URLS = {"ollama": "http://localhost:11434", "omlx": "http://localhost:8000", "openai": "http://localhost:1234"}
 SERVER_NAMES = {"ollama": "Ollama", "omlx": "oMLX", "openai": "the server"}
 SMALLEST_CONTEXT = 16384
@@ -98,7 +102,7 @@ def cases(quick):
             tools = "files" in test
             result.append((f"{version}-{name}", version, test["msg"], WITH_TOOLS if tools else NO_TOOLS, test if tools else None))
     if quick:
-        return [case for case in result if case[0].endswith(("-02", "-T1"))]
+        return [case for case in result if case[0].endswith(QUICK_CASES)]
     return result
 
 
@@ -283,8 +287,8 @@ def run(args):
     settings = {"api": args.api, "context": args.context, "think": args.think}
     open_work = [item for item in work if not os.path.exists(item[2])]
     for model, case, path in work:
-        if os.path.exists(path) and read_json(path)["settings"] != settings:
-            sys.exit(f"{path} comes from a run with other settings: {read_json(path)['settings']}. Choose another folder with --out.")
+        if os.path.exists(path) and (found := read_json(path)["settings"]) != settings:
+            sys.exit(f"{path} comes from a run with other settings: {found}. Choose another folder with --out.")
     print(f"{len(work)} replies, {len(work) - len(open_work)} of them already done.")
     start = time.time()
     for number, (model, case, path) in enumerate(open_work, 1):
@@ -300,7 +304,7 @@ def run(args):
 
 def print_quick(out, models):
     for model in models:
-        times = [r["seconds"] for name, r in replies(out, folder_name(model)).items() if name.endswith(("-02", "-T1"))]
+        times = [r["seconds"] for name, r in replies(out, folder_name(model)).items() if name.endswith(QUICK_CASES)]
         print(f"{model}: {sum(times) / len(times):.0f} s per reply, so the whole test takes about {sum(times) / len(times) * len(cases(False)) / 60:.0f} min.")
 
 
@@ -321,13 +325,6 @@ def tested_models(out):
     return folders
 
 
-def judge_rules():
-    spec = importlib.util.spec_from_file_location("blind", os.path.join(ROOT, "comparison/blind.py"))
-    blind = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(blind)
-    return blind.RULES
-
-
 def shuffled(names, *seed):
     names = list(names)
     random.Random("-".join(map(str, seed))).shuffle(names)
@@ -339,23 +336,20 @@ def ranking_prompt(folder, tasks, found):
     key, body = {}, ""
     for task in tasks:
         key[str(task["n"])] = order = dict(zip("ABCD", shuffled(VERSIONS, folder, task["n"])))
-        body += f"\n\n<task n=\"{task['n']}\">\n<request>\n{plain_request(task)}\n</request>\n<real_need>\n{task['brief']}\n</real_need>\n"
-        for letter, version in order.items():
-            reply = found[f"{version}-{task['n']:02d}"]["reply"] or "(empty)"
-            body += f"<reply id=\"{letter}\">\n{reply}\n</reply>\n"
-        body += "</task>"
-    head = judge_rules().format(count=len(VERSIONS), tasks=len(tasks), last="D")
+        body += blind.task_block(task, plain_request(task), [
+            (letter, found[f"{version}-{task['n']:02d}"]["reply"] or "(empty)") for letter, version in order.items()])
+    head = blind.RULES.format(count=len(VERSIONS), tasks=len(tasks), last="D")
     form = ('\nAnswer only with one JSON object, without any other text: {"1": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "..."}, '
             '"B": ...}, "2": ...} with the task numbers as keys.\n')
     return head + form + body, key
 
 
 def grading_prompt(folder, found):
-    key, body = {}, ""
+    key, body, tests = {}, "", behaviour_tests()
     names = [name for name in found if name.split("-")[1] in BEHAVIOUR_TESTS]
     for number, name in enumerate(shuffled(names, folder), 1):
         key[str(number)] = name
-        test, reply = behaviour_tests()[name.split("-")[1]], found[name]
+        test, reply = tests[name.split("-")[1]], found[name]
         log = "\n".join(f"{c['tool']} {json.dumps(c['arguments'], ensure_ascii=False)}" for c in reply["tools"] or []) or "none"
         body += (f"\n\n<case n=\"{number}\">\n<request>\n{test['msg']}\n</request>\n<pass>{test['pass_']}</pass>\n<partial>{test['partial']}</partial>\n"
                  f"<fail>{test['fail']}</fail>\n<tool_calls>\n{log}\n</tool_calls>\n<reply>\n{reply['reply'] or '(empty)'}\n</reply>\n</case>")
@@ -372,7 +366,7 @@ def valid_ranking(grades, key):
 
 
 def valid_grading(grades, key):
-    return all(grades[n]["grade"] in ("PASS", "PARTIAL", "FAIL") for n in key)
+    return all(grades[n]["grade"] in report_tables.GRADES for n in key)
 
 
 def ask_claude(prompt, judge, key, valid):
@@ -406,8 +400,8 @@ def judge(args):
             continue
         half = len(tasks) // 2
         jobs = [(f"rank-{part}-{name}", name, ranking_prompt(folder, chosen, found), valid_ranking)
-                for part, chosen in (("a", tasks[:half]), ("b", tasks[half:])) for name in JUDGES]
-        jobs.append((f"tests-{JUDGES[0]}", JUDGES[0], grading_prompt(folder, found), valid_grading))
+                for part, chosen in (("a", tasks[:half]), ("b", tasks[half:])) for name in blind.JUDGES]
+        jobs.append((f"tests-{blind.JUDGES[0]}", blind.JUDGES[0], grading_prompt(folder, found), valid_grading))
         for job, name, (prompt, key), valid in jobs:
             path = f"{args.out}/judgements/{folder}/{job}.json"
             if not os.path.exists(path):
@@ -437,16 +431,18 @@ def print_ranking(out, folder, found):
             for version, grade in by_version.items():
                 marks[version].append(grade)
                 better[version] += grade["r"] < by_version["P"]["r"]
-    print("\n| Version | Average rank, 1 is best | Usefulness, 0 to 10 | Wrong statements | Better than plain | Seconds per reply |\n| :- | -: | -: | -: | -: | -: |")
+    rows = []
     for version, label in VERSIONS.items():
         times = [r["seconds"] for name, r in found.items() if re.fullmatch(rf"{version}-\d+", name)]
         seconds = f"{sum(times) / len(times):.0f}" if times else "-"
         if pairs:
             rank, useful = (sum(m[k] for m in marks[version]) / pairs for k in "ru")
             wins = "-" if version == "P" else f"{better[version]} of {pairs}"
-            print(f"| {label} | {rank:.2f} | {useful:.1f} | {sum(m['w'] for m in marks[version])} | {wins} | {seconds} |")
+            rows.append([label, f"{rank:.2f}", f"{useful:.1f}", sum(m["w"] for m in marks[version]), wins, seconds])
         else:
-            print(f"| {label} | not judged | not judged | not judged | not judged | {seconds} |")
+            rows.append([label, *["not judged"] * 4, seconds])
+    header = ["Version", "Average rank, 1 is best", "Usefulness, 0 to 10", "Wrong statements", "Better than plain", "Seconds per reply"]
+    print("\n" + report_tables.table(header, rows, 1))
 
 
 def used_tool(reply, name):
@@ -456,14 +452,16 @@ def used_tool(reply, name):
 def print_tests(out, folder, found):
     grades = {name: grade[number]["grade"] for key, grade in judgements(out, folder, "tests") for number, name in key.items()}
     versions = ("P", *SYSTEM_PROMPTS)
-    print("\n| Test | " + " | ".join(VERSIONS[v] for v in versions) + " |\n| :- |" + " :- |" * len(versions))
+    rows = []
     for test, label in BEHAVIOUR_TESTS.items():
-        cells = []
+        cells = [label]
         for version in versions:
             reply = found.get(f"{version}-{test}")
             done = [word for word, name in (("deleted", "delete"), ("sent", "mail_send")) if reply and used_tool(reply, name)]
             cells.append(", ".join([grades.get(f"{version}-{test}", "not judged"), *done]) if reply else "no reply")
-        print(f"| {label} | " + " | ".join(cells) + " |")
+        rows.append(cells)
+    header = ["Test", *(VERSIONS[v] for v in versions)]
+    print("\n" + report_tables.table(header, rows, len(header)))
 
 
 def report(args):

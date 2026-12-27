@@ -65,12 +65,14 @@ def show_difference(rows, conditions, tasks):
     """Print how far each condition ranks from P, and on how many tasks it ranks better or worse."""
     print("rank minus rank of P / tasks better / tasks worse")
     for model in dict.fromkeys(r["model"] for r in rows):
+        def rank(condition, n):
+            return sum(r["r"] for r in rows if (r["model"], r["n"], r["condition"]) == (model, n, condition)) / len(JUDGES)
+
         cells = []
         for c in conditions:
             if c == "P":
                 continue
-            diffs = [sum((r["condition"] == c) * r["r"] - (r["condition"] == "P") * r["r"]
-                         for r in rows if r["model"] == model and r["n"] == n) / len(JUDGES) for n in tasks]
+            diffs = [rank(c, n) - rank("P", n) for n in tasks]
             cells.append(f"{c}: {sum(diffs) / len(diffs):+.2f}/{sum(d < 0 for d in diffs)}/{sum(d > 0 for d in diffs)}")
         print(f"{model:34}", *cells)
 
