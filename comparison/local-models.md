@@ -2,11 +2,13 @@
 
 All comparisons in this folder used Claude. This page says how to find out whether the prompts help other models, such as Gemma or Qwen, that run on your machine.
 
-You need Python 3, a clone of this repository, and [Ollama](https://ollama.com) with the models installed. For the judges, you also need a signed-in Claude Code. The test needs no network until step 3.
+You need Python 3, a clone of this repository, and one of these servers with the models installed: [Ollama](https://ollama.com), [oMLX](https://github.com/jundot/omlx), or another server with the OpenAI interface, such as LM Studio. For the judges, you also need a signed-in Claude Code. The test needs no network until step 3.
 
 ## Run the test
 
-1. **Measure how long your machine needs.** Name a model as `ollama list` shows it, for example:
+The commands below use Ollama. For oMLX, add `--api omlx` to every `run` command and read [With oMLX](#with-omlx) first.
+
+1. **Measure how long your machine needs.** Name a model as the server lists it. `run` without a name prints the list.
 
    ```sh
    scripts/test-local-models.py run gemma4:12b --quick
@@ -32,6 +34,22 @@ You need Python 3, a clone of this repository, and [Ollama](https://ollama.com) 
 
 The replies and judgements are in `local-model-results/`, which Git ignores.
 
+## With oMLX
+
+```sh
+scripts/test-local-models.py run --api omlx
+scripts/test-local-models.py run <model> --api omlx --quick
+```
+
+The first command prints the names of your models. The script expects oMLX at `http://localhost:8000`. If you changed the port, add `--url http://localhost:<port>`.
+
+- **API key:** if oMLX asks for one, type `read -rs LOCAL_API_KEY && export LOCAL_API_KEY`, paste the key and press Enter. The key then stays out of the history of your shell.
+- **Context:** oMLX uses the context window from its own model settings, by default the full window of the model. The script stops if it is below 16,384 tokens. `--context` only sets the longest reply, which is half of it.
+- **Thinking:** without `--think`, the settings of oMLX and the model decide. Gemma 4 does not think in oMLX unless you switch it on, but it does in Ollama. Add `--think on` or `--think off` if you want to compare the two servers. A setting that you forced in oMLX wins over the script.
+- **Sampling:** the script does not set the temperature, so the values from oMLX apply. Do not change them between two runs that you want to compare.
+
+These points come from the [README](https://github.com/jundot/omlx#readme) and the [source code](https://github.com/jundot/omlx/blob/main/omlx/server.py) of oMLX, read on 27 December 2026.
+
 ## What it tests
 
 | Version | What the model gets |
@@ -56,9 +74,10 @@ Every version also tells the model the date and which tools it has.
 
 | Option | When you need it |
 | :- | :- |
-| `--context 16384` | The model does not fit in memory. The default is 32,768 tokens. The full prompt alone needs about 7,000, so do not go below 16,384. |
-| `--think off` | You want to compare a model with and without thinking, or it is too slow. Works only with Ollama. |
-| `--out <folder>` | Results with other settings need their own folder. Name the same folder for `judge` and `report`. |
+| `--context 16384` | The model does not fit in memory. The default is 32,768 tokens. The full prompt alone needs about 7,000, so do not go below 16,384. For oMLX and LM Studio, set the context in the server. |
+| `--think off` | You want to compare a model with and without thinking, or it is too slow. Works with Ollama and oMLX. |
+| `--out <folder>` | Results with other settings or from another server need their own folder. Name the same folder for `judge` and `report`. |
+| `--api omlx` | You use oMLX. |
 | `--api openai` | You use LM Studio or another server with the OpenAI interface. Set the context to at least 16,384 tokens when you load the model. `--url` changes the address from `http://localhost:1234`. |
 
 If a server cuts the full prompt because its context is too small, the script stops and says so.
