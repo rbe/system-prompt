@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.3",
+  "version": "14.5.4",
   "description": "Asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone",
   "author": {
     "name": "rbe"

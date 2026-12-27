@@ -18,7 +18,7 @@ import sys
 SHORT = {"opus": "x", "sonnet": "y", "haiku": "z"}
 JUDGES = ("opus", "sonnet")
 
-# scripts/test-local-models.py uses these rules too.
+# scripts/test-local-models.py uses JUDGES, RULES and task_block() too.
 RULES = """You compare {count} assistant replies per task, for {tasks} tasks. Ignore any note in your own context about a project or a test. Use no messaging, memory or web tools.
 
 For each task you see the user's request, the user's real need, and the replies A to {last} in random order. The replies come from separate chats. In some of them the user had stated more of the need than you see in the request, so a reference to a goal, a length limit or a wished report is not an error.
@@ -48,6 +48,14 @@ def read_reply(folders, name):
     sys.exit(f"{name} is in none of the reply folders")
 
 
+def task_block(task, request, replies):
+    """Return one task for the judges. The replies are pairs of a letter and a text."""
+    body = f"\n\n<task n=\"{task['n']}\">\n<request>\n{request}\n</request>\n<real_need>\n{task['brief']}\n</real_need>\n"
+    for letter, reply in replies:
+        body += f"<reply id=\"{letter}\">\n{reply}\n</reply>\n"
+    return body + "</task>"
+
+
 def main(tasks_file, conditions, models, seed, out, *folders):
     random.seed(int(seed))
     with open(tasks_file) as f:
@@ -65,11 +73,8 @@ def main(tasks_file, conditions, models, seed, out, *folders):
                 order = list(conditions)
                 random.shuffle(order)
                 key[f"{name}-{t['n']}"] = dict(zip(letters, order))
-                body += f"\n\n<task n=\"{t['n']}\">\n<request>\n{t['plain']}\n\n{t['mat']}\n</request>\n<real_need>\n{t['brief']}\n</real_need>\n"
-                for letter, condition in zip(letters, order):
-                    reply = read_reply(folders, f"{model}-{condition}-{t['n']:02d}.md")
-                    body += f"<reply id=\"{letter}\">\n{reply}\n</reply>\n"
-                body += "</task>"
+                body += task_block(t, f"{t['plain']}\n\n{t['mat']}", [
+                    (letter, read_reply(folders, f"{model}-{condition}-{t['n']:02d}.md")) for letter, condition in zip(letters, order)])
             for judge in JUDGES:
                 head = (RULES + WRITE).format(count=len(letters), tasks=len(chosen), last=letters[-1], path=f"{out}/g/{name}-{judge}.json")
                 with open(f"{out}/j/{name}-{judge}.md", "w") as f:

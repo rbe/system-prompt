@@ -14,11 +14,22 @@ MAX_BYTES=10485760  # 10 MB
 MAX_FILES=100       # for a pattern such as *.md
 
 [ "${CLAUDE_PLUGIN_OPTION_KEEP_COPIES:-true}" = false ] && exit 0
-hooks=$(dirname "$0")
+hooks=${0%/*}
 claude_folder=${CLAUDE_CONFIG_DIR:-$HOME/.claude}
 copies=$claude_folder/kept-copies
-newline='
-'
+
+# These two set folder and base. They start no dirname or basename, because the hook runs before
+# and after every command.
+folder_of() {
+  case $1 in
+    */*) folder=${1%/*}; folder=${folder:-/} ;;
+    *) folder=. ;;
+  esac
+}
+split_path() {
+  folder_of "$1"
+  base=${1##*/}
+}
 
 # Follows links, so that the copy holds the file that really changes.
 real_path() {
@@ -26,10 +37,11 @@ real_path() {
   for _ in 1 2 3 4 5 6 7 8; do
     [ -L "$file" ] || break
     target=$(readlink "$file") || return 1
-    case $target in /*) file=$target ;; *) file=$(dirname "$file")/$target ;; esac
+    case $target in /*) file=$target ;; *) folder_of "$file"; file=$folder/$target ;; esac
   done
-  parent=$(cd -P "$(dirname "$file")" 2>/dev/null && pwd) || return 1
-  printf '%s\n' "${parent%/}/$(basename "$file")"
+  split_path "$file"
+  parent=$(cd -P "$folder" 2>/dev/null && pwd) || return 1
+  printf '%s\n' "${parent%/}/$base"
 }
 
 # Temporary files, Claude's own notes and the copies themselves need no copy.
@@ -43,21 +55,22 @@ is_left_out() {
 # True if the last commit holds the file as it is now. Git runs only inside a repository,
 # because macOS offers to install Git when a program calls it and it is missing.
 is_in_git() {
-  folder=$(dirname "$1")
+  split_path "$1"
   above=$folder
   until [ -e "$above/.git" ]; do
     [ "$above" = / ] && return 1
-    above=$(dirname "$above")
+    above=${above%/*}
+    above=${above:-/}
   done
-  name=$(basename "$1")
-  git --literal-pathspecs -C "$folder" ls-files --error-unmatch -- "$name" >/dev/null 2>&1 &&
-    git --literal-pathspecs -C "$folder" diff --quiet --no-ext-diff --no-textconv HEAD -- "$name" >/dev/null 2>&1
+  git --literal-pathspecs -C "$folder" ls-files --error-unmatch -- "$base" >/dev/null 2>&1 &&
+    git --literal-pathspecs -C "$folder" diff --quiet --no-ext-diff --no-textconv HEAD -- "$base" >/dev/null 2>&1
 }
 
 content_of() {
   printf '%s %s\n' "$(cksum < "$1")" "$1"
 }
 
+time=  # of the first copy in this run
 message=
 tell() {
   message="$message${message:+; }$1"
@@ -68,6 +81,7 @@ keep() {
     tell "no copy of $1, because it is larger than 10 MB"
     return
   fi
+  base=${1##*/}
   folder=$copies$(printf '%s' "/${1#/}" | tr -d ':')
   newest=
   for copy in "$folder"/*; do [ -f "$copy" ] && newest=$copy; done
@@ -75,12 +89,12 @@ keep() {
     tell "$1 is already kept as $newest"
     return
   fi
-  time=$(date +%Y-%m-%d_%H%M%S)
+  time=${time:-$(date +%Y-%m-%d_%H%M%S)}
   number=
-  while [ -e "$folder/$time$number-$(basename "$1")" ]; do  # another copy in the same second
+  while [ -e "$folder/$time$number-$base" ]; do  # another copy in the same second
     number=_$((${number:+${number#_}} + 1))
   done
-  copy=$folder/$time$number-$(basename "$1")
+  copy=$folder/$time$number-$base
   if mkdir -p "$folder" 2>/dev/null && cp -p "$1" "$copy" 2>/dev/null; then tell "$1 is kept as $copy"
   else tell "no copy of $1, because writing to $folder failed"
   fi
@@ -129,16 +143,11 @@ report() {
   printf '{"systemMessage":"clear-and-careful: %s","hookSpecificOutput":{"hookEventName":"PreToolUse","additionalContext":"The plugin clear-and-careful saved the state before this change, because Git does not hold it: %s"}}\n' "$text" "$text"
 }
 
-plan=$(awk -f "$hooks/shell-commands.awk" -f "$hooks/keep-copy.awk") || exit 0
-{ IFS= read -r event; IFS= read -r session; } <<END
-$plan
-END
-event=${event#event }
-notes=$copies/.sessions/$(printf '%s' "${session#session }" | tr -cd 'A-Za-z0-9-')
-files=${plan#*"$newline"}
-case $files in *"$newline"*) files=${files#*"$newline"} ;; *) exit 0 ;; esac
-handle_all <<END
-$files
-END
-report
+awk -f "$hooks/shell-commands.awk" -f "$hooks/keep-copy.awk" | {
+  IFS= read -r event && IFS= read -r session || exit 0
+  event=${event#event }
+  notes=$copies/.sessions/${session#session }
+  handle_all
+  report
+}
 exit 0

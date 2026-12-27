@@ -8,7 +8,7 @@ This repository holds three separate things:
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
 3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, a hook that keeps a copy before Claude changes a file, and a skill for the template.
 
-All share [one version](#one-version), now <!-- gen:version -->14.5.3<!-- /gen -->.
+All share [one version](#one-version), now <!-- gen:version -->14.5.4<!-- /gen -->.
 
 ## The system prompt
 
@@ -62,7 +62,7 @@ Before 14.3.2, the template and the plugin `write-prompt` had their own versions
 
 | What | After a change |
 | :- | :- |
-| Version in all components, template copies in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
+| Version in all components, plugin descriptions in `marketplace.json`, template copies in the skill, licence copies and icon in the plugins | `scripts/update.py` writes them. |
 | Numbers in `SETUP.md`, `docs/README.md` and in this file, between `<!-- gen:... -->` markers | `scripts/update.py` writes them. |
 | Diagrams: version, counts, SVG and PNG | `scripts/update.py` writes them. |
 | Diagrams: the text in the boxes | A person or Claude writes it. The script names each section that changed since the last comparison and fails until you confirm it. `system-prompt/diagrams/reviewed.json` records this. |

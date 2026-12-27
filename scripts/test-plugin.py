@@ -20,8 +20,10 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-MARKETPLACE = "rbe-system-prompt"
-PLUGIN = "clear-and-careful"
+with open(os.path.join(ROOT, ".claude-plugin/marketplace.json"), encoding="utf-8") as f:
+    LISTING = json.load(f)
+MARKETPLACE = LISTING["name"]
+PLUGIN = next(p["name"] for p in LISTING["plugins"] if p["source"] == "./plugins/styles")
 
 
 class Model:
@@ -83,9 +85,9 @@ class Model:
 
 
 class User:
-    """A user with an empty home folder who installed one plugin from this repository."""
+    """A user with an empty home folder who installed the plugin with the hooks from this repository."""
 
-    def __init__(self, folder, plugin):
+    def __init__(self, folder):
         self.model = Model()
         self.home, self.project = os.path.join(folder, "home"), os.path.join(folder, "project")
         os.makedirs(self.home)
@@ -94,7 +96,7 @@ class User:
                     "ANTHROPIC_API_KEY": "none", "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
                     "IS_SANDBOX": "1"}  # lets root skip permissions in a container
         self.claude("plugin", "marketplace", "add", ROOT)
-        self.claude("plugin", "install", f"{plugin}@{MARKETPLACE}")
+        self.claude("plugin", "install", f"{PLUGIN}@{MARKETPLACE}")
 
     def claude(self, *args):
         run = subprocess.run(["claude", *args], cwd=self.project, env=self.env, stdin=subprocess.DEVNULL,
@@ -221,7 +223,7 @@ def test_copies(user):
 def main():
     # Not in /tmp: the hooks have special rules for temporary files.
     with tempfile.TemporaryDirectory(prefix="plugin-test-", dir=os.path.expanduser("~")) as folder:
-        user = User(folder, PLUGIN)
+        user = User(folder)
         test_no_text(user)
         test_output_style(user)
         test_copies(user)

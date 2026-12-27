@@ -8,7 +8,7 @@ Usage:
   scripts/update.py --tested <part>...      record that the newest report covers the current
                                             text of these parts of reports/tested.json
 
-It writes: the version in all components, the template copy in the skill,
+It writes: the version in all components, the plugin descriptions in marketplace.json, the template copy in the skill,
 the licence files in the plugins, the numbers between the "gen" markers in the documents,
 the SVG and PNG diagrams, the PNG of the plugin icon, and
 tables.md of each report with a tables.json.
@@ -39,6 +39,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 DIAGRAMS = "system-prompt/diagrams"
 ICON = f"{DIAGRAMS}/plugin-icon.svg"
 REVIEWED = f"{DIAGRAMS}/reviewed.json"
+MARKETPLACE = ".claude-plugin/marketplace.json"
 TESTED = "system-prompt/reports/tested.json"
 PROMPT = "docs/general-system-prompt.md"
 CORE = "docs/general-system-prompt-core.md"
@@ -151,6 +152,14 @@ def update_documents():
         write(path, re.sub(r"<!-- gen:([\w-]+) -->.*?<!-- /gen -->", fill, read(path)))
 
 
+def update_marketplace():
+    """Each plugin.json owns the description of its plugin."""
+    listing = json.loads(read(MARKETPLACE))
+    for plugin in listing["plugins"]:
+        plugin["description"] = json.loads(read(f"{plugin['source']}/.claude-plugin/plugin.json"))["description"]
+    write_json(MARKETPLACE, listing)
+
+
 def find_browser():
     for name in [os.environ.get("CHROME"), *BROWSERS]:
         if name and shutil.which(name):
@@ -230,6 +239,7 @@ def main():
         record_tested(args.tested)
 
     subprocess.run([os.path.join(ROOT, "scripts/build-plugin.sh")], check=True, stdout=subprocess.DEVNULL)
+    update_marketplace()
     update_documents()
     update_diagrams()
     update_icon()

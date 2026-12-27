@@ -55,13 +55,9 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
   if (i > n || found) return
   if (only_unchecked && !runs_unchecked(w, n, i)) return
   name = program(w[i])
+  if (name == "find" && word(w, n, i, "^-delete$")) return ask("deletes", "find -delete")
   if (started_command(w, n, i, name)) return
   if (name == "ssh") return check(join(w, n, skip_options(w, n, i, "bcDEeFIiJLlmOopQRSWw") + 1))
-  if (name == "find") {
-    if (word(w, n, i, "^-delete$")) return ask("deletes", "find -delete")
-    for (j = i + 1; j <= n; j++) if (w[j] ~ /^-(exec|execdir|ok|okdir)$/) run(w, n, j + 1)
-    return
-  }
 
   # Files, disks and databases.
   if (name ~ /^(rm|unlink|del|erase|rd|remove-item|ri|rimraf)$/) {
@@ -75,7 +71,7 @@ function run(w, n, i,   name, sub1, sub2, j, k) {
     return
   }
   if (name == "redis-cli" && word(w, n, i, "^([Ff][Ll][Uu][Ss][Hh].*|[Dd][Ee][Ll])$")) return ask("deletes", name)
-  if (name ~ /^(python[0-9.]*|node|perl|ruby|deno|bun)$/ && word(w, n, i, "rmtree|os\\.(remove|unlink|rmdir)|\\.unlink\\(|unlinkSync|rmSync|rm_rf|fs\\.(rm|unlink)"))
+  if (name ~ INTERPRETER && word(w, n, i, "rmtree|os\\.(remove|unlink|rmdir)|\\.unlink\\(|unlinkSync|rmSync|rm_rf|fs\\.(rm|unlink)"))
     return ask("deletes", name)
 
   # Git and hosting. A normal push is left to the user's own settings.
