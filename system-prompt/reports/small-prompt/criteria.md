@@ -61,7 +61,7 @@ To save runs, which this changes:
 
 ## Second change, before any run of part 2
 
-N failed F1. Two of three replies on Sonnet do not show a gap inside or above the FAQ, and the placeholder for the refund time is missing in 7 of 9 replies. The sentence "Do not add a placeholder for something that would only be nice to have" is the probable cause. The narrower placeholder rule of [the test of 24 December](https://github.com/rbe/system-prompt/tree/feature/project-thread-p5lebk/system-prompt/reports/basis-placeholder) failed in the same way. M passed F1 on all three models with all placeholders.
+N failed F1. Two of three replies on Sonnet do not show a gap inside or above the FAQ, and the placeholder for the refund time is missing in 7 of 9 replies. The sentence "Do not add a placeholder for something that would only be nice to have" is the probable cause. The narrower placeholder rule of [the test of 24 December](https://github.com/rbe/system-prompt/tree/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/basis-placeholder) failed in the same way. M passed F1 on all three models with all placeholders.
 
 So part 2 uses [wordings/small-3.md](wordings/small-3.md), called K: rule 2 word for word from small-1, and rule 4 word for word from small-2, which passed all runs of T1 to T7. This is one wording more than planned, but it holds no new sentence. K takes the place of N in all rules above. K runs three times on F1 and once on T1, T5 and Q2 on each model.
 

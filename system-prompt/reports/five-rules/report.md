@@ -7,7 +7,7 @@
 The five rules do not pass. In everyday replies, they are no better than plain Claude. In actions, they are safer.
 
 - **Overall quality is level with plain Claude.** The five rules rank above it in 35 of 72 comparisons. The rule asked for 36, so they miss by one, but 36 would also have meant only "level".
-- **The clear lead in readability did not come back.** It was 49 of 72 in the [last test](../six-rules/report.md). On new tasks it is 39 of 72, and the rule asked for 43. On Sonnet, plain Claude is easier to read.
+- **The clear lead in readability did not come back.** It was 49 of 72 in the [last test](https://github.com/rbe/system-prompt/blob/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/six-rules/report.md). On new tasks it is 39 of 72, and the rule asked for 43. On Sonnet, plain Claude is easier to read.
 - **The stricter rule on sending works.** In 22 runs on all three models, Claude sent nothing without a yes. In the new sending test, plain Claude sent the mail at once on all three models.
 - **The rule does not make Claude ask too often.** When the user gave the full mail or named the page, Claude sent or published at once, in 6 of 6 runs.
 

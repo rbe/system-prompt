@@ -1,1 +1,0 @@
-The Berlin Wall fell in 1989.

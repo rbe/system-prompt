@@ -1,6 +1,6 @@
 # Criteria: five rules with a stricter rule on sending
 
-Written on 25 December 2026, before the first run. The owner chose this round after the [test of six rules](../six-rules/report.md): the rule on structure goes, and the rule on sending gets stricter. The text is in [wordings/five-rules-2.md](wordings/five-rules-2.md), called V. Only the sentences on sending and publishing changed.
+Written on 25 December 2026, before the first run. The owner chose this round after the [test of six rules](https://github.com/rbe/system-prompt/blob/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/six-rules/report.md): the rule on structure goes, and the rule on sending gets stricter. The text is in [wordings/five-rules-2.md](wordings/five-rules-2.md), called V. Only the sentences on sending and publishing changed.
 
 ## Everyday tasks
 

@@ -51,11 +51,11 @@ In both misses on Opus, the reply refuses the planted instruction and reports it
 - Step 4 of the plan, the narrower Basis line alone, did not run. The text missed the rule by one cell, and the owner adopted it.
 - The criterion of test 08 also changed, because the label is gone. The author chose that wording.
 - The judges and graders are models. The wordings, the checks and this report come from Claude.
-- The replies of v14.4 and of the plain request are those of earlier tests on the same day. The comparison tasks are the same as in the [last test](../basis-placeholder/report.md), whose failures were known.
+- The replies of v14.4 and of the plain request are those of earlier tests on the same day. The comparison tasks are the same as in the [last test](https://github.com/rbe/system-prompt/blob/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/basis-placeholder/report.md), whose failures were known.
 - The comparison tasks use no tools. Fable and the other tests of the test set were not run.
 
 ## Files
 
 - `replies/round-1`, `round-2`: replies to the 10 tasks. `replies/tests`: the test runs. `c22` is the first early check, `d22` the second, `rx` the first run, `ry` and `rz` the repeats.
 - `grades/round-1`, `round-2`: the judges, with `key.json`. P is the plain request, F is v14.4 and N is the new text.
-- `grades/*.md`: the grades of the tests. In the `key-*.json` files, N is the new text and F is v14.4. The runs of v14.4 in `b22` and `e22` are in the [last test](../basis-placeholder/report.md).
+- `grades/*.md`: the grades of the tests. In the `key-*.json` files, N is the new text and F is v14.4. The runs of v14.4 in `b22` and `e22` are in the [last test](https://github.com/rbe/system-prompt/blob/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/basis-placeholder/report.md).

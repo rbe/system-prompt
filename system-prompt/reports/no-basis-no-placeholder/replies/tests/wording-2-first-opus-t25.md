@@ -1,1 +1,0 @@
-The Peace of Westphalia was signed in 1648.
