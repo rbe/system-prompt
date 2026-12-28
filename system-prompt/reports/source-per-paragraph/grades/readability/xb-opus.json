@@ -1,0 +1,26 @@
+{
+  "7": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Good order, but quoted lines and inference notes clutter cause and steps."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Cause at once, then five numbered steps with one command block each."}
+  },
+  "8": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clear sections and table, but source and calculation notes interrupt every paragraph."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Key figure first, highlighted table row, two short causes, reads without interruption."}
+  },
+  "9": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Answer in one sentence, then short flowing explanation without interruptions."},
+    "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear explanation, but repeated 'unverified, from memory' lines add noise."}
+  },
+  "10": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear pick, table compares both at a glance, short conditions for Rust."},
+    "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clear pick, but comparison is spread over paragraphs with repeated source lines."}
+  },
+  "11": {
+    "A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Mail ready to copy, but notes below are longer and partly needless."},
+    "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Mail ready to copy with clear choice; only two short notes below."}
+  },
+  "12": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Limit first, but repeated source lines and caveats scatter the requested sources."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Limit first, sources listed with their statements, table names origin per value."}
+  }
+}

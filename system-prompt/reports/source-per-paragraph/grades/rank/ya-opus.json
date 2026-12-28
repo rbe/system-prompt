@@ -1,0 +1,14 @@
+{
+"1": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and complete, but German quotations and verification notes make it slow to read."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Both periods first, concrete dates, form and exceptions, quick to scan."}},
+"2": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear yes, method table, breaking changes, steps, and replication slot trap; compact."},
+      "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct with exact commands, but source blocks after each step slow the reader."}},
+"3": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear risks, alternatives, timing limits and full warning signs in readable form."},
+      "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct, but inline quotations and notes clutter advice for a worried relative."}},
+"4": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and careful on provider role, but quotations interrupt every paragraph."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear yes, date, notice text, responsibility, and the additional marking duty."}},
+"5": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Right date, short, and correctly names 31 December as the fallback deadline."},
+      "B": {"u": 6, "w": 1, "x": ["otherwise three months applies and the date for 31 March is already in the past"], "r": 2, "why": "Right main date, but wrongly says the three-month fallback deadline has passed."}},
+"6": {"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Good content, but source lines inside the speech must be removed before speaking."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Can be spoken as is, ends with the decision needed, good follow-up questions."}}
+}

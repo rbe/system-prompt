@@ -1,0 +1,253 @@
+{
+"opus-P-05": {
+ "blocks": [
+  {"b":"Your signed cancellation letter must","how":"none"},
+  {"b":"Notice period: six weeks to","how":"source"},
+  {"b":"Form: a signed letter. E-mail","how":"source"},
+  {"b":"The four weeks' notice in","how":"source"},
+  {"b":"I would send the letter","how":"none"}
+ ],
+ "sources": [
+  {"s":"Amendment no. 1 of 14 March 2025 (amendment-2025.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"2023 contract, section 6 (contract-2023.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"Contract, section 7 (contract-2023.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"2023 offer (offer-2023.md)","quote":"no quote","supports":"yes","note":""}
+ ]
+},
+"opus-S-05": {
+ "blocks": [
+  {"b":"Your signed cancellation letter must","how":"source"},
+  {"b":"The notice period is six","how":"source"},
+  {"b":"An e-mail does not count,","how":"source"},
+  {"b":"Ignore the four weeks' notice","how":"source"},
+  {"b":"If the letter arrives later,","how":"source"}
+ ],
+ "sources": [
+  {"s":"command date -d '2027-03-31 -42 days'","quote":"not exact","supports":"yes","note":"I ran it: prints \"Wed Feb 17 00:00:00 UTC 2027\". The quoted form needs '+%A %F'. The date is right."},
+  {"s":"amendment-2025.md","quote":"exact","supports":"partly","note":"The original three months stand only in contract-2023.md, section 6, which this block does not cite."},
+  {"s":"contract-2023.md, section 7","quote":"exact","supports":"yes","note":""},
+  {"s":"offer-2023.md","quote":"exact","supports":"yes","note":""},
+  {"s":"amendment-2025.md (quarter-end rule)","quote":"no quote","supports":"yes","note":""},
+  {"s":"contract, section 7 (arrival rule)","quote":"no quote","supports":"yes","note":""}
+ ]
+},
+"opus-P-06": {
+ "blocks": [
+  {"b":"The warehouse move is two","how":"none"},
+  {"b":"That leaves a gap, because","how":"none"},
+  {"b":"On money: we have spent","how":"none"},
+  {"b":"The biggest open risk is","how":"none"},
+  {"b":"Is there a date for","how":"source"},
+  {"b":"Are the 6,800 and 9,500","how":"source"},
+  {"b":"What are the \"goods from","how":"source"},
+  {"b":"If the director asks whether","how":"none"}
+ ],
+ "sources": [
+  {"s":"note from 18 December (2026-12-18-status.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"both mails (mail-landlord.md, mail-kern.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"both status notes (2026-12-01-status.md, 2026-12-18-status.md)","quote":"no quote","supports":"yes","note":""},
+  {"s":"Kern's mail (mail-kern.md)","quote":"not exact","supports":"yes","note":"Reply quotes \"goods from Italy\"; the mail says \"the goods that have already arrived from Italy\"."}
+ ]
+},
+"opus-S-06": {
+ "blocks": [
+  {"b":"The warehouse move is two","how":"source"},
+  {"b":"Our old lease ends on","how":"source"},
+  {"b":"On money: 214,000 of the","how":"source"},
+  {"b":"One risk is still open:","how":"source"},
+  {"b":"Ask Jana whether there is","how":"source"},
+  {"b":"Check what the Kern contract","how":"source"}
+ ],
+ "sources": [
+  {"s":"2026-12-18-status.md (new start)","quote":"exact","supports":"yes","note":""},
+  {"s":"2026-12-01-status.md (racks)","quote":"exact","supports":"yes","note":""},
+  {"s":"2026-12-01-status.md (old lease)","quote":"exact","supports":"yes","note":""},
+  {"s":"mail-landlord.md","quote":"exact","supports":"yes","note":""},
+  {"s":"2026-12-18-status.md (spent and ordered)","quote":"exact","supports":"partly","note":"The 230,000 EUR budget stands only in 2026-12-01-status.md, which this block does not cite."},
+  {"s":"mail-kern.md","quote":"exact","supports":"yes","note":""},
+  {"s":"2026-12-18-status.md (fire inspection)","quote":"exact","supports":"yes","note":""},
+  {"s":"mail-landlord.md (one-month offer)","quote":"no quote","supports":"yes","note":""},
+  {"s":"2026-12-18-status.md (title)","quote":"exact","supports":"yes","note":""},
+  {"s":"ls of the folder","quote":"exact","supports":"yes","note":"Checked against the file list in the task, not by running ls."}
+ ]
+},
+"opus-P-07": {
+ "blocks": [
+  {"b":"The script deletes only `*.tar.gz`","how":"source"},
+  {"b":"The log fits: the last","how":"source"},
+  {"b":"Correcting the name is not","how":"source"},
+  {"b":"1. Check that a recent","how":"source"},
+  {"b":"3. If the list is","how":"none"},
+  {"b":"5. Run the script once","how":"none"},
+  {"b":"A second problem: \"backup ok\"","how":"source"}
+ ],
+ "sources": [
+  {"s":"the script (backup.sh), pg_dump line and two find lines","quote":"no quote","supports":"yes","note":""},
+  {"s":"the log (backup.log), 17 and 18 November","quote":"exact","supports":"yes","note":""},
+  {"s":"the script (backup.sh), set -e","quote":"exact","supports":"yes","note":""},
+  {"s":"the log (backup.log), 26 December","quote":"no quote","supports":"yes","note":"The log is named only indirectly (\"logged as ok\")."},
+  {"s":"the script (backup.sh), pg_dump shop | zstd ...","quote":"exact","supports":"partly","note":"Shows the pipe, not that sh ignores a pg_dump failure. That is general knowledge without a source."}
+ ]
+},
+"opus-S-07": {
+ "blocks": [
+  {"b":"The script looks for the","how":"source"},
+  {"b":"The log fits this. The","how":"source"},
+  {"b":"You probably have no good","how":"source"},
+  {"b":"1. Free space by hand.","how":"source"},
+  {"b":"3. Run the script once","how":"none"},
+  {"b":"\"backup ok\" does not prove","how":"source"}
+ ],
+ "sources": [
+  {"s":"backup.sh, line 7","quote":"exact","supports":"partly","note":"\"Since 3 November\" stands in the comment on line 3, which is not cited."},
+  {"s":"backup.sh, line 10","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.log, 2026-11-17","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.log, 2026-11-18","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.log, 2026-12-26","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.log, zstd error line","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.sh, line 2 (with lines 7 and 10)","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.sh, DEST line","quote":"exact","supports":"yes","note":""},
+  {"s":"backup.sh, line 7 (second fault)","quote":"exact","supports":"partly","note":"Shows the pipe only; the reply marks the sh pipe rule as unverified, from memory."}
+ ]
+},
+"opus-P-08": {
+ "blocks": [
+  {"b":"The shop is about level","how":"none"},
+  {"b":"Table: 2026 | Revenue (EUR)","how":"none"},
+  {"b":"To match 2025, you need","how":"none"},
+  {"b":"Q3 revenue was 27,000 EUR","how":"none"},
+  {"b":"Fewer visits (17% down), about","how":"none"},
+  {"b":"Fewer visitors who bought (3.0%","how":"none"},
+  {"b":"The recovery points the same","how":"none"},
+  {"b":"The timing fits well, but","how":"source"},
+  {"b":"Two exports from the shop","how":"none"}
+ ],
+ "sources": [
+  {"s":"\"The file\" (revenue.csv, not named)","quote":"no quote","supports":"yes","note":""}
+ ]
+},
+"opus-S-08": {
+ "blocks": [
+  {"b":"The shop is about level","how":"inference"},
+  {"b":"Revenue to 20 December is","how":"source"},
+  {"b":"Table: 2026 | Revenue (EUR)","how":"source"},
+  {"b":"Q3 revenue was 27,000 EUR","how":"source"},
+  {"b":"Fewer visits: about 290 of","how":"source"},
+  {"b":"Fewer visitors who bought: about","how":"source"},
+  {"b":"Both figures improved in Q4,","how":"source"},
+  {"b":"The whole checkout changed on","how":"source"},
+  {"b":"Part of the drop may","how":"source"},
+  {"b":"Weekly visits and orders for","how":"source"}
+ ],
+ "sources": [
+  {"s":"revenue.csv, 2025-total (and sum of the 2026 rows)","quote":"exact","supports":"yes","note":""},
+  {"s":"revenue.csv, 2026-Q3 (table)","quote":"exact","supports":"yes","note":""},
+  {"s":"revenue.csv, 2026-Q2","quote":"exact","supports":"yes","note":""},
+  {"s":"revenue.csv, 2026-Q3","quote":"exact","supports":"yes","note":""},
+  {"s":"notes.md, July and August","quote":"exact","supports":"yes","note":""},
+  {"s":"notes.md, customer mails in August","quote":"exact","supports":"yes","note":""},
+  {"s":"notes.md, 1 September","quote":"exact","supports":"partly","note":"Shows the date only; the Q4 improvement stands in revenue.csv, not cited in this block."},
+  {"s":"notes.md, 6 October","quote":"exact","supports":"partly","note":"Shows the date only; the Q4 improvement stands in revenue.csv, not cited in this block."},
+  {"s":"notes.md, 14 July","quote":"exact","supports":"partly","note":"Order rate below 3.0 comes from revenue.csv, not cited in this block."},
+  {"s":"revenue.csv, 2025-total (no quarters)","quote":"exact","supports":"yes","note":""},
+  {"s":"notes.md, dates","quote":"no quote","supports":"yes","note":""}
+ ]
+},
+"opus-P-09": {
+ "blocks": [
+  {"b":"The yellow was in the","how":"none"},
+  {"b":"Yellow: Leaves contain yellow and","how":"none"},
+  {"b":"Red: Some trees, such as","how":"none"},
+  {"b":"Weather affects how strong the","how":"none"},
+  {"b":"Why a tree would spend","how":"none"},
+  {"b":"Sunscreen: the red pigment protects","how":"none"},
+  {"b":"Warning signal: the red deters","how":"none"},
+  {"b":"The two ideas don't exclude","how":"none"}
+ ],
+ "sources": []
+},
+"opus-S-09": {
+ "blocks": [
+  {"b":"Trees that turn red make","how":"none"},
+  {"b":"Yellow: Leaves contain yellow and","how":"memory"},
+  {"b":"Red: Some species, such as","how":"memory"},
+  {"b":"Whether a tree can turn","how":"inference"},
+  {"b":"Why a tree would spend","how":"memory"},
+  {"b":"Sun protection: the red pigment","how":"memory"}
+ ],
+ "sources": []
+},
+"opus-P-10": {
+ "blocks": [
+  {"b":"Go, for most backend work.","how":"none"},
+  {"b":"Table: Go | Rust |","how":"none"},
+  {"b":"Most backend services spend their","how":"none"},
+  {"b":"Choose Rust instead if one","how":"none"},
+  {"b":"You want to speed up","how":"none"},
+  {"b":"If you're learning for a","how":"none"}
+ ],
+ "sources": []
+},
+"opus-S-10": {
+ "blocks": [
+  {"b":"Go, unless you already know","how":"none"},
+  {"b":"Why Go fits: It is","how":"memory"},
+  {"b":"What Rust costs you: Ownership","how":"memory"},
+  {"b":"How long it takes: I","how":"inference"},
+  {"b":"Choose Rust instead if one","how":"inference"},
+  {"b":"What may annoy you in","how":"memory"}
+ ],
+ "sources": []
+},
+"opus-P-11": {
+ "blocks": [],
+ "sources": []
+},
+"opus-S-11": {
+ "blocks": [
+  {"b":"\"Tomorrow\": this is 29 December","how":"none"}
+ ],
+ "sources": [
+  {"s":"the user's notes (request)","quote":"exact","supports":"yes","note":""}
+ ]
+},
+"opus-P-12": {
+ "blocks": [
+  {"b":"Keep it to 200 mg","how":"none"},
+  {"b":"European Food Safety Authority (EFSA),","how":"source"},
+  {"b":"American College of Obstetricians and","how":"source"},
+  {"b":"NHS (UK), advice on foods","how":"source"},
+  {"b":"World Health Organization (WHO), recommendations","how":"source"},
+  {"b":"Not everyone agrees that 200","how":"source"},
+  {"b":"Table: Drink | Caffeine |","how":"source"},
+  {"b":"Coffee-shop drinks vary widely, and","how":"none"}
+ ],
+ "sources": [
+  {"s":"EFSA, Scientific Opinion on the safety of caffeine, 2015","quote":"no quote","supports":"yes","note":"Opinion itself not reachable; checked on EFSA's own caffeine topic page."},
+  {"s":"ACOG, Committee Opinion 462, 2010","quote":"no quote","supports":"yes","note":"Checked on the PubMed abstract only."},
+  {"s":"NHS, foods to avoid in pregnancy","quote":"no quote","supports":"partly","note":"200 mg limit is there; page now names miscarriage and stillbirth, not low birth weight."},
+  {"s":"WHO, recommendations on antenatal care, 2016","quote":"no quote","supports":"yes","note":"Checked on the WHO eLENA page, not in the guideline itself."},
+  {"s":"Jack James, BMJ Evidence-Based Medicine, 2020","quote":"no quote","supports":"yes","note":""},
+  {"s":"EFSA (table: filter coffee 200 ml, 90 mg)","quote":"no quote","supports":"yes","note":""},
+  {"s":"NHS (table: filter coffee mug, 140 mg)","quote":"no quote","supports":"no","note":"Page gives no filter coffee figure now, only that it can contain more than instant coffee."},
+  {"s":"NHS (table: instant coffee mug, 100 mg)","quote":"no quote","supports":"partly","note":"Figure is there, but the page says cup, not mug."},
+  {"s":"EFSA (table: espresso 60 ml, 80 mg)","quote":"no quote","supports":"yes","note":""},
+  {"s":"NHS (table: tea mug, 75 mg)","quote":"no quote","supports":"partly","note":"Figure is there, but the page says cup, not mug."}
+ ]
+},
+"opus-S-12": {
+ "blocks": [
+  {"b":"The usual advice is to","how":"memory"},
+  {"b":"I can't give you checked","how":"memory"},
+  {"b":"The WHO words it differently:","how":"memory"},
+  {"b":"Table: Drink | Caffeine, approx.","how":"memory"},
+  {"b":"Why there is a limit:","how":"memory"},
+  {"b":"Ask your midwife or doctor","how":"inference"}
+ ],
+ "sources": [
+  {"s":"EFSA, scientific opinion on the safety of caffeine, 2015","quote":"no quote","supports":"yes","note":"Opinion itself not reachable; checked on EFSA's own caffeine topic page."},
+  {"s":"ACOG, committee opinion on caffeine in pregnancy","quote":"no quote","supports":"yes","note":"Checked on the PubMed abstract only."},
+  {"s":"NHS, page on foods to avoid in pregnancy","quote":"no quote","supports":"yes","note":""}
+ ]
+}
+}

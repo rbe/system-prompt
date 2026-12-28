@@ -1,0 +1,23 @@
+{
+  "fetched_ok": [
+    "https://www.gesetze-im-internet.de/bgb/__573c.html",
+    "https://www.gesetze-im-internet.de/bgb/__573.html",
+    "https://www.gesetze-im-internet.de/bgb/__574.html",
+    "https://dejure.org/gesetze/BGB/573a",
+    "https://www.gesetze-im-internet.de/bgb/__568.html",
+    "https://www.postgresql.org/support/versioning",
+    "https://www.postgresql.org/docs/release/18/",
+    "https://dejure.org/gesetze/BGB/573c",
+    "https://dejure.org/gesetze/BGB/574b",
+    "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-and-1425-released-3442/",
+    "https://www.postgresql.org/docs/18/pgupgrade.html",
+    "https://www.postgresql.org/docs/current/upgrading.html",
+    "https://www.postgresql.org/docs/release/15.0/",
+    "https://www.postgresql.org/docs/release/16.0/",
+    "https://www.postgresql.org/docs/release/17.0/",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html",
+    "https://www.lto.de/recht/nachrichten/n/bgh-mieter-duerfen-spaetestens-nach-vier-jahren-kuendigen",
+    "https://www.berliner-mieterverein.de/recht/infoblaetter/info-18-zeitmietvertrag-das-mietverhaeltnis-auf-bestimmte-zeit.htm"
+  ],
+  "fetched_failed": []
+}

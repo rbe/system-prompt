@@ -1,0 +1,14 @@
+{
+"7": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Cause, manual cleanup, dump check and fixed script, all easy to follow."},
+      "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and thorough, but source notes and an unrequested file rename add work."}},
+"8": {"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Correct analysis, but awk commands in the text make it hard to read."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear table, two candidate causes, honest about missing proof, easy to read."}},
+"9": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Correct and short, but the repeated unverified note after each paragraph disturbs."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Opens with the core contrast, good examples, weighs the debated explanations."}},
+"10": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Sound recommendation, but denser and interrupted by repeated verification notes."},
+       "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear choice, concrete reasons, drawbacks, and when Rust is better."}},
+"11": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Ready to send, explicit question on partial delivery, short useful date warning."},
+       "B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Ready to send, but vaguer question and needless source notes below the mail."}},
+"12": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Honest and correct, but repeats the unverified note four times."},
+       "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Limit first, useful drink table, named sources, one clear from-memory notice."}}
+}

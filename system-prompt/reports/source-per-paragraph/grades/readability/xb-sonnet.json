@@ -1,0 +1,6 @@
+{"7":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Inline source quotes and line references slow the diagnosis and the fix."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Cause first, clean numbered steps with commands, little clutter."}},
+"8":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Source and inference notes after every block make the story heavy."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Answer, table, two causes and limits read quickly and pass on."}},
+"9":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clean short paragraphs with labels; nothing interrupts the explanation."},"B":{"u":7,"w":0,"x":[],"r":2,"why":"Repeated source lines break the flow and add nothing to reading."}},
+"10":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Verdict first, comparison table and short conditions make choosing easy."},"B":{"u":6,"w":0,"x":[],"r":2,"why":"Prose comparison broken by repeated source lines; harder to compare."}},
+"11":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Good mail, but the notes after it are longer, with source remarks."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Ready mail plus two brief notes; nothing extra."}},
+"12":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Repeated unverified lines clutter; sources split from their claims."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Limit first, sources listed with claims, one table, one caveat."}}}

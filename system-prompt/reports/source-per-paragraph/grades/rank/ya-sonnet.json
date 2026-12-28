@@ -1,0 +1,14 @@
+{
+"1":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Correct but heavy: quotes and provenance notes bury the simple answer."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Same correct answer and dates, far quicker to read and use."}},
+"2":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Compact clear yes and path, includes replication slot and managed service points."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Sound, but source lines roughly double the reading for the same advice."}},
+"3":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Readable, complete on risks, gel alternative, warning signs and follow-up questions."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Accurate, but quotes and inference labels get in a worried relative's way."}},
+"4":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and actionable, but long quotations slow a small company down."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clear yes, date, wording and vendor point with less clutter."}},
+"5":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, short, and flags the real 31 December fallback deadline."},
+"B":{"u":4,"w":1,"x":["otherwise three months applies and the date for 31 March is already in the past"],"r":2,"why":"Wrongly says fallback deadline passed; 31 December is still open."}},
+"6":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Source notes and a shell command clutter a two-minute talk."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Ready-to-speak script with clear decision request, little to remove."}}
+}

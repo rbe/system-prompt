@@ -1,0 +1,12 @@
+{"7":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Right cause, safe ordered fix, list first, little clutter."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Right and safe, but source and inference notes add reading."}},
+"8":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Correct figures and causes, hedged, much easier to read."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct, but source and inference notes clutter every paragraph."}},
+"9":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct, but repeated source lines add nothing useful."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Same content, clean, short and clear."}},
+"10":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear pick, compact comparison, when Rust, next step."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Good advice interrupted by repeated provenance lines."}},
+"11":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Good mail, but longer notes and source remark to skip."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Sendable mail, clear choice, short notes afterwards."}},
+"12":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Honest and correct, vaguer sources, repeated unverified lines."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Accurate named sources, memory caveat stated, cleanly readable."}}}

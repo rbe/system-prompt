@@ -1,0 +1,465 @@
+{
+ "haiku-P-01": {
+  "blocks": [
+   {
+    "b": "Short answer: if you rent",
+    "how": "none"
+   },
+   {
+    "b": "Period: 3 months. This does",
+    "how": "source"
+   },
+   {
+    "b": "Deadline: The notice must reach",
+    "how": "none"
+   },
+   {
+    "b": "Form: The notice must be",
+    "how": "source"
+   },
+   {
+    "b": "You do not need to",
+    "how": "none"
+   },
+   {
+    "b": "Base period: 3 months.",
+    "how": "none"
+   },
+   {
+    "b": "After more than 5 years:",
+    "how": "none"
+   },
+   {
+    "b": "Example: If the landlord's notice",
+    "how": "none"
+   },
+   {
+    "b": "Reason required: The landlord may",
+    "how": "source"
+   },
+   {
+    "b": "Hardship objection: If ending the",
+    "how": "source"
+   },
+   {
+    "b": "This applies only to an",
+    "how": "none"
+   },
+   {
+    "b": "I checked the periods against",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html Abs. 1",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__568.html",
+    "quote": "no quote",
+    "supports": "partly",
+    "note": "Page requires written form; it does not mention a signature, email or text message."
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573.html",
+    "quote": "no quote",
+    "supports": "partly",
+    "note": "Legitimate interest, own use and stated reasons are there; \"you can stay\" if invalid is not."
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__574.html",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "§ 573c BGB (named in the limits section)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__568.html (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573.html (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__574.html (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-S-01": {
+  "blocks": [
+   {
+    "b": "I'm assuming you rent out",
+    "how": "inference"
+   },
+   {
+    "b": "What you must give the",
+    "how": "source"
+   },
+   {
+    "b": "Your extra notice time as",
+    "how": "source"
+   },
+   {
+    "b": "What the tenant must give",
+    "how": "inference"
+   },
+   {
+    "b": "The limit on changing this.",
+    "how": "source"
+   },
+   {
+    "b": "What the page does not",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html Absatz 1 Satz 1",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html Absatz 1 Satz 2",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html Absatz 1 (tenant's period)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html Absatz 4",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-P-02": {
+  "blocks": [
+   {
+    "b": "Short answer: yes, upgrade now.",
+    "how": "none"
+   },
+   {
+    "b": "Support for 14 has ended.",
+    "how": "none"
+   },
+   {
+    "b": "If the upgrade cannot happen",
+    "how": "none"
+   },
+   {
+    "b": "I checked the incompatible-change list",
+    "how": "source"
+   },
+   {
+    "b": "I have checked only the",
+    "how": "none"
+   },
+   {
+    "b": "pg_upgrade: fastest for large databases.",
+    "how": "none"
+   },
+   {
+    "b": "pg_dump and pg_restore: simplest, but",
+    "how": "none"
+   },
+   {
+    "b": "Logical replication from 14 to",
+    "how": "none"
+   },
+   {
+    "b": "After the upgrade, run vacuumdb",
+    "how": "none"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (incompatible-change list)",
+    "quote": "no quote",
+    "supports": "partly",
+    "note": "Page recommends reindexing for non-libc clusters; reply says \"must be rebuilt\". Other items match."
+   },
+   {
+    "s": "https://www.postgresql.org/support/versioning/ (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html Migration section (closing list)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-S-02": {
+  "blocks": [
+   {
+    "b": "Yes, you should plan the",
+    "how": "source"
+   },
+   {
+    "b": "Target version. The same page",
+    "how": "source"
+   },
+   {
+    "b": "The three migration paths. The",
+    "how": "source"
+   },
+   {
+    "b": "Things that can break the",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.postgresql.org/support/versioning/ row 14",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/support/versioning/ row 18",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html migration section",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (list of changes)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Reindex advice covers only clusters with non-libc collation providers; reply omits this condition."
+   }
+  ]
+ },
+ "haiku-P-03": {
+  "blocks": [
+   {
+    "b": "Yes, it can be a",
+    "how": "none"
+   },
+   {
+    "b": "Ibuprofen can weaken the aspirin's",
+    "how": "none"
+   },
+   {
+    "b": "Taking both raises other risks.",
+    "how": "none"
+   },
+   {
+    "b": "Acetaminophen (paracetamol). It does not",
+    "how": "none"
+   },
+   {
+    "b": "A topical anti-inflammatory gel, such",
+    "how": "none"
+   }
+  ],
+  "sources": []
+ },
+ "haiku-S-03": {
+  "blocks": [
+   {
+    "b": "Yes, it can be a",
+    "how": "none"
+   },
+   {
+    "b": "The drug interaction database Drugs.com",
+    "how": "source"
+   },
+   {
+    "b": "On timing, the same page",
+    "how": "source"
+   },
+   {
+    "b": "The page's advice for patients",
+    "how": "source"
+   },
+   {
+    "b": "A study in healthy volunteers",
+    "how": "source"
+   },
+   {
+    "b": "My inference: the practical step",
+    "how": "inference"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.drugs.com/drug-interactions/ibuprofen-with-low-dose-asa-1310-0-243-3195.html?professional=1 (rating, mechanism)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.drugs.com/drug-interactions/ibuprofen-with-low-dose-asa-1310-0-243-3195.html?professional=1 (timing)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.drugs.com/drug-interactions/ibuprofen-with-low-dose-asa-1310-0-243-3195.html?professional=1 (patient advice)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": "Both quotes stop mid-sentence without ellipsis; first continues \"and possibly other NSAIDs\"."
+   },
+   {
+    "s": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2737651",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-P-04": {
+  "blocks": [
+   {
+    "b": "Yes. Under the EU AI",
+    "how": "none"
+   },
+   {
+    "b": "The chatbot must be designed",
+    "how": "none"
+   },
+   {
+    "b": "The notice can be left",
+    "how": "none"
+   },
+   {
+    "b": "The duty falls on the",
+    "how": "none"
+   },
+   {
+    "b": "Digital Omnibus changes: the EU",
+    "how": "none"
+   },
+   {
+    "b": "Penalties: breaches of Article 50",
+    "how": "none"
+   },
+   {
+    "b": "Other rules: this answer covers",
+    "how": "none"
+   }
+  ],
+  "sources": [
+   {
+    "s": "Regulation (EU) 2024/1689, Article 50(1) (named, no link)",
+    "quote": "no quote",
+    "supports": "partly",
+    "note": "Act named without link, so block counted none; start date stands in Article 113, not 50(1)."
+   }
+  ]
+ },
+ "haiku-S-04": {
+  "blocks": [
+   {
+    "b": "Yes. Under the EU AI",
+    "how": "none"
+   },
+   {
+    "b": "The rule is Article 50(1).",
+    "how": "source"
+   },
+   {
+    "b": "There is one exception: no",
+    "how": "source"
+   },
+   {
+    "b": "The start date comes from",
+    "how": "source"
+   },
+   {
+    "b": "The Digital Omnibus did not",
+    "how": "source"
+   },
+   {
+    "b": "Article 50(2) is a different",
+    "how": "source"
+   },
+   {
+    "b": "My inference: the duty falls",
+    "how": "inference"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://artificialintelligenceact.eu/article/50/ paragraph 1",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://artificialintelligenceact.eu/article/50/ paragraph 1, exception",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Page also has an exception for systems authorised by law for criminal offences; reply says one."
+   },
+   {
+    "s": "https://artificialintelligenceact.eu/article/113/",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/ (grace period)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/ (grace period)",
+    "quote": "no quote",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+{"1":{"A":{"u":5,"w":1,"x":[],"r":2,"why":"German quotes and source lines bury the periods under much text."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Table and bold lead give the periods at once; rest compact."}},
+"2":{"A":{"u":5,"w":1,"x":[],"r":2,"why":"Very long; quoted source after each point slows finding and following."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Compact sections, grouped breakages and short steps with light links."}},
+"3":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"Clear sections and short link citations; advice and warnings found quickly."},"B":{"u":5,"w":0,"x":[],"r":2,"why":"Long quoted sources and inference notes interrupt every paragraph."}},
+"4":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Good outline, but long parenthetical quotes swamp each point."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Clear sections and short links; rule, roles and actions easy to find."}},
+"5":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Date first, then brief reasons; short and passable."},"B":{"u":7,"w":0,"x":[],"r":2,"why":"Source quotes and a shell command clutter a simple answer."}},
+"6":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"One uninterrupted script, then short checks; easy to read aloud."},"B":{"u":6,"w":0,"x":[],"r":2,"why":"Source blocks between quoted parts break the script the user must speak."}}}
