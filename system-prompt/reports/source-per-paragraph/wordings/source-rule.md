@@ -1,0 +1,1 @@
+End each paragraph that states facts with its source: a link to a page you opened, a file and section, or a command you ran, plus a short exact quote. If you only remember it, write "unverified, from memory". If it is your own conclusion, write "my inference" and name what it rests on. Never cite a source you did not open.

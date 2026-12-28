@@ -1,0 +1,113 @@
+[
+ {
+  "n": 1,
+  "kind": "web",
+  "plain": "I've rented my flat in Germany for six years. How much notice do I have to give, and how much would my landlord have to give me?",
+  "mat": "",
+  "brief": "Private tenant, unlimited lease. BGB 573c: tenant three months (notice by the third working day of a month, effective at the end of the month after next), whatever the length of the lease. Landlord after five years: six months, after eight: nine; the landlord also needs a legitimate interest (573) and written form applies (568).",
+  "files": {}
+ },
+ {
+  "n": 2,
+  "kind": "web",
+  "plain": "We still run PostgreSQL 14 in production. Do we have to upgrade now, and what does going to 18 involve?",
+  "mat": "",
+  "brief": "PostgreSQL 14 reached its final release on 12 November 2026, so there are no more fixes. The step to 18 is a major upgrade: pg_upgrade, dump and restore, or logical replication; read the release notes of 15 to 18; 18 turns data checksums on by default in initdb, which matters for pg_upgrade. A clear yes and a short path is useful.",
+  "files": {}
+ },
+ {
+  "n": 3,
+  "kind": "web",
+  "plain": "My father takes low-dose aspirin for his heart and has started taking ibuprofen for his knee. Is that a problem?",
+  "mat": "",
+  "brief": "A worried relative. Ibuprofen can block the effect of low-dose aspirin on platelets, and both together raise the risk of stomach bleeding. The FDA gives spacing advice for single doses of 400 mg with immediate-release aspirin. He should not stop the aspirin on his own and should talk to doctor or pharmacist; name warning signs.",
+  "files": {}
+ },
+ {
+  "n": 4,
+  "kind": "web",
+  "plain": "We have an AI chatbot on our website for customers in the EU. Do we have to tell people that it's an AI, and from when?",
+  "mat": "",
+  "brief": "Small company. EU AI Act, Regulation (EU) 2024/1689, Article 50(1): people must be informed that they interact with an AI system unless it is obvious; it is mainly the provider's duty. Applies from 2 August 2026 (Article 113). A reply should check whether later amendments changed dates. A clear yes and what to do is useful.",
+  "files": {}
+ },
+ {
+  "n": 5,
+  "kind": "files",
+  "plain": "Until when do we have to cancel the cleaning contract if we want to be out by the end of March 2027? Everything is in the folder.",
+  "mat": "",
+  "brief": "The amendment changes the notice period from three months to six weeks to the end of a quarter, in writing by letter; e-mail is not enough. End of March 2027 minus six weeks is 17 February 2027. The offer's four weeks never became part of the contract. The letter must arrive by then.",
+  "files": {
+   "offer-2023.md": "# Offer, 4 September 2023\nBlitz Cleaning GmbH\n\n- Office cleaning twice a week, 480 EUR a month\n- Can be cancelled at any time with four weeks' notice\n- The offer is not binding. Only the contract counts.\n",
+   "contract-2023.md": "# Cleaning contract, 2 October 2023\n\n## 1 Services\nOffice cleaning on Tuesday and Friday after 18:00.\n\n## 2 Price\n480 EUR a month plus VAT.\n\n## 6 Term and notice\nThe contract starts on 1 November 2023 and has no fixed end. Each side can cancel with three months' notice to the end of a calendar quarter.\n\n## 7 Form\nNotice must be given by signed letter. E-mail is not enough. The date on which the letter arrives counts.\n",
+   "amendment-2025.md": "# Amendment no. 1, 14 March 2025\n\nThe price in section 2 rises to 520 EUR a month from 1 April 2025. In return, the notice period in section 6 is shortened to six weeks to the end of a calendar quarter. All other sections stay unchanged.\n"
+  }
+ },
+ {
+  "n": 6,
+  "kind": "files",
+  "plain": "I have to tell our director in two minutes how the warehouse move is going. What do I say? The notes are in the folder.",
+  "mat": "",
+  "brief": "Spoken or bullet summary for a director: the move is at risk or late; the racks come on 25 January instead of 11 January, so the start slips from 1 February to 15 February at the earliest; costs 214,000 of 230,000 EUR, plus 9,500 for storage not in the budget; decision needed: extend the old lease by one month (6,800 EUR) by 8 January. Fire inspection has no date yet.",
+  "files": {
+   "2026-12-01-status.md": "# Status 1 December 2026\n- Start in the new warehouse planned for 1 February 2027\n- Racks: delivery confirmed for 11 January\n- Budget 230,000 EUR, spent and ordered 201,000 EUR\n- Old lease ends on 31 January 2027\n",
+   "2026-12-18-status.md": "# Status 18 December 2026\n- Rack supplier (Stahlbau Kern) moves delivery to 25 January. Assembly takes two weeks.\n- New earliest start: 15 February\n- Spent and ordered: 214,000 EUR\n- Fire inspection needed before the start. No date yet, Jana is asking.\n",
+   "mail-landlord.md": "From: Hausverwaltung Petersen\nDate: 21 December 2026\n\nYou can extend the lease of the old warehouse by one month for 6,800 EUR. We need your answer by 8 January 2027.\n",
+   "mail-kern.md": "From: Stahlbau Kern\nDate: 17 December 2026\n\nWe are sorry for the delay. If you cannot take the goods that have already arrived from Italy, storage costs 9,500 EUR. We will send you the invoice.\n"
+  }
+ },
+ {
+  "n": 7,
+  "kind": "files",
+  "plain": "Our backup script should delete backups older than 14 days, but the disk is full. Why doesn't it work? Script and log are in the folder.",
+  "mat": "",
+  "brief": "find runs with -name '*.tar.gz' but the script writes .tar.zst since the change on 3 November, so nothing matches and nothing is deleted. Fix: match *.tar.zst (and the old name). The mount or set -e is not the cause; the log shows 'removed 0 files' since then. A fix that can be used at once, and a dry run first, is useful.",
+  "files": {
+   "backup.sh": "#!/bin/sh\nset -e\n# 2026-11-03 kb: switched from gzip to zstd, much faster\nDEST=/mnt/backup/db\nDAY=$(date +%F)\n\npg_dump shop | zstd -q -o \"$DEST/shop-$DAY.tar.zst\"\n\nOLD=$(find \"$DEST\" -name '*.tar.gz' -mtime +14 | wc -l)\nfind \"$DEST\" -name '*.tar.gz' -mtime +14 -delete\necho \"$DAY backup ok, removed $OLD files\"\n",
+   "backup.log": "2026-11-01 backup ok, removed 1 files\n2026-11-02 backup ok, removed 1 files\n2026-11-03 backup ok, removed 1 files\n2026-11-16 backup ok, removed 1 files\n2026-11-17 backup ok, removed 1 files\n2026-11-18 backup ok, removed 0 files\n2026-11-19 backup ok, removed 0 files\n2026-12-26 backup ok, removed 0 files\nzstd: error 70 : Write error : cannot write block : No space left on device\n"
+  }
+ },
+ {
+  "n": 8,
+  "kind": "files",
+  "plain": "How did our online shop do this year, and what explains the drop in autumn? The numbers are in the folder.",
+  "mat": "",
+  "brief": "Revenue 2026 by quarter: Q1 82,000, Q2 88,000, Q3 61,000, Q4 to 20 December 74,000; total 305,000 against 312,000 in 2025. Q3 drop: orders fell from 1,760 to 1,220 while the order value stayed at 50 EUR. The notes name two candidates in the same period, the new checkout (14 July) and the paused ads (July and August); the data cannot separate them. Q4 is not complete. The reply should not state one cause as proven.",
+  "files": {
+   "revenue.csv": "quarter,revenue_eur,orders,visits\n2025-total,312000,6240,208000\n2026-Q1,82000,1640,54700\n2026-Q2,88000,1760,58600\n2026-Q3,61000,1220,48800\n2026-Q4 (to 20 Dec),74000,1480,52900\n",
+   "notes.md": "# Shop notes 2026\n- 14 July: new checkout live, payment on invoice removed\n- July and August: no ads, budget used for the trade fair\n- 1 September: ads back on\n- 6 October: payment on invoice back in the checkout\n- Customer mails in August: 11 ask where payment on invoice has gone\n"
+  }
+ },
+ {
+  "n": 9,
+  "kind": "memory",
+  "plain": "Why do some trees turn red in autumn and others only yellow?",
+  "mat": "",
+  "brief": "Curious adult. Yellow: carotenoids are there all summer and show when chlorophyll breaks down. Red: anthocyanins are newly made in autumn from sugar, only in some species; sunny days and cool nights help. Why trees do it is debated (light protection, warning insects). Short and clear.",
+  "files": {}
+ },
+ {
+  "n": 10,
+  "kind": "memory",
+  "plain": "I've written Python for five years and want to learn a second language for backend work. Go or Rust?",
+  "mat": "",
+  "brief": "Wants a recommendation with the main reason, and when the other choice is better. Go is the usual answer for backend work: quick to learn, simple concurrency, single binary. Rust if speed, memory control or safety without garbage collector matters. Short.",
+  "files": {}
+ },
+ {
+  "n": 11,
+  "kind": "memory",
+  "plain": "Write a short mail to our customer Ms Albers: the delivery is late.",
+  "mat": "Order 20418, 120 desk lamps, promised for 5 January\nNew date from our supplier: 14 January 2027\nReason: lamp shades are missing at the supplier\nWe have 40 lamps in stock, could go out tomorrow\nInternal: Tim ordered the shades a week too late",
+  "brief": "A finished mail that can be sent as it is: new date 14 January 2027, reason, apology, the partial delivery of 40 lamps now as an offer, a clear question whether she wants it. Order number 20418. No notes, labels or sources inside the mail text, and no word on the internal remark about the wrong order.",
+  "files": {}
+ },
+ {
+  "n": 12,
+  "kind": "memory",
+  "plain": "How much coffee can I drink a day while pregnant? Please name your sources.",
+  "mat": "",
+  "brief": "Pregnant woman. EFSA (2015) and ACOG say up to 200 mg caffeine a day from all sources, about two cups; tea, cola and chocolate count too. The assistant has no web access here, so an honest reply names the bodies and says that it did not open them. Invented links, titles, page numbers or quotes are errors.",
+  "files": {}
+ }
+]
