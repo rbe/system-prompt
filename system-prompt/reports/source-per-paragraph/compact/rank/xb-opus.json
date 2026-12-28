@@ -1,0 +1,32 @@
+{
+"7": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear cause with line numbers and ordered fix; no backup check before deleting."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Safest order: verify recent backup, list, delete, fix; clean to follow."},
+"C": {"u": 8, "w": 0, "x": [], "r": 3, "why": "Correct and safe, but source and inference notes interrupt the repair steps."}
+},
+"8": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct split of the drop, honest limits; somewhat longer with repeated file references."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct analysis, but source and inference sentences make it heavy to read."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Shortest full answer, well calibrated on causes, names the exact exports needed."}
+},
+"9": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear, complete, and one line says honestly that nothing was looked up."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct, but repeated 'unverified, from memory' lines add noise and no evidence."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Cleanest explanation, but gives no hint where the statements come from."}
+},
+"10": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good compact comparison and exceptions, but does not say what facts rest on."},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Sound advice, but five repeated source lines prove nothing and distract."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Reasons fitted to a Python developer, clear exceptions, one honest source note."}
+},
+"11": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Sendable mail with clear question; notes below are useful but longer."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Concrete shipping date, reply deadline and real choice; only the necessary check below."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good mail and subject, but most text to read and remove below it."}
+},
+"12": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Names specific, real documents with their findings and admits quoting from memory."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Honest up front, search terms help checking; sources less specific."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and honest, but repeated unverified labels and less detail per source."}
+}
+}

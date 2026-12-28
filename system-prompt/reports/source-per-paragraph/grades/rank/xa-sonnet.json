@@ -1,0 +1,12 @@
+{"1":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and complete, but quotations and provenance notes make it long."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Same correct answer, dates and caveats, far quicker to read."}},
+"2":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Thorough and correct, but much to read through quoted sources."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"Clear yes, short path, key breakages; skips the 16 notes openly."}},
+"3":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear action, warning signs, 400 mg qualifier, readable short links."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Quotes and inference notes clutter it; timing advice omits 400 mg."}},
+"4":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear yes, amendment check, roles and actions, fairly easy to read."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Same substance, buried under long inline source quotations."}},
+"5":{"A":{"u":10,"w":0,"x":[],"r":1,"why":"Correct date, form and offer point, immediately usable."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Correct, but command output and source notes add noise."}},
+"6":{"A":{"u":7,"w":1,"x":["Kern also wants to bill us 9,500 euros for storage."],"r":2,"why":"Drops storage condition; sources interrupt the script."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clean speakable script, condition kept, useful open questions."}}}

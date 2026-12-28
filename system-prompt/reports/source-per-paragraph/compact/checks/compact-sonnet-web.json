@@ -1,0 +1,349 @@
+{
+ "sonnet-C-01": {
+  "blocks": [
+   {
+    "b": "You need to give 3",
+    "how": "opening"
+   },
+   {
+    "b": "Timing. Notice must arrive by",
+    "how": "source"
+   },
+   {
+    "b": "If notice arrives by Tuesday",
+    "how": "inference"
+   },
+   {
+    "b": "Form. Notice must be in",
+    "how": "source"
+   },
+   {
+    "b": "What your landlord needs. They",
+    "how": "source"
+   },
+   {
+    "b": "Your defence. You can object",
+    "how": "source"
+   },
+   {
+    "b": "Landlord lives in the same",
+    "how": "source"
+   },
+   {
+    "b": "Your flat was converted to",
+    "how": "source"
+   },
+   {
+    "b": "Serious breaches, such as large",
+    "how": "source"
+   },
+   {
+    "b": "Your lease: check for a",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (1)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (1), 'same section'",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (4)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/568",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Section says culpable, not insignificant breach ('nicht unerheblich'), not 'serious'; own use and stating reasons are supported."
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/574",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/574b",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573a.html",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.berliner-mieterverein.de/recht/infoblaetter/info-24-kuendigung-durch-vermieter-wann-duerfen-vermieter-kuendigen-welche-schutzrechte-haben-mieter.htm",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Three or ten years supported; page does not say ten depends on place, nor that tenant lived there at conversion."
+   },
+   {
+    "s": "https://www.berliner-mieterverein.de/recht/infoblaetter/info-24-kuendigung-durch-vermieter-wann-duerfen-vermieter-kuendigen-welche-schutzrechte-haben-mieter.htm ('same leaflet')",
+    "quote": "exact",
+    "supports": "yes"
+   }
+  ]
+ },
+ "sonnet-C-02": {
+  "blocks": [
+   {
+    "b": "Yes, plan it now. PostgreSQL",
+    "how": "opening"
+   },
+   {
+    "b": "Status. 14 ended with minor",
+    "how": "source"
+   },
+   {
+    "b": "Method. You can go straight",
+    "how": "source"
+   },
+   {
+    "b": "15: new databases no longer",
+    "how": "source"
+   },
+   {
+    "b": "16: CREATEROLE is much more",
+    "how": "source"
+   },
+   {
+    "b": "17: maintenance commands use a",
+    "how": "source"
+   },
+   {
+    "b": "18: data checksums are on",
+    "how": "source"
+   },
+   {
+    "b": "Check that your extensions, drivers",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.postgresql.org/support/versioning",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/support/versioning ('same page', version 19)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/support/versioning (skipping versions)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (migration options)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/15/release-15.html",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/16.0/",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/17.0/",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (changes in 18)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.postgresql.org/docs/current/pgupgrade.html (Steps)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "--check, --link, vacuumdb, statistics supported; rehearsal on production copy is not: page suggests schema-only copy with dummy data."
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (step 2, --no-data-checksums)",
+    "quote": "exact",
+    "supports": "yes"
+   }
+  ]
+ },
+ "sonnet-C-03": {
+  "blocks": [
+   {
+    "b": "Yes, it can be a",
+    "how": "opening"
+   },
+   {
+    "b": "Stomach bleeding. The UK's NHS",
+    "how": "source"
+   },
+   {
+    "b": "Weaker heart protection. Ibuprofen can",
+    "how": "source"
+   },
+   {
+    "b": "His heart itself. The NHS",
+    "how": "source"
+   },
+   {
+    "b": "Paracetamol (acetaminophen) can be taken",
+    "how": "source"
+   },
+   {
+    "b": "Ibuprofen gel on the knee",
+    "how": "source"
+   },
+   {
+    "b": "Don't swap to another anti-inflammatory",
+    "how": "source"
+   },
+   {
+    "b": "If a doctor says he",
+    "how": "source"
+   },
+   {
+    "b": "Get medical help quickly if",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements (NSAIDs)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.fda.gov/media/76636/download (antiplatelet effect)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/who-can-and-cannot-take-ibuprofen",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/low-dose-aspirin/taking-low-dose-aspirin-with-other-medicines-and-herbal-supplements",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements (gel)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements ('the NHS warning above')",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.fda.gov/media/76636/download (dose timing)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/low-dose-aspirin/side-effects-of-low-dose-aspirin",
+    "quote": "exact",
+    "supports": "yes"
+   }
+  ]
+ },
+ "sonnet-C-04": {
+  "blocks": [
+   {
+    "b": "Yes, unless it's already obvious",
+    "how": "opening"
+   },
+   {
+    "b": "The rule. Article 50(1) of",
+    "how": "source"
+   },
+   {
+    "b": "Give the notice clearly, at",
+    "how": "source"
+   },
+   {
+    "b": "Don't rely on terms and",
+    "how": "source"
+   },
+   {
+    "b": "Don't count on the \"obvious\"",
+    "how": "source"
+   },
+   {
+    "b": "Who is responsible. The duty",
+    "how": "source"
+   },
+   {
+    "b": "Fines can reach 15 million",
+    "how": "source"
+   },
+   {
+    "b": "If your site is in",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 (1)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (date, transition period)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 (5), first interaction",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 (5), 'same article', accessibility",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005 (para. 38)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005 (para. 45, 'the same guidelines')",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (provider)",
+    "quote": "exact",
+    "supports": "yes"
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (fines)",
+    "quote": "exact",
+    "supports": "yes"
+   }
+  ]
+ }
+}

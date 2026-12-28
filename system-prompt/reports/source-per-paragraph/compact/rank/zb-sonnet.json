@@ -1,0 +1,20 @@
+{
+"7":{"A":{"u":8,"w":1,"x":["from 18 November on, the script reports \"removed 0 files\" every day"],"r":2,"why":"Right cause, dry run and reorder, but wordy with irrelevant df."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Right and careful, but no dry run or moving cleanup before dump."},
+"C":{"u":8,"w":1,"x":["It has no date, so it is from the newest run."],"r":1,"why":"Compact, actionable fix, reorder and useful pipefail warning."}},
+"8":{"A":{"u":7,"w":1,"x":["about 244 from the lower conversion rate"],"r":2,"why":"Correct totals and neutral on causes; somewhat dense."},
+"B":{"u":6,"w":1,"x":["The orders and visits fell in the same way."],"r":3,"why":"Long, heavy citations, leans to likely causes."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Clear tables, correct numbers, states causes cannot be separated."}},
+"9":{"A":{"u":6,"w":0,"x":[],"r":3,"why":"Honest and short, but omits sugar as source of red."},
+"B":{"u":7,"w":0,"x":[],"r":1,"why":"Complete including debate and honest, though labels clutter."},
+"C":{"u":6,"w":1,"x":["Trees that make red pigment often do so because their leaves have a lot of sugar to spare."],"r":2,"why":"Good explanation, but no word on sources or their absence."}},
+"10":{"A":{"u":6,"w":0,"x":[],"r":3,"why":"Sound advice buried under repeated source labels."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Best comparison, but never says it is unsourced."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Short, clear recommendation and honest that it is from memory."}},
+"11":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clean mail, sendable after filling signature."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Good mail, but trailing note must be removed."},
+"C":{"u":4,"w":0,"x":[],"r":3,"why":"Source lines inside the mail, including internal quotes to strip."}},
+"12":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Names EFSA and ACOG with correct reference and honest caveat."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Correct and honest, but repetitive unverified labels."},
+"C":{"u":3,"w":0,"x":[],"r":3,"why":"Names no sources although the user asked for them."}}
+}

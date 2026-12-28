@@ -1,0 +1,26 @@
+{
+  "1": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Clear answer first, but German quotes and source sentences interrupt nearly every point."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Answer first, small table marks your case, short links, compact timing and exceptions."}
+  },
+  "2": {
+    "A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Well sectioned, but long; quoted sources after each point slow the reading."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Direct yes, breakages grouped by phase and version, short links, easy steps."}
+  },
+  "3": {
+    "A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short bullets with compact links; advice, timing and emergency signs quickly found."},
+    "B": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Long source brackets with quotes outweigh the advice and break the reading."}
+  },
+  "4": {
+    "A": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Every point carries a long bracket of quotes and remarks; steps get buried."},
+    "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear sections for rule, role and steps, with short links that don't interrupt."}
+  },
+  "5": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Deadline first, two short bullets for period and form, nothing superfluous."},
+    "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Deadline first, but quotes, command and inference notes repeat and slow it."}
+  },
+  "6": {
+    "A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "One continuous speech ready to read aloud, checks kept separately below."},
+    "B": {"u": 5, "w": 1, "x": [], "r": 2, "why": "Source brackets cut the speech into pieces; must be removed before speaking."}
+  }
+}

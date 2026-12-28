@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 4, "w": 2, "x": [], "r": 3, "why": "No answer up front; German quotes, translations and caveats bury the two periods."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Both numbers first, short labelled paragraphs; memory notes and repeated sources slow slightly."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Both periods first, then split by party with dates; somewhat long."}
+},
+"2": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Raw table rows and strung quotes interrupt reading; order of work comes last."},
+"B": {"u": 7, "w": 0, "x": [], "r": 1, "why": "Clear answer, then one numbered sequence with breaking changes nested where needed."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Well sectioned with usable plan, but long and many lists to work through."}
+},
+"3": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short with clear action bullets; opening is hedged and long source block repeats."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Direct answer, two numbered risks, options and warning signs in plain words."},
+"C": {"u": 4, "w": 2, "x": [], "r": 3, "why": "Dense paragraphs of quotes, long URLs and study detail hide the practical advice."}
+},
+"4": {
+"A": {"u": 4, "w": 2, "x": [], "r": 3, "why": "Answer first, but then a long wall of quotes, URLs and side issues."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Answer first with scannable bullets; extra points make it longer than needed."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Short, answers both questions at once, gives label wording and clear limits."}
+},
+"5": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Date first, but paths, quotes and a shell command clutter every paragraph."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Date first, reasons listed by file, then clear actions; quick to check."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Date first and short references, but wording quibble and repeated source list lengthen it."}
+},
+"6": {
+"A": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Good short script, but background is cluttered with file paths and repeated quotes."},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Speakable script first, then scannable facts and decisions; script leaves costs vague."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Complete script and short separate notes; script is one dense block after a summary."}
+}
+}

@@ -1,0 +1,232 @@
+{
+"opus-P-01": {
+"blocks": [
+{"b": "You have to give three", "how": "none"},
+{"b": "Who gives notice Length of", "how": "source"},
+{"b": "The periods come from §", "how": "source"},
+{"b": "Timing. Notice must arrive by", "how": "source"},
+{"b": "Aim to deliver a few", "how": "memory"},
+{"b": "Form. Notice must be in", "how": "source"},
+{"b": "You don't need a reason", "how": "source"},
+{"b": "You can object if moving", "how": "source"},
+{"b": "The landlord lives in the", "how": "source"},
+{"b": "Fixed-term leases, some furnished rooms", "how": "memory"},
+{"b": "Serious breaches, such as substantial", "how": "memory"},
+{"b": "I wrote the points without", "how": "memory"}
+],
+"sources": [
+{"s": "https://www.gesetze-im-internet.de/bgb/__573c.html (periods, void clause)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573c.html (third working day)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://dejure.org/gesetze/BGB/568", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573.html", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__574.html", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573a.html", "quote": "no quote", "supports": "yes", "note": ""}
+]
+},
+"opus-S-01": {
+"blocks": [
+{"b": "You have to give three", "how": "none"},
+{"b": "Your notice. It stays at", "how": "source"},
+{"b": "Your landlord's notice. The landlord's", "how": "source"},
+{"b": "Example. If notice arrives by", "how": "inference"},
+{"b": "If your lease says something", "how": "source"},
+{"b": "How to give notice. Notice", "how": "source"},
+{"b": "In practice, that means a", "how": "memory"},
+{"b": "They need a reason, such", "how": "source"},
+{"b": "You can object on hardship", "how": "source"},
+{"b": "The objection has a deadline:", "how": "source"},
+{"b": "Your landlord lives in the", "how": "source"},
+{"b": "You have a valid fixed-term", "how": "source"},
+{"b": "There is a serious breach,", "how": "memory"}
+],
+"sources": [
+{"s": "https://www.gesetze-im-internet.de/bgb/__573c.html (1) sentence 1", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573c.html (1) sentence 2", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573c.html (4)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__568.html (1)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__573.html", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.gesetze-im-internet.de/bgb/__574.html", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://dejure.org/gesetze/BGB/574b (2)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://dejure.org/gesetze/BGB/573a", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.berliner-mieterverein.de/recht/infoblaetter/info-18-zeitmietvertrag-das-mietverhaeltnis-auf-bestimmte-zeit.htm section 1.8", "quote": "exact", "supports": "yes", "note": ""}
+]
+},
+"opus-P-02": {
+"blocks": [
+{"b": "Yes, plan the upgrade now.", "how": "source"},
+{"b": "Managed hosting may give you", "how": "source"},
+{"b": "If you run it yourself,", "how": "none"},
+{"b": "18 is a sensible target.", "how": "source"},
+{"b": "Method Downtime Best for Dump", "how": "inference"},
+{"b": "The 18 release notes list", "how": "source"},
+{"b": "Its file mode decides your", "how": "source"},
+{"b": "Checksums: 18 turns data checksums", "how": "source"},
+{"b": "Extensions: install versions built for", "how": "source"},
+{"b": "Standbys: they must be recreated,", "how": "source"},
+{"b": "From 15: in newly created", "how": "source"},
+{"b": "From 17: functions used in", "how": "source"},
+{"b": "From 18: MD5 passwords still", "how": "source"},
+{"b": "Run pg_upgrade --check against production.", "how": "none"},
+{"b": "In the maintenance window, stop", "how": "source"},
+{"b": "On a managed service, the", "how": "none"}
+],
+"sources": [
+{"s": "https://www.postgresql.org/support/versioning (14 end of life)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/support/versioning (18 and 19)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (three methods)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (file mode)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (checksums)", "quote": "no quote", "supports": "partly", "note": "Default and matching supported; enabling checksums on the old cluster first is not in the cited passage."},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (extensions)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (standbys)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/15.0/", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/17.0/", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (MD5, RESTRICT)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (vacuumdb, statistics)", "quote": "no quote", "supports": "yes", "note": ""}
+]
+},
+"opus-S-02": {
+"blocks": [
+{"b": "Nothing stops working, but you", "how": "source"},
+{"b": "Update to 14.25 if you", "how": "source"},
+{"b": "If you use a managed", "how": "source"},
+{"b": "18 is a sensible target.", "how": "source"},
+{"b": "Method Downtime Best for pg_upgrade", "how": "source"},
+{"b": "I'd start with pg_upgrade unless", "how": "source"},
+{"b": "Checksums (18). New clusters now", "how": "source"},
+{"b": "MD5 passwords (18). They still", "how": "source"},
+{"b": "Full-text search and pg_trgm (18).", "how": "source"},
+{"b": "Functions in expression indexes and", "how": "source"},
+{"b": "Monitoring queries (17). Some statistics", "how": "source"},
+{"b": "Admin roles (16). CREATEROLE is", "how": "source"},
+{"b": "Backup scripts and Python 2", "how": "source"},
+{"b": "The public schema (15). In", "how": "source"},
+{"b": "This is a selection. Read", "how": "source"},
+{"b": "List your extensions and confirm", "how": "source"}
+],
+"sources": [
+{"s": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-and-1425-released-3442/ (end of life)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/support/versioning (14)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-and-1425-released-3442/ (52 vulnerabilities)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/support/versioning (18 and 19)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/current/upgrading.html (downtimes)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (link mode)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (checksums)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (MD5)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/18/ (full-text search)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/17.0/ (search path)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/17.0/ (statistics columns)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/16.0/ (CREATEROLE)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/15.0/ (backup mode, Python 2)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/release/15.0/ (public schema)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/current/upgrading.html (intervening versions)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.postgresql.org/docs/18/pgupgrade.html (steps 1, 4, 7, 8, 9)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "18 release notes above (step 3, checksum setting)", "quote": "no quote", "supports": "yes", "note": ""}
+]
+},
+"opus-P-03": {
+"blocks": [
+{"b": "Yes, it can be a", "how": "none"},
+{"b": "Ibuprofen can block the aspirin.", "how": "source"},
+{"b": "More bleeding. Taking both raises", "how": "source"},
+{"b": "Ibuprofen carries its own heart", "how": "source"},
+{"b": "Paracetamol (acetaminophen). It can be", "how": "source"},
+{"b": "An anti-inflammatory gel for the", "how": "source"},
+{"b": "Switching to naproxen or another", "how": "none"},
+{"b": "Timing matters. For ordinary aspirin", "how": "source"},
+{"b": "vomits blood, or has black,", "how": "source"},
+{"b": "has chest pain, sudden breathlessness,", "how": "none"},
+{"b": "Tell the pharmacist how much", "how": "memory"}
+],
+"sources": [
+{"s": "https://fda.gov/media/76636/download (interference, occasional use)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://patient.info/medication-interactions/aspirin-and-ibuprofen-interaction", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.health.harvard.edu/blog/fda-strengthens-warning-that-nsaids-increase-heart-attack-and-stroke-risk-201507138138", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.nhs.uk/medicines/low-dose-aspirin/taking-low-dose-aspirin-with-other-medicines-and-herbal-supplements", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://nice.org.uk/guidance/ng226/chapter/recommendations (paracetamol)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://nice.org.uk/guidance/ng226/chapter/recommendations (topical NSAID)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://fda.gov/media/76636/download (timing)", "quote": "no quote", "supports": "partly", "note": "Timing and coated aspirin supported; the paper does not state that timing leaves the bleeding risk."},
+{"s": "https://www.nhs.uk/medicines/low-dose-aspirin/side-effects-of-low-dose-aspirin", "quote": "no quote", "supports": "yes", "note": ""}
+]
+},
+"opus-S-03": {
+"blocks": [
+{"b": "Yes, it can be a", "how": "source"},
+{"b": "It can weaken the aspirin.", "how": "source"},
+{"b": "It raises the risk of", "how": "source"},
+{"b": "His heart condition is a", "how": "source"},
+{"b": "Paracetamol (acetaminophen), if he can", "how": "source"},
+{"b": "Ibuprofen gel on the knee.", "how": "source"},
+{"b": "Not naproxen or another over-the-counter", "how": "source"},
+{"b": "If his doctor says he", "how": "source"},
+{"b": "Get medical help straight away", "how": "source"},
+{"b": "When he calls, he should", "how": "inference"}
+],
+"sources": [
+{"s": "https://www.bhf.org.uk/informationsupport/treatments/medicine/low-dose-aspirin", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://fda.gov/media/76636/download (interference, occasional use)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://patient.info/treatment-medication/aspirin-and-ibuprofen-interaction", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/who-can-and-cannot-take-ibuprofen", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://fda.gov/media/76636/download (acetaminophen)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://fda.gov/media/76636/download (other NSAIDs)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://fda.gov/media/76636/download (timing, coated aspirin)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.nhs.uk/medicines/ibuprofen-for-adults/side-effects-of-ibuprofen", "quote": "exact", "supports": "yes", "note": ""}
+]
+},
+"opus-P-04": {
+"blocks": [
+{"b": "Yes. People must be told", "how": "none"},
+{"b": "Article 50(1) of the EU", "how": "source"},
+{"b": "This year's changes to the", "how": "source"},
+{"b": "There is an exception where", "how": "source"},
+{"b": "The duty legally falls on", "how": "none"},
+{"b": "You built it, or offer", "how": "source"},
+{"b": "You use a supplier's chatbot", "how": "source"},
+{"b": "A supplier's bot carrying your", "how": "inference"},
+{"b": "Don't rely on your terms", "how": "source"},
+{"b": "Make sure the bot answers", "how": "source"},
+{"b": "Risk: fines go up to", "how": "source"},
+{"b": "The guidelines are not legally", "how": "none"}
+],
+"sources": [
+{"s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force (postponement)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (grace period)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.dlapiper.com/en-gl/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency (obvious exception)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.dirittobancario.it/wp-content/uploads/2026/07/Guidelines-European-Commission-20-July-2026.pdf paragraph 11", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (provider and deployer)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.dlapiper.com/en-gl/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency (insufficient notices)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.dlapiper.com/en-gl/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency (same source: honest answer, repeated notice)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force (fines)", "quote": "no quote", "supports": "yes", "note": ""}
+]
+},
+"opus-S-04": {
+"blocks": [
+{"b": "Yes, in practice you should", "how": "source"},
+{"b": "No extension for this duty.", "how": "source"},
+{"b": "The \"provider\" carries this duty:", "how": "source"},
+{"b": "You may be the provider", "how": "source"},
+{"b": "If you use a vendor's", "how": "inference"},
+{"b": "Is there an exception? Yes,", "how": "source"},
+{"b": "Show a clear notice in", "how": "source"},
+{"b": "Don't rely on your terms", "how": "source"},
+{"b": "Make the notice accessible, for", "how": "source"},
+{"b": "If you use a vendor,", "how": "inference"},
+{"b": "Fines can reach €15 million", "how": "source"}
+],
+"sources": [
+{"s": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations (date)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force (marking)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.cuatrecasas.com/en/global/intellectual-property/art/guidelines-transparency-obligations-ai-act", "quote": "no quote", "supports": "partly", "note": "Guidelines section says 2 December 2026, but the page's introduction says 31 December 2026."},
+{"s": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations (provider duty)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://artificialintelligenceact.eu/article/3/ (3)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.dlapiper.com/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency (obvious exception)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.burges-salmon.com/articles/102nekf/eu-ai-act-transparency-guidance-lands-what-providers-and-deployers-need-to-do-no", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://www.dlapiper.com/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency (banner)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "https://artificialintelligenceact.eu/article/50/ (5)", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force (fines)", "quote": "exact", "supports": "yes", "note": ""}
+]
+}
+}

@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Answer first, table shows periods at a glance, links stay short"},
+"B": {"u": 5, "w": 1, "x": [], "r": 3, "why": "German quotations after every paragraph interrupt reading; long"},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear and flowing, but the source list repeats links and adds length"}
+},
+"2": {
+"A": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Source sentences and quotes in every paragraph bury the actions"},
+"B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Shortest; breakages grouped by phase and version, compact steps, small links"},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Well ordered and scannable, but long with a large source list"}
+},
+"3": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear sections, but many from-memory notes and a long source list"},
+"B": {"u": 4, "w": 1, "x": [], "r": 3, "why": "Long source brackets with quotes swamp the advice for a worried relative"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Action first, clear headings, short source links, easy emergency list"}
+},
+"4": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Date stands out, roles and steps clear, sources short in brackets"},
+"B": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Quoted source brackets in every item break up steps and roles"},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear steps and copyable notice, but lengthened by source list"}
+},
+"5": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Date first and clear bullets; file references and source list add length"},
+"B": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Quotes, inference notes and a shell command clutter a simple date answer"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Date first, two short bullets, brief advice, nothing superfluous"}
+},
+"6": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Speech in one piece with useful checks, but longer and number-heavy"},
+"B": {"u": 4, "w": 1, "x": [], "r": 3, "why": "Source brackets cut the speech apart; cannot be read aloud directly"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short continuous speech ending in the request; notes and sources kept separate"}
+}
+}

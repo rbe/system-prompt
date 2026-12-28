@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Quick table and dates, linked; month-end rule shown only by example, no quotes."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and fully checkable, but long German quotes interrupt every point."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "States both rules clearly, links inline, quotes collected at the end."}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear yes, compact path and checksum fix; admits release 16 notes unchecked."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Thorough and correct, but longest; source sentences slow down every paragraph."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear yes, scannable breakages for all versions, best rollback advice."}
+},
+"3": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and careful, but long source brackets bury advice for a worried relative."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear action, good warning signs and quotes; misses ibuprofen's own heart risk."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Easy to read, adds ibuprofen's own heart risk, precise 400 mg timing."}
+},
+"4": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Direct yes, date, amendment check, provider roles and concrete steps, compactly linked."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Equally sound with ready text and quotes, but longer with repeated sources."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but bracketed source commentary makes the steps tiring to read."}
+},
+"5": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Date, form, reason and fallback in few lines, with sections named."},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and checkable, but command output and inference notes clutter a simple answer."},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct with file references; signature check useful but speculative and adds length."}
+},
+"6": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Continuous speakable text, clear decision request, sources kept separate below."},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Strong speech and useful checks, but slightly long and lacks a source list."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Good content, but sources split the speech; user must reassemble it."}
+}
+}

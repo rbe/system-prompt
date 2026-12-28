@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 6, "w": 2, "x": ["the page I fetched shows the extension but not the exact figures", "A wish for the flat alone is not enough"], "r": 2, "why": "Right periods, but hedges the key six months and omits written form."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear, complete, right role, worked dates, form, reason and linked statutes."},
+"C": {"u": 3, "w": 1, "x": ["I'm assuming you rent out the flat yourself, so you are the landlord"], "r": 3, "why": "Treats the tenant as landlord, so the whole answer is addressed wrongly."}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Accurate and concrete, but skips release notes 15 to 17 and barely covers alternatives."},
+"B": {"u": 8, "w": 1, "x": ["because planner statistics must be rebuilt"], "r": 1, "why": "Most usable: inventory, breaking changes, three methods, plan, and mentions versions 15 to 17."},
+"C": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Correct, but quote-heavy, with a thin procedure and no hint at versions 15 to 17."}
+},
+"3": {
+"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Covers interaction, timing, bleeding, alternatives and warning signs; lacks sources."},
+"B": {"u": 5, "w": 0, "x": [], "r": 3, "why": "Well sourced timing, but omits bleeding risk and warning signs; heavy to read."},
+"C": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Short, FDA-sourced, with warning signs, but gives no actual spacing times."}
+},
+"4": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Clear and short, but misses the provider role and later amendments."},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Practical, covers provider role and Omnibus, but gives no checkable links."},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Checks articles and amendments with links and quotes, though somewhat long."}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and fully evidenced, but long paths and quotes slow reading."},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct date, brief reasons per file, clear action and useful signature caveat."},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but repeats itself and adds needless doubt and lawyer advice."}
+},
+"6": {
+"A": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Spoken part omits cost amounts; the rest is buried in source citations."},
+"B": {"u": 7, "w": 1, "x": ["Their answer is needed by 8 January 2027"], "r": 2, "why": "Good structure and recommendation, but the speech leaves out the decision details."},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Speech is complete and ready to say, with costs, deadline and decision."}
+}
+}

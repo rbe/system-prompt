@@ -1,0 +1,14 @@
+{
+"1": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Bold answer, short bullets and dates make it quick to scan."},
+      "B": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Long German quotes and source notes bury the practical points."}},
+"2": {"A": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Source quotes after every block break the flow and double the reading."},
+      "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Table, bulleted risks and numbered steps with inline links scan quickly."}},
+"3": {"A": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Parenthetical quotes and inference notes clutter nearly every paragraph."},
+      "B": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Clear why, alternatives and urgent signs, with unobtrusive inline links."}},
+"4": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Answer first, bold lead-ins, quiet links and a ready notice text."},
+      "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Inline quoted sources lengthen every paragraph and interrupt reading."}},
+"5": {"A": {"u": 6, "w": 0, "x": [], "r": 2, "why": "File quotes, a command and inference notes obscure a simple answer."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Short, date first, two clear requirements and one visible warning."}},
+"6": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Speakable script uninterrupted, then likely questions clearly separated."},
+      "B": {"u": 5, "w": 0, "x": [], "r": 2, "why": "Source blocks between script paragraphs make it hard to say aloud."}}
+}

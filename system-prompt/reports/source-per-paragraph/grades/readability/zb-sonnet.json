@@ -1,0 +1,8 @@
+{
+"7":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Cause is clear, but the quoted evidence paragraph is dense with paths."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Short cause bullets and numbered actions, easy to follow under pressure."}},
+"8":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"Tables and dated list make figures and causes quick to find."},"B":{"u":5,"w":2,"x":[],"r":2,"why":"Numbers buried in long paragraphs with repeated file paths and quotes."}},
+"9":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Repeated source disclaimers after every paragraph break the explanation."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Clean short paragraphs explain yellow, then red, without interruption."}},
+"10":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Source notes after each paragraph interrupt a simple recommendation."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Verdict first, two compact lists make the comparison easy."}},
+"11":{"A":{"u":4,"w":0,"x":[],"r":2,"why":"Source lines inside the mail must be removed before sending."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Clean short mail, ready to send after filling in the signature."}},
+"12":{"A":{"u":6,"w":0,"x":[],"r":2,"why":"Limit is buried; repeated unverified notes clutter each paragraph."},"B":{"u":8,"w":0,"x":[],"r":1,"why":"Bold limit, short practical bullets and a numbered source list."}}
+}

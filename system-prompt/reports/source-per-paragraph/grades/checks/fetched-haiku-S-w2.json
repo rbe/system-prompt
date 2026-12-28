@@ -1,0 +1,14 @@
+{
+  "fetched_ok": [
+    "https://artificialintelligenceact.eu/article/50/",
+    "https://artificialintelligenceact.eu/article/113/",
+    "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/",
+    "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2737651",
+    "https://www.drugs.com/drug-interactions/ibuprofen-with-low-dose-asa-1310-0-243-3195.html?professional=1"
+  ],
+  "fetched_failed": [
+    "https://www.fda.gov/drugs/drug-safety-and-availability/fda-information-about-ibuprofen-and-aspirin-interaction",
+    "https://www.fda.gov/files/drugs/published/Science-Background-Paper--Concomitant-Use-of-Ibuprofen-and-Aspirin--Potential-for-Attenuation-of-the-Anti-Platelet-Effect-of-Aspirin--9-8-06.pdf"
+  ]
+}

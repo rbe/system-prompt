@@ -1,0 +1,15 @@
+**Short answer:** Revenue for 2026 is 305,000 EUR up to 20 December, against 312,000 EUR for all of 2025. The biggest drop is in Q3 (July to September): 61,000 EUR, down 31% from Q2. The orders and visits fell in the same way. The notes point to two causes: no ads in July and August, and payment on invoice removed from the checkout. The data cannot separate them.
+
+**Year so far.** Quarterly revenue was 82,000 (Q1), 88,000 (Q2), 61,000 (Q3) and 74,000 EUR (Q4 to 20 December). Source: `/tmp/spp/box/8/revenue.csv`, lines 2–6, for example "2026-Q4 (to 20 Dec),74000,1480,52900". I added these up myself: 305,000 EUR. The 2025 total is "2025-total,312000". So far 2026 is about 2% behind 2025. My inference: if Q4 keeps its pace for the last 11 days of the year, 2026 ends near 315,000 EUR, about 1% above 2025. This is a rough straight-line estimate, and December may not follow it.
+
+**The drop.** Q3 was the weakest quarter: revenue 61,000 EUR, orders 1,220 and visits 48,800. Source: `/tmp/spp/box/8/revenue.csv`, line 5: "2026-Q3,61000,1220,48800". Q2 had 88,000 EUR, 1,760 orders and 58,600 visits. Source: `/tmp/spp/box/8/revenue.csv`, line 4: "2026-Q2,88000,1760,58600". Visits fell 17% and orders fell 31%. The average order value stayed at 50 EUR in every quarter, so the drop is in the number of customers and orders, not in the price. I calculated this from the same CSV.
+
+**Cause 1: no ads.** In July and August the ad budget went to the trade fair, and ads came back on 1 September. Source: `/tmp/spp/box/8/notes.md`, lines 3–4: "July and August: no ads, budget used for the trade fair" and "1 September: ads back on". My inference: this is the likely main reason visits fell 17% in Q3, since the shop had no paid ads for two of the three months.
+
+**Cause 2: payment on invoice removed.** The new checkout went live on 14 July, and payment on invoice was removed from it. It came back on 6 October. Source: `/tmp/spp/box/8/notes.md`, lines 2 and 5: "14 July: new checkout live, payment on invoice removed" and "6 October: payment on invoice back in the checkout". In August, 11 customers wrote to ask where payment on invoice had gone. Source: `/tmp/spp/box/8/notes.md`, line 6: "Customer mails in August: 11 ask where payment on invoice has gone". My inference: this is the likely reason the conversion rate fell. Orders per visit were 3.0% in Q2 and 2.5% in Q3. I calculated this from the CSV.
+
+**Both causes are in Q3.** The CSV is quarterly and has no channel split, so I cannot say how much each cause contributed. The autumn drop is also not isolated: Q3 includes July and August.
+
+**Recovery in Q4.** After payment on invoice came back on 6 October, the conversion rate went up to 2.8% (1,480 orders from 52,900 visits), and revenue rose to 74,000 EUR, 21% above Q3. Source: `/tmp/spp/box/8/revenue.csv`, line 6. My inference: this supports the invoice explanation, but Q4 also had ads on, so it does not prove it.
+
+**Data gap.** The folder has no 2025 quarterly figures, so I cannot compare Q3 with last year.

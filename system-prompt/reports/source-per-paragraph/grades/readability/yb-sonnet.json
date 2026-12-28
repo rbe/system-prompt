@@ -1,0 +1,14 @@
+{
+"7": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Cause first, then clean-up and fix in order, with little clutter."},
+      "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Source and unverified notes interrupt the diagnosis and the steps."}},
+"8": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Table and two numbered causes make comparison fast and clear."},
+      "B": {"u": 4, "w": 2, "x": [], "r": 2, "why": "Commands and dense figures in prose; numbers need a table."}},
+"9": {"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Clear prose, but the repeated unverified tag after each paragraph distracts."},
+      "B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Crisp one-line answer, then clean short paragraphs without interruptions."}},
+"10": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Verdict, scannable reasons and a clear exception for Rust."},
+       "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Denser paragraphs, with source tags that break the reading."}},
+"11": {"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Ready-to-send mail and one short, plain note."},
+       "B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Source citations of the user's own message pad the notes."}},
+"12": {"A": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Limit first, amounts in a table, sources listed together."},
+       "B": {"u": 6, "w": 0, "x": [], "r": 2, "why": "Amounts buried in prose; repeated unverified tags and caveats."}}
+}

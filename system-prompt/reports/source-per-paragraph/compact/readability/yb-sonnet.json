@@ -1,0 +1,20 @@
+{
+"7":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Cause first, then commands and script in order; easy to follow."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Short, numbered steps are clear; sources neatly set at end."},
+"C":{"u":5,"w":1,"x":[],"r":3,"why":"Long parenthetical sources with commands interrupt the diagnosis and fix."}},
+"8":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Table and two numbered causes show the drop at a glance."},
+"B":{"u":4,"w":1,"x":[],"r":3,"why":"Inline awk commands after each paragraph drown the findings."},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Clear bold answer and bullets; figures in prose are harder to compare."}},
+"9":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Bold lead-ins make the yellow and red explanation easy to find."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Clean, well-ordered prose; slightly less scannable."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Repeated memory tag after every paragraph is distracting."}},
+"10":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Answer, labelled bullets and Rust alternative scan instantly."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Prose with provenance notes is slower to compare."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Clear bullets and alternative, slightly wordier."}},
+"11":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Ready mail; notes clear but carry source citations."},
+"B":{"u":7,"w":1,"x":[],"r":3,"why":"Bulleted notes plus source list outweigh a short mail."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Mail ready to copy, followed by one brief note."}},
+"12":{"A":{"u":6,"w":2,"x":[],"r":3,"why":"Drink amounts buried in prose; repeated memory tags clutter."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Limit first, table of amounts, tidy source list."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Clear lists and labels, though a bit more segmented."}}
+}

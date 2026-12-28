@@ -1,0 +1,8 @@
+{
+"1":{"A":{"u":4,"w":2,"x":[],"r":3,"why":"Quotes, translations and caveats bury the two notice periods."},"B":{"u":8,"w":0,"x":[],"r":2,"why":"Answer first, short labelled paragraphs; some hedging interrupts the landlord part."},"C":{"u":9,"w":0,"x":[],"r":1,"why":"Tenant and landlord sections with bullets make lookup immediate."}},
+"2":{"A":{"u":5,"w":0,"x":[],"r":3,"why":"Inline quotes and table rows clutter every point."},"B":{"u":7,"w":0,"x":[],"r":2,"why":"Clear steps, but dense nested list under one item."},"C":{"u":8,"w":0,"x":[],"r":1,"why":"Headings, checklist and plan scan well despite the length."}},
+"3":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Short with clear actions; long source block and URLs add bulk."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Two numbered risks and options; clear at first reading."},"C":{"u":5,"w":2,"x":[],"r":3,"why":"Quote-laden prose hides the advice near the end."}},
+"4":{"A":{"u":5,"w":2,"x":[],"r":3,"why":"Long prose with quotes and raw URLs after the answer."},"B":{"u":8,"w":0,"x":[],"r":2,"why":"Bulleted requirements and checks are easy to find."},"C":{"u":9,"w":0,"x":[],"r":1,"why":"Short, answer first, little to wade through."}},
+"5":{"A":{"u":5,"w":0,"x":[],"r":3,"why":"File paths, quotes and command output interrupt the reasoning."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Date first, tight reasons list and actions."},"C":{"u":7,"w":0,"x":[],"r":2,"why":"Clear, but bracket citations and repeated quotes add length."}},
+"6":{"A":{"u":5,"w":0,"x":[],"r":3,"why":"Short script followed by heavy source quotations per paragraph."},"B":{"u":9,"w":0,"x":[],"r":1,"why":"Brief script, then facts and decisions clearly listed."},"C":{"u":7,"w":0,"x":[],"r":2,"why":"Script is one long block; notes are clear."}}
+}

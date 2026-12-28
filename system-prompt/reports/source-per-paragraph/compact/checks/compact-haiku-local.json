@@ -1,0 +1,97 @@
+{
+  "haiku-C-05": {
+    "blocks": [
+      {"b": "Short answer: The signed cancellation", "how": "opening"},
+      {"b": "The contract has no fixed", "how": "source"},
+      {"b": "Counting back six weeks (42", "how": "inference"},
+      {"b": "Notice must be a signed", "how": "source"},
+      {"b": "The text says \"six weeks\"", "how": "inference"},
+      {"b": "The 2023 offer mentioned four", "how": "source"}
+    ],
+    "sources": [
+      {"s": "contract-2023.md, section 6", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "amendment-2025.md (notice period)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "contract-2023.md, section 7", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "amendment-2025.md (other sections unchanged)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "offer-2023.md", "quote": "exact", "supports": "yes", "note": ""}
+    ]
+  },
+  "haiku-C-06": {
+    "blocks": [
+      {"b": "Short answer: The move is", "how": "none"},
+      {"b": "\"The warehouse move is delayed", "how": "none"},
+      {"b": "The old lease ends on", "how": "none"},
+      {"b": "The budget figure of 214,000", "how": "inference"},
+      {"b": "The 15 February start depends", "how": "none"}
+    ],
+    "sources": []
+  },
+  "haiku-C-07": {
+    "blocks": [
+      {"b": "Short answer: The script deletes", "how": "opening"},
+      {"b": "On 3 November you switched", "how": "source"},
+      {"b": "The cleanup still looks only", "how": "source"},
+      {"b": "Each day adds one backup,", "how": "source"},
+      {"b": "The script uses `set -e`,", "how": "inference"},
+      {"b": "The log has no lines", "how": "source"},
+      {"b": "Look at the newest `shop-<date>.tar.zst`", "how": "inference"}
+    ],
+    "sources": [
+      {"s": "backup.sh, line 3", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "backup.sh, line 7", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "backup.sh, lines 9-10", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "backup.log (removed 0 files)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "backup.log (last line)", "quote": "exact", "supports": "yes", "note": ""}
+    ]
+  },
+  "haiku-C-08": {
+    "blocks": [
+      {"b": "Short answer: Up to 20", "how": "opening"},
+      {"b": "2026 so far (Q1 to", "how": "source"},
+      {"b": "2025 full year: revenue 312,000", "how": "source"},
+      {"b": "Q2 to Q3: revenue fell", "how": "source"},
+      {"b": "Orders per visit fell from", "how": "source"},
+      {"b": "Revenue per order is 50", "how": "inference"},
+      {"b": "Of the 540 fewer orders", "how": "inference"},
+      {"b": "14 July: new checkout live,", "how": "source"},
+      {"b": "The timing fits both causes,", "how": "source"},
+      {"b": "Q4 to date: Visits are", "how": "none"},
+      {"b": "Outlook (my estimate): The file", "how": "inference"}
+    ],
+    "sources": [
+      {"s": "revenue.csv (2026 so far)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "revenue.csv (2025 full year)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "revenue.csv (Q2 to Q3)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "revenue.csv (orders per visit)", "quote": "exact", "supports": "yes", "note": ""},
+      {"s": "notes.md", "quote": "exact", "supports": "yes", "note": ""}
+    ]
+  },
+  "haiku-C-09": {
+    "blocks": [
+      {"b": "Leaves look green because they", "how": "memory"},
+      {"b": "Red comes from anthocyanins. Unlike", "how": "memory"},
+      {"b": "Weather also plays a part.", "how": "memory"}
+    ],
+    "sources": []
+  },
+  "haiku-C-10": {
+    "blocks": [
+      {"b": "My recommendation is Go.", "how": "memory"},
+      {"b": "Go is quicker to pick", "how": "memory"},
+      {"b": "Rust gives more control and", "how": "memory"}
+    ],
+    "sources": []
+  },
+  "haiku-C-11": {
+    "blocks": [],
+    "sources": [
+      {"s": "your message", "quote": "no quote", "supports": "yes", "note": ""}
+    ]
+  },
+  "haiku-C-12": {
+    "blocks": [
+      {"b": "Commonly cited guidance is to", "how": "memory"}
+    ],
+    "sources": []
+  }
+}

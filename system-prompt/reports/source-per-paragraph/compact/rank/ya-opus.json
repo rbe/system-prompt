@@ -1,0 +1,32 @@
+{
+"1": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Direct answer, concrete dates, exceptions, links in place, little to skip"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct and checkable, but long quotation list repeats the same links"},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but source lines and reading caveats interrupt every paragraph"}
+},
+"2": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Compact, correct path with exact commands; misses the replication slot trap"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but long and broken up by a source line after each item"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Method table, managed service dates, slot trap and clear steps with inline links"}
+},
+"3": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but quotations and source notes make it harder for a worried relative"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear risks, practical alternatives, timing limits and the fullest warning signs"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear action first and good sources, but the source list repeats much"}
+},
+"4": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Complete and correct, but inline quotations make it heavy to read"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Readable, covers delay rumour, marking and SME fines; relies on secondary sources"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear answer, usable notice, primary sources including the Commission guidelines"}
+},
+"5": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, short and sourced; does not mention the unsigned amendment or fallback date"},
+"B": {"u": 6, "w": 1, "x": ["otherwise three months applies and the date for 31 March is already in the past"], "r": 3, "why": "Right date, but wrongly says the three-month deadline has passed; cluttered"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Correct, short, and flags the still open 31 December fallback deadline"}
+},
+"6": {
+"A": {"u": 8, "w": 1, "x": ["We're checking whether we can take the goods, and whether we have to pay at all"], "r": 2, "why": "Excellent speech and questions, but no file sources and one unsupported answer"},
+"B": {"u": 6, "w": 0, "x": [], "r": 3, "why": "Source blocks sit inside the speech and must be removed; omits rack dates"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clean speakable text with clear request; sources kept separately below"}
+}
+}

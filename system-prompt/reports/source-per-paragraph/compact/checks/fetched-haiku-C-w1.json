@@ -1,0 +1,10 @@
+{
+  "fetched_ok": [
+    "https://www.gesetze-im-internet.de/bgb/__573c.html",
+    "https://www.gesetze-im-internet.de/bgb/__573.html",
+    "https://www.postgresql.org/support/versioning/",
+    "https://www.postgresql.org/docs/18/release-18.html",
+    "https://www.postgresql.org/docs/18/pgupgrade.html"
+  ],
+  "fetched_failed": []
+}
