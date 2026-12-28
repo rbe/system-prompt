@@ -55,7 +55,7 @@ The first report guessed that its judges were hard on the first rule only becaus
 
 Do not give this rule to every user: for a reader who only wants the answer, plain Claude is better.
 
-For someone who regularly checks answers, the compact form is the tested text to use. It doubles the share of paragraphs with a source, its sources held up, and it costs about one point of ten in readability. That is a choice of taste, which this test cannot make.
+For someone who regularly checks answers, the compact form is the tested text to use. It doubles the share of paragraphs with a source, its sources held up, and it costs about one point of ten in readability. That is a choice of taste, which this test cannot make. The owner decided to offer it as text to copy in [docs/source-rule.md](../../../../docs/source-rule.md).
 
 Two changes could still help, and neither was tested: leave out the list at the end if the links stand in the text, and name the likely sources when a reply comes from memory.
 

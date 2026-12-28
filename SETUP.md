@@ -116,7 +116,8 @@ The choice then stands in `.claude/settings.local.json` of this project.
 | Claude Code, for yourself | Core prompt | [Copy it to your CLAUDE.md](#claude-code-copy-the-core-to-your-claudemd) |
 | claude.ai, for yourself | Full prompt | [Paste it once](#claudeai-chat-paste-the-prompt-once) |
 | claude.ai, for an organization | Core prompt | [Paste it in the organization instructions](#organization-instructions-paste-the-always-on-core) |
-| Claude Code, for all users on a machine | Either one | [Use the managed CLAUDE.md](#claude-code-for-all-users-on-a-machine) |
+| Claude Code or claude.ai, for yourself | Source rule | [Add it to your CLAUDE.md or your instructions](#add-the-source-rule) |
+| Claude Code, for all users on a machine | Full or core prompt | [Use the managed CLAUDE.md](#claude-code-for-all-users-on-a-machine) |
 | Claude API | Full prompt | [Send it as `system`](#claude-api) |
 
 A copy does not update itself. For a new version, replace the text again.
@@ -142,6 +143,13 @@ make install-core-prompt
 ```
 
 If the file already exists, the command changes nothing and stops with an error. Then add the text of the core to your file by hand. Use either the core or the full prompt, because the full prompt already contains the rules of the core.
+
+## Add the source rule
+
+The [source rule](docs/source-rule.md) asks Claude to show where each fact comes from. The [overview](docs/README.md) says what it costs. Add its text to one of these places:
+
+- **Claude Code:** the file `~/.claude/CLAUDE.md`, or the `CLAUDE.md` of one project. Keep what already stands there.
+- **claude.ai:** Settings > Your Claude > Instructions.
 
 ## claude.ai chat: paste the prompt once
 

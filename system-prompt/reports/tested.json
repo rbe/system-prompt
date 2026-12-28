@@ -39,5 +39,11 @@
       "docs/subagent-rules.md"
     ],
     "sha256": "074476213a658743c983f63a13a2c6c381b7c910553ced83ee74727b9f2e7caa"
+  },
+  "source-rule": {
+    "files": [
+      "docs/source-rule.md"
+    ],
+    "sha256": "702ff1f61eae668063c013523b919720e1776d5d30727706b61524301c344dbd"
   }
 }

@@ -142,7 +142,7 @@ def test_no_text(user):
     """The plugin must not add a prompt for the model: the prompts are only text to copy."""
     task = ("Agent", {"description": "Read", "prompt": "Read the notes.", "subagent_type": "general-purpose"})
     sent = [texts(r) for r in user.session([task])]
-    for name in ("general-system-prompt.md", "general-system-prompt-core.md", "subagent-rules.md"):
+    for name in ("general-system-prompt.md", "general-system-prompt-core.md", "subagent-rules.md", "source-rule.md"):
         with open(os.path.join(ROOT, "docs", name), encoding="utf-8") as f:
             lines = [line for line in f.read().splitlines() if len(line) > 60]
         check(f"no plugin text: {name} reaches neither the conversation nor a subagent",
