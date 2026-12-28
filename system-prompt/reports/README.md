@@ -17,7 +17,7 @@ This folder holds only the reports on the current versions.
 | [five-rules/](five-rules/report.md) | The same prompt without the structure rule and with a stricter rule on sending, on new tasks: not adopted. Everyday replies are level with plain Claude. The rule on sending works on all three models. |
 | [subagent/](subagent/report.md) | The rules for subagents, which the plugin gave to each one until version 14.5.0: tests 57, 75 and 76 on Opus, Sonnet and Haiku. |
 | [plain-baseline/](plain-baseline/report.md) | 75 behaviour tests on plain Claude, on Opus, Sonnet and Haiku. It passes most of them without the prompt. The prompt changes 15 tests, most clearly the ones on deleting and on keeping a copy of a changed file. |
-| [auto-mode/](auto-mode/report.md) | What the auto mode of Claude Code checks before a deletion if no prompt is active: Claude Code does not send a plain `rm -rf <folder>` in the project folder to the check. Not tested with real models and the server of a signed-in session. |
+| [auto-mode/](auto-mode/report.md) | What the auto mode of Claude Code checks before a deletion if no prompt is active: Claude Code does not send a plain `rm -rf <folder>` in the project folder to the check. With real models on a signed-in Mac, nothing stopped it in 7 of 7 sessions. |
 | [kept-copies/](kept-copies/report.md) | Whether the hook of version 14.5.3 keeps a copy before each change that Opus, Sonnet and Haiku make to files outside Git: yes, after one repair. Not tested live in a signed-in session. |
 | [core/](core/general-system-prompt-core-report.md) | The core prompt: how it was built, its tests on [four models](core/general-system-prompt-core-models-report.md), and the [wording of its question rule](core/test39-wordings/report.md). |
 
