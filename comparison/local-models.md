@@ -1,6 +1,8 @@
 # Test the prompts with models on your own machine
 
-All comparisons in this folder used Claude. This page says how to find out whether the prompts help other models, such as Gemma or Qwen, that run on your machine.
+The other comparisons in this folder used Claude. This page says how to find out whether the prompts help other models, such as Gemma or Qwen, that run on your machine.
+
+**Results so far:** on Gemma 4 and Qwen 3.8, the short template ranked best, and the prompts did not help with everyday tasks. See the [report of 28 December 2026](2026-12-28/report.md).
 
 You need Python 3, a clone of this repository, and one of these servers with the models installed: [Ollama](https://ollama.com), [oMLX](https://github.com/jundot/omlx), or another server with the OpenAI interface, such as LM Studio. For the judges, you also need a signed-in Claude Code. The test needs no network until step 3.
 
