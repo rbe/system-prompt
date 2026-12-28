@@ -47,7 +47,7 @@ Only after a new report:
 
 1. Update the row in "Test results" in `MAINTAINING.md` and the table in `system-prompt/reports/README.md`.
 2. Add a line to "Results so far" in `system-prompt/tests/general-system-prompt-test-set.md`.
-3. If the new version replaces the old one, remove the old report folder, and link its last state in `system-prompt/reports/README.md`.
+3. If the new version replaces the old one, or the tested wording is not adopted, apply the rule at the top of `system-prompt/reports/README.md`. If the report goes, remove its folder and link its last state under "Removed reports" there.
 
 ## Step 5: check and commit
 

@@ -2,7 +2,7 @@
 
 Written on 24 December 2026, before the first run.
 
-The [last test](../basis-placeholder/report.md) failed because Sonnet and Haiku left the refund time out of a returns FAQ. The new text keeps the narrower Basis line of that test and changes the placeholder rule again. The user approved this on 24 December 2026:
+The [last test](https://github.com/rbe/system-prompt/blob/241f47992090e2561215c2c4e54ba74d658fcdeb/system-prompt/reports/basis-placeholder/report.md) failed because Sonnet and Haiku left the refund time out of a returns FAQ. The new text keeps the narrower Basis line of that test and changes the placeholder rule again. The user approved this on 24 December 2026:
 
 - If the text works without a missing fact, it has no placeholder, and one sentence after the text names the gap.
 - If the text cannot be used without the fact, it keeps a placeholder.

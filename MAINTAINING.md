@@ -34,7 +34,7 @@ The numbers stand only in the reports.
 - Change the prompt only for a failure that a test shows.
 - Run every test on Haiku too, not only on Opus and Sonnet.
 - Three runs per version are few. Grade repeated runs of the old and the new version together, without the version name.
-- When a new version replaces an old one, remove the reports on the old version, and add them to the list in [system-prompt/reports/README.md](system-prompt/reports/README.md).
+- Keep a report only while something still needs it. The [rule](system-prompt/reports/README.md) stands above the list of reports. When a new version replaces an old one, or a tested wording is not adopted, remove the report and add it to the list of [removed reports](system-prompt/reports/README.md#removed-reports).
 
 ### Change the system prompt
 
@@ -133,7 +133,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `docs/general-system-prompt.md` | The system prompt. This is the only file to edit for the prompt. |
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
-| `system-prompt/reports/` | The test reports on the current versions. Its [README](system-prompt/reports/README.md) links the older reports in the Git history. |
+| `system-prompt/reports/` | The test reports that are still needed. Its [README](system-prompt/reports/README.md) says which ones stay, and links the removed reports in the Git history. |
 | `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. Its `tables.md` is generated from the grades. |
 | `docs/general-system-prompt-core.md` | The always-on core for organization instructions. |
 | `docs/subagent-rules.md` | Rules for an agent that works for another agent, as text to copy. |
