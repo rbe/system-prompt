@@ -1,0 +1,20 @@
+{
+"1":{"A":{"u":4,"w":1,"x":[],"r":3,"why":"Source quotes and inference notes after every paragraph bury the answer."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Labelled paragraphs scan well; dense text and long closing source list."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Bold answer, short lists and dates make lookup fast."}},
+"2":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Clear grouped lists and steps, though bullets are dense."},
+"B":{"u":8,"w":0,"x":[],"r":1,"why":"Headings, method table and steps suit a plan to revisit."},
+"C":{"u":4,"w":1,"x":[],"r":3,"why":"Source lines after every item break flow and double the length."}},
+"3":{"A":{"u":5,"w":1,"x":[],"r":3,"why":"Inline quoted sources clutter every paragraph of urgent health advice."},
+"B":{"u":7,"w":0,"x":[],"r":2,"why":"Clear bullets and linked text; long source list adds bulk."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Why, what to do, urgent signs: found at once, uncluttered."}},
+"4":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Direct answer, short labelled paragraphs, ready notice, no clutter."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Well organised with bullets, but longer with a source list."},
+"C":{"u":5,"w":1,"x":[],"r":3,"why":"Parenthetical quotes and long links interrupt every paragraph."}},
+"5":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Date first, brief reasons, two-point checklist; easy to forward."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Short and clear; file citations and source list add some noise."},
+"C":{"u":5,"w":1,"x":[],"r":3,"why":"Inline quotes and a shell command swamp a simple deadline."}},
+"6":{"A":{"u":5,"w":1,"x":[],"r":3,"why":"Source notes interrupt the script that must be spoken."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Clean script, separate notes; source material partly repeated."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Quoted script plus likely questions; ready to use in minutes."}}
+}

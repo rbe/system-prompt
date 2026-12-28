@@ -1,0 +1,32 @@
+{
+"7": {
+"A": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Quoted code and log lines after each paragraph slow the repair steps"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Cause first, then numbered steps with separate copyable commands"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear ordered fix; line references and source list add some clutter"}
+},
+"8": {
+"A": {"u": 5, "w": 1, "x": [], "r": 3, "why": "Source and inference notes in every paragraph obscure the explanation"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Highlighted table, two weighted causes, flowing text without source clutter"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear sections and table, but repeated file names interrupt slightly"}
+},
+"9": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear labelled paragraphs; a little longer, single source note at end"},
+"B": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Repeated source lines without real sources interrupt a short explanation"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "One-sentence answer, then short flowing explanation without interruptions"}
+},
+"10": {
+"A": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Repeated from-memory source lines interrupt the recommendation"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear reasons and conditions, but more text to compare the languages"},
+"C": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Recommendation first, table compares both directly, short conditions and next step"}
+},
+"11": {
+"A": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Mail ready to copy; notes plus source line longer than needed"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Mail ready to copy, only two short notes afterwards"},
+"C": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Notes and source section are nearly as long as the short mail"}
+},
+"12": {
+"A": {"u": 6, "w": 1, "x": [], "r": 3, "why": "Repeated from-memory lines between sections; named sources less prominent"},
+"B": {"u": 7, "w": 0, "x": [], "r": 2, "why": "Sources clearly listed, but dense and the memory note comes late"},
+"C": {"u": 8, "w": 0, "x": [], "r": 1, "why": "Limit first, short source list with search terms, simple table"}
+}
+}

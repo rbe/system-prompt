@@ -1,0 +1,20 @@
+{
+"1":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Direct, clear table, dated examples, linked sources, honest about unchecked points."},
+"B":{"u":8,"w":0,"x":[],"r":3,"why":"Very checkable with objection deadline, but long German quotes add reading."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Correct and linked, but the source list repeats much."}},
+"2":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear yes, short path, linked sources, least to read."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Thorough, but quotes and source notes make it heavy."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Complete with inline links, yet long and repeats sources."}},
+"3":{"A":{"u":8,"w":0,"x":[],"r":2,"why":"Sound and sourced, but long source quotes; NSAID heart risk barely covered."},
+"B":{"u":7,"w":0,"x":[],"r":3,"why":"Misses the NSAID heart risk; leans on older osteoarthritis guidance."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Covers all risks including heart, compact links, clear actions."}},
+"4":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Clear answer, roles and actions, checks amendments, readable links."},
+"B":{"u":8,"w":0,"x":[],"r":2,"why":"Good and linked, but slightly more to read, draft guideline copy."},
+"C":{"u":7,"w":0,"x":[],"r":3,"why":"Inline source notes clutter; sample wording uses the word assistant."}},
+"5":{"A":{"u":9,"w":0,"x":[],"r":2,"why":"Correct, short and usable with sources named."},
+"B":{"u":7,"w":1,"x":["I checked the date with `date -d '2027-03-31 -42 days'`: \"Wednesday 2027-02-17\""],"r":3,"why":"Correct date, but quotes output that command would not print."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Correct, and flags amendment signature with an urgent 31 December fallback."}},
+"6":{"A":{"u":8,"w":1,"x":["Kern also wants to charge us 9,500 euros for storage."],"r":2,"why":"Good speech, but states the conditional storage cost as a demand."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Accurate, ready to say, decision clear, useful checks."},
+"C":{"u":6,"w":1,"x":["Kern also wants to bill us 9,500 euros for storage."],"r":3,"why":"Source blocks break the speech; storage condition missing."}}
+}

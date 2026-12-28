@@ -138,7 +138,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `docs/subagent-rules.md` | Rules for an agent that works for another agent, as text to copy. |
 | `system-prompt/reports/auto-mode/` | What auto mode checks before a deletion: report and script. |
 | `system-prompt/reports/kept-copies/` | Test of the copies with real edits of three models: report, calls and scripts. |
-| `system-prompt/reports/source-per-paragraph/` | Test of a source for every paragraph: report, tasks, replies, checks of each source and scripts. |
+| `system-prompt/reports/source-per-paragraph/` | Test of a source for every paragraph, and of a compact form in `compact/`: reports, tasks, replies, checks of each source and scripts. |
 | `system-prompt/reports/core/` | How the core was built, and the grades of its test runs, also on four models. |
 | `system-prompt/diagrams/` | Diagrams of the prompt's parts and of the core's parts, as SVG and PNG, and the Python scripts that draw them. `reviewed.json` records which text of each section the diagrams were compared with. |
 | `Makefile` | Installs the core in the user's CLAUDE.md or the full prompt as an output style, installs, updates or removes a plugin, and tests the plugins. |

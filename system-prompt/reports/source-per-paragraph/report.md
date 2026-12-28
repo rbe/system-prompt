@@ -66,7 +66,7 @@ Two judges per reply rated usefulness and wrong statements. Two others rated onl
 
 The result is the same for both judges, all three models and all 12 tasks. Because it is so uniform, the letter order and the match between letters and replies were checked again. Both are right.
 
-**Read this number with care.** The judges answer for a person who only wants the answer. They were not told that the user asked for sources, so to them a quote is extra text to read. For a reader who wants to check the answer, the loss is smaller. The readability score does not depend on that wish as much, and it also falls by almost 3 points.
+**Read this number with care.** The judges answer for a person who only wants the answer. They were not told that the user asked for sources, so to them a quote is extra text to read. The [second test](compact/report.md) told its judges about this wish, and they still put plain Claude first in 68 of 72 cases. So the missing note does not explain the result.
 
 ## Recommendation
 
@@ -78,7 +78,7 @@ Do not adopt this wording. Keep the aim, because the models follow it honestly, 
 - name each source if a paragraph rests on two;
 - keep sources out of a text that the user will send or publish.
 
-This compact form is a proposal and was not tested.
+The owner chose to test this compact form. The [second report](compact/report.md) has the results.
 
 ## Limits
 
@@ -95,4 +95,4 @@ This compact form is a proposal and was not tested.
 - [replies/](replies/): named `<model>-<condition>-<task>`. P is plain, S has the rule.
 - [grades/checks/](grades/checks/): the check of each paragraph and source, and the agents' lists of opened pages.
 - [grades/rank/](grades/rank/), [grades/readability/](grades/readability/): the judgements. In `key.json`, each letter is matched to its condition. In the readability files, `w` is 0 for a form that fits, 1 for too much and 2 for too little structure.
-- [scripts/](scripts/): `make_tasks.py`, `build.py` and `grade.py` build the files, `count.py` counts the sources. The other numbers come from `comparison/tally.py` and `small-prompt/scripts/pairs.py`.
+- [scripts/](scripts/): `make_tasks.py`, `build.py` and `grade.py` build the files, `count.py` counts the sources. `replies/` also holds the replies of the compact form, C. The other numbers come from `comparison/tally.py` and `small-prompt/scripts/pairs.py`.

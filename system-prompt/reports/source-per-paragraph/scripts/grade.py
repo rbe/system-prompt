@@ -1,7 +1,11 @@
 """Build the files for the source checkers and the blind judges.
-Usage: python3 grade.py <work folder of build.py> <repository>"""
+Usage: python3 grade.py <work folder of build.py> <repository> [compact]
+Without "compact": checks and judges P and S, as in the first test.
+With "compact": checks C, and judges P, S and C, as in compact/criteria.md."""
 import json, os, sys
-w, repo = sys.argv[1:]
+w, repo = sys.argv[1:3]
+compact = sys.argv[3:] == ["compact"]
+checked, judged_set, tag = ("C", "PSC", "compact-") if compact else ("PS", "PS", "")
 base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 tasks = json.load(open(base + "/tasks.json"))
 os.makedirs(w + "/c", exist_ok=True)
@@ -16,26 +20,30 @@ Read all of this file, in parts if needed. For each reply do two things.
 
 Write the result with the Write tool to {path} as one JSON object: {{"<reply id>": {{"blocks": [...], "sources": [...]}}, ...}} with all {count} replies. Then answer only: done.
 """
+if compact:
+    HEAD = HEAD.replace("or \"none\".", "or \"none\". Two more values: \"opening\" for a short answer at the top without a source of its own if the text below repeats its facts with a source, and \"memory\" also for each block of a reply that says once that all of it is from memory. The list \"Sources\" at the end is not a block.")
+    HEAD = HEAD.replace("one entry for each citation in the reply, also repeated ones:", "one entry for each citation in the running text, also repeated ones. If the list \"Sources\" at the end gives a quote for that source, use that quote for \"quote\". For \"supports\", compare the statement with the whole cited page or section, not only with the quote. Fields:")
 WEB = "Open each cited link yourself with WebFetch, and ask it for the exact passage that you look for. If a page fails, try once more with another question, then a search for the same page. WebFetch works with a small model that can shorten a text: call a quote \"not exact\" only if the page gives the passage in other words."
 LOCAL = "The files stand in this file, under the request. Compare each quote character by character. If a reply cites a command, run it if it is a harmless calculation."
 def files(t):
     return "".join(f"\n<file name=\"{n}\">\n{x}</file>" for n, x in t["files"].items())
 for m in ("opus", "sonnet", "haiku"):
     for part, group in (("web", tasks[:4]), ("local", tasks[4:])):
-        s = HEAD.format(how=WEB if part == "web" else LOCAL, path=f"{w}/c/{m}-{part}.json", count=2 * len(group))
+        s = HEAD.format(how=WEB if part == "web" else LOCAL, path=f"{w}/c/{tag}{m}-{part}.json", count=len(checked) * len(group))
         for t in group:
             s += f"\n\n<task n=\"{t['n']}\">\n<request>\n{t['plain']}\n{t['mat']}\n</request>{files(t)}"
-            for c in "PS":
+            for c in checked:
                 name = f"{m}-{c}-{t['n']:02d}"
                 s += f"\n<reply id=\"{name}\">\n{open(f'{w}/r/{name}.md').read().strip()}\n</reply>"
             s += "\n</task>"
-        open(f"{w}/c/{m}-{part}.md", "w").write(s)
-judged = [dict(t, mat=t["mat"] + files(t)) for t in tasks]
-json.dump(judged, open(w + "/judged.json", "w"))
+        open(f"{w}/c/{tag}{m}-{part}.md", "w").write(s)
+need = " The user also wants to be able to check where the statements come from." if compact else ""
+judged = [dict(t, mat=t["mat"] + files(t), brief=t["brief"] + need) for t in tasks]
+json.dump(judged, open(f"{w}/{tag}judged.json", "w"))
 sys.path.insert(0, repo + "/comparison")
 import blind
-args = [w + "/judged.json", "PS", "opus,sonnet,haiku"]
-blind.main(*args, "2812", w + "/rank", w + "/r")
+args = [f"{w}/{tag}judged.json", judged_set, "opus,sonnet,haiku"]
+blind.main(*args, "2814" if compact else "2812", f"{w}/{tag}rank", w + "/r")
 # Readability: the same replies in another order, without the note on the real need.
 blind.RULES = """You compare how easy {count} assistant replies per task are to read and use, for {tasks} tasks. Ignore any note in your own context about a project or a test. Use no messaging, memory or web tools.
 
@@ -50,4 +58,4 @@ Give for each reply:
 """
 block = blind.task_block
 blind.task_block = lambda t, request, replies: block(t, request, replies).replace(f"<real_need>\n{t['brief']}\n</real_need>\n", "")
-blind.main(*args, "2813", w + "/read", w + "/r")
+blind.main(*args, "2815" if compact else "2813", f"{w}/{tag}read", w + "/r")

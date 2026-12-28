@@ -1,0 +1,20 @@
+{
+"1":{"A":{"u":7,"w":1,"x":["A wish for the flat alone is not enough."],"r":2,"why":"Correct periods, but figures hedged from memory and written form missing."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Complete, correct, with form, reason, examples and links."},
+"C":{"u":3,"w":0,"x":[],"r":3,"why":"Wrongly assumes user is the landlord; hedged and hard to use."}},
+"2":{"A":{"u":7,"w":1,"x":["from memory they are the usual alternatives for a lower-downtime move"],"r":2,"why":"Accurate and sourced, but omits the release notes of 15 to 17."},
+"B":{"u":8,"w":1,"x":["because planner statistics must be rebuilt"],"r":1,"why":"Clear yes, three routes, plan, and flags 15 to 17 notes."},
+"C":{"u":6,"w":1,"x":["Reindex indexes that depend on collations."],"r":3,"why":"Quote-heavy, omits 15 to 17 notes, harder to act on."}},
+"3":{"A":{"u":7,"w":0,"x":[],"r":2,"why":"Good advice with timing and warnings, but no sources."},
+"B":{"u":4,"w":0,"x":[],"r":3,"why":"Omits bleeding risk and warning signs; passes on diclofenac preference unwarned."},
+"C":{"u":7,"w":0,"x":[],"r":1,"why":"Short, sourced, covers bleeding and warning signs; timing figures missing."}},
+"4":{"A":{"u":6,"w":0,"x":[],"r":3,"why":"Secondary source only; no check of later amendments or provider role."},
+"B":{"u":6,"w":0,"x":[],"r":2,"why":"Good actions and amendment check, but no sources to verify."},
+"C":{"u":8,"w":0,"x":[],"r":1,"why":"Correct, quoted and linked, checks amendments; somewhat long."}},
+"5":{"A":{"u":7,"w":1,"x":["so a notice is the only way out"],"r":3,"why":"Right answer, but cluttered with paths, command and excess quoting."},
+"B":{"u":9,"w":0,"x":[],"r":1,"why":"Right date, form and sources, shortest to read."},
+"C":{"u":8,"w":0,"x":[],"r":2,"why":"Right and sourced, with some unneeded interpretive caveats."}},
+"6":{"A":{"u":6,"w":1,"x":["a one-month extension covers the two-week gap between 31 January and 15 February, if the move does not get earlier"],"r":3,"why":"Script omits the actual decision; long source detail to strip."},
+"B":{"u":6,"w":1,"x":["two costs I need a decision on"],"r":2,"why":"Spoken script leaves out the lease offer, its cost and storage."},
+"C":{"u":9,"w":0,"x":[],"r":1,"why":"Ready-to-speak script with all facts and the decision deadline."}}
+}

@@ -1,0 +1,502 @@
+{
+ "opus-C-01": {
+  "blocks": [
+   {
+    "b": "You have to give three",
+    "how": "opening"
+   },
+   {
+    "b": "Your notice. Your landlord must",
+    "how": "source"
+   },
+   {
+    "b": "Your landlord's notice. The same",
+    "how": "source"
+   },
+   {
+    "b": "A reason: the landlord needs",
+    "how": "source"
+   },
+   {
+    "b": "An exception: if the landlord",
+    "how": "source"
+   },
+   {
+    "b": "Your right to object: you",
+    "how": "source"
+   },
+   {
+    "b": "Put it in writing. Notice",
+    "how": "source"
+   },
+   {
+    "b": "A longer notice period for",
+    "how": "source"
+   },
+   {
+    "b": "A fixed term or a",
+    "how": "memory"
+   },
+   {
+    "b": "These periods are for ordinary",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (1)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (1) sentence 2",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573.html",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573a",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__574.html",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/568",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://dejure.org/gesetze/BGB/573c (4)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "opus-C-02": {
+  "blocks": [
+   {
+    "b": "Yes, plan the upgrade now.",
+    "how": "none"
+   },
+   {
+    "b": "Nothing stops working, but any",
+    "how": "source"
+   },
+   {
+    "b": "If a cloud provider runs",
+    "how": "source"
+   },
+   {
+    "b": "18 is a sensible target.",
+    "how": "source"
+   },
+   {
+    "b": "Table: Method, Downtime, Best for",
+    "how": "source"
+   },
+   {
+    "b": "I'd use pg_upgrade unless you",
+    "how": "source"
+   },
+   {
+    "b": "You can skip 15, 16",
+    "how": "source"
+   },
+   {
+    "b": "Checksums (18): new clusters now",
+    "how": "source"
+   },
+   {
+    "b": "MD5 passwords (18): they still",
+    "how": "source"
+   },
+   {
+    "b": "Full-text search and pg_trgm (18):",
+    "how": "source"
+   },
+   {
+    "b": "Functions in expression indexes and",
+    "how": "source"
+   },
+   {
+    "b": "Monitoring queries (17): some columns",
+    "how": "source"
+   },
+   {
+    "b": "CREATEROLE (16): roles with this",
+    "how": "source"
+   },
+   {
+    "b": "Backup scripts (15): pg_start_backup() and",
+    "how": "source"
+   },
+   {
+    "b": "public schema (15): in newly",
+    "how": "source"
+   },
+   {
+    "b": "List your extensions and confirm",
+    "how": "source"
+   },
+   {
+    "b": "Run pg_upgrade --check against production.",
+    "how": "source"
+   },
+   {
+    "b": "Refresh the statistics with the",
+    "how": "source"
+   },
+   {
+    "b": "Decide on your way back",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html row PostgreSQL 14",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/support/versioning",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/static/upgrading.html (pg_upgrade, minutes)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/static/upgrading.html (replication, seconds)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/logical-replication-restrictions.html",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/static/upgrading.html (release notes of intervening versions)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/18/ (checksums)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/18/ (MD5)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/18/ (full-text search, pg_trgm)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/17.0/ (search_path)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/17.0/ (pg_stat_statements, pg_stat_bgwriter)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/16.0/ (CREATEROLE)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/15.0/ (exclusive backup mode)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/15.0/ (public schema)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (extension library files)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (--check)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (vacuumdb)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/release/18/ (extended statistics)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (reverting to old cluster)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "opus-C-03": {
+  "blocks": [
+   {
+    "b": "Yes, it can be a",
+    "how": "memory"
+   },
+   {
+    "b": "Bleeding: together they raise the",
+    "how": "source"
+   },
+   {
+    "b": "Heart protection: ibuprofen can make",
+    "how": "source"
+   },
+   {
+    "b": "If he has only taken",
+    "how": "inference"
+   },
+   {
+    "b": "Paracetamol: the NHS says it",
+    "how": "source"
+   },
+   {
+    "b": "An anti-inflammatory gel: if the",
+    "how": "source"
+   },
+   {
+    "b": "Not naproxen as a simple",
+    "how": "source"
+   },
+   {
+    "b": "He should ask that doctor",
+    "how": "source"
+   },
+   {
+    "b": "Emergency number now: vomiting blood,",
+    "how": "source"
+   },
+   {
+    "b": "Doctor the same day: new",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://patient.info/medication-interactions/aspirin-and-ibuprofen-interaction",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://fda.gov/media/76636/download (less effective, occasional use)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/low-dose-aspirin/taking-low-dose-aspirin-with-other-medicines-and-herbal-supplements",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://gpnotebook.com/pages/musculoskeletal-medicine/topical-nsaid-in-osteoarthritis",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://bhf.org.uk/aspirin",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://fda.gov/media/76636/download (timing)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/low-dose-aspirin/side-effects-of-low-dose-aspirin (stomach bleeding)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.nhs.uk/medicines/low-dose-aspirin/side-effects-of-low-dose-aspirin (\"same NHS list\")",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "opus-C-04": {
+  "blocks": [
+   {
+    "b": "Yes, in practice you should",
+    "how": "opening"
+   },
+   {
+    "b": "Duty: under Article 50(1) of",
+    "how": "source"
+   },
+   {
+    "b": "Start date: Article 50 applies",
+    "how": "source"
+   },
+   {
+    "b": "\"It's obvious\" is a weak",
+    "how": "source"
+   },
+   {
+    "b": "Fines: up to €15 million",
+    "how": "source"
+   },
+   {
+    "b": "The legal duty is on",
+    "how": "source"
+   },
+   {
+    "b": "You built the bot, or",
+    "how": "inference"
+   },
+   {
+    "b": "You use a supplier's finished",
+    "how": "inference"
+   },
+   {
+    "b": "I would show the notice",
+    "how": "inference"
+   },
+   {
+    "b": "Show the notice in the",
+    "how": "source"
+   },
+   {
+    "b": "Say \"AI\" plainly. The word",
+    "how": "source"
+   },
+   {
+    "b": "Make it clear, distinguishable and",
+    "how": "source"
+   },
+   {
+    "b": "The second sentence is my",
+    "how": "inference"
+   },
+   {
+    "b": "This is general information, not",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50 (1)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (application date)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.dlapiper.com/en-gl/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (fines)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gov.pl/attachment/be668d31-eb6f-406a-b992-1e11416b31c1 paragraph 28",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3 (3)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (first interaction)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gov.pl/attachment/be668d31-eb6f-406a-b992-1e11416b31c1 paragraph 38",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act (clear, distinguishable, accessible)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ }
+}

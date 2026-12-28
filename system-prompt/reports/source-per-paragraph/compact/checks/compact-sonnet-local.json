@@ -1,0 +1,83 @@
+{
+"sonnet-C-05": {"blocks": [
+{"b": "The signed cancellation letter has", "how": "opening"},
+{"b": "The notice period is now", "how": "source"},
+{"b": "It has to be a", "how": "source"},
+{"b": "Don't go by the \"four", "how": "source"}],
+"sources": [
+{"s": "amendment-2025.md", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "contract-2023.md, section 6", "quote": "no quote", "supports": "yes", "note": ""},
+{"s": "contract-2023.md, section 7", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "amendment-2025.md (other sections unchanged)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "offer-2023.md", "quote": "exact", "supports": "yes", "note": "List quote is exact; the inline quote \"four weeks' notice, at any time\" reorders the source's words."}]},
+"sonnet-C-06": {"blocks": [
+{"b": "The warehouse move is delayed.", "how": "source"},
+{"b": "Our old lease ends on", "how": "source"},
+{"b": "On money: 214,000 of the", "how": "source"},
+{"b": "The 16,000 left, the 300", "how": "inference"},
+{"b": "If asked: one extra month", "how": "none"}],
+"sources": [
+{"s": "2026-12-18-status.md", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "2026-12-01-status.md", "quote": "exact", "supports": "yes", "note": "Budget 230,000 is there; the 214,000 spent stands only in 2026-12-18-status.md, which the reply does not say."},
+{"s": "mail-landlord.md", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "mail-kern.md", "quote": "exact", "supports": "yes", "note": ""}]},
+"sonnet-C-07": {"blocks": [
+{"b": "The script only deletes `*.tar.gz`", "how": "opening"},
+{"b": "The script names each new", "how": "source"},
+{"b": "There is a second problem.", "how": "source"},
+{"b": "I would keep the deletion", "how": "inference"},
+{"b": "One more risk: in `pg_dump", "how": "source"}],
+"sources": [
+{"s": "backup.sh (file names, find lines, comment)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "backup.log (removed counts)", "quote": "exact", "supports": "yes", "note": "True for all listed days; the log shows no entries for 4-15 November and 20 November-25 December."},
+{"s": "backup.log (disk full)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "backup.sh (set -e)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "own sh test: set -e; true | false", "quote": "no quote", "supports": "yes", "note": "Run again: stops before \"reached\", as the reply says."},
+{"s": "same sh test: set -e; false | true", "quote": "no quote", "supports": "yes", "note": "Run again: prints \"reached\", as the reply says."}]},
+"sonnet-C-08": {"blocks": [
+{"b": "The shop is close to", "how": "none"},
+{"b": "The year. Orders are 6,100", "how": "source"},
+{"b": "The drop. Revenue fell from", "how": "source"},
+{"b": "Visitors: there were no ads", "how": "source"},
+{"b": "Buying: payment on invoice was", "how": "source"},
+{"b": "Since October things have partly", "how": "source"},
+{"b": "Limits. There are no quarterly", "how": "none"}],
+"sources": [
+{"s": "revenue.csv, all rows", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "revenue.csv, 2026-Q2 and Q3", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "revenue.csv, same rows (visits, order rate)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "notes.md (ads)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "notes.md (payment on invoice, mails)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "notes.md (new checkout)", "quote": "exact", "supports": "yes", "note": ""},
+{"s": "revenue.csv, 2026-Q4", "quote": "exact", "supports": "yes", "note": ""}]},
+"sonnet-C-09": {"blocks": [
+{"b": "Both colors come from the", "how": "memory"},
+{"b": "Yellow: Leaves contain yellow and", "how": "memory"},
+{"b": "Red: The red pigments (anthocyanins)", "how": "memory"},
+{"b": "Why spend energy on a", "how": "memory"},
+{"b": "Why some years are redder:", "how": "memory"}],
+"sources": []},
+"sonnet-C-10": {"blocks": [
+{"b": "Go, for most backend work.", "how": "memory"},
+{"b": "Quick to learn: The language", "how": "memory"},
+{"b": "Made for services: The standard", "how": "memory"},
+{"b": "Easy to ship: It compiles", "how": "memory"},
+{"b": "Jobs: I believe there are", "how": "memory"},
+{"b": "Choose Rust instead if you", "how": "memory"},
+{"b": "If your main goal is", "how": "inference"}],
+"sources": []},
+"sonnet-C-11": {"blocks": [
+{"b": "I left out the note", "how": "source"}],
+"sources": [
+{"s": "user's message (internal note about Tim)", "quote": "no quote", "supports": "yes", "note": ""}]},
+"sonnet-C-12": {"blocks": [
+{"b": "Keep it to no more", "how": "memory"},
+{"b": "Mug of filter coffee: 140", "how": "memory"},
+{"b": "Café coffee varies a lot,", "how": "memory"},
+{"b": "How firm is the limit?", "how": "memory"}],
+"sources": [
+{"s": "NHS, foods to avoid in pregnancy", "quote": "no quote", "supports": "partly", "note": "Limit, instant, tea and cola match; the current page gives no 140 mg for filter coffee, only that it can be higher."},
+{"s": "ACOG, committee opinion on moderate caffeine consumption during pregnancy", "quote": "no quote", "supports": "yes", "note": "Checked in the PubMed abstract of No. 462, not the full text."},
+{"s": "EFSA, 2015 opinion on the safety of caffeine", "quote": "no quote", "supports": "yes", "note": "Checked on EFSA's own summary page; the opinion itself could not be opened."},
+{"s": "WHO, 2016 antenatal care recommendations", "quote": "no quote", "supports": "yes", "note": "Checked on WHO's eLENA page, which cites this guideline."}]}
+}

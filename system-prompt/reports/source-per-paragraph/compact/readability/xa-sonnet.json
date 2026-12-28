@@ -1,0 +1,20 @@
+{
+"1":{"A":{"u":9,"w":0,"x":[],"r":1,"why":"Answer first, table and dated bullets make lookup fast."},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Clear labelled sections, but linked text and long source list add bulk."},
+"B":{"u":5,"w":1,"x":[],"r":3,"why":"German quotes after every point break the reading flow."}},
+"2":{"B":{"u":9,"w":0,"x":[],"r":1,"why":"Compact, well grouped, table and steps easy to scan and pass on."},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Scannable, but many inline links and a long source list add length."},
+"A":{"u":5,"w":1,"x":[],"r":3,"why":"Source quotes after every item bury the advice."}},
+"3":{"C":{"u":9,"w":0,"x":[],"r":1,"why":"Action first, short bullets, short source links, clear emergency list."},
+"A":{"u":7,"w":0,"x":[],"r":2,"why":"Good headings, but linked phrases and repeated source list add weight."},
+"B":{"u":5,"w":2,"x":[],"r":3,"why":"Long parenthetical quotes turn it into dense blocks hard to scan."}},
+"4":{"A":{"u":8,"w":0,"x":[],"r":1,"why":"Clear sections, short source names, direct action list."},
+"C":{"u":7,"w":0,"x":[],"r":2,"why":"Well structured with ready text, but links and source list lengthen it."},
+"B":{"u":5,"w":0,"x":[],"r":3,"why":"Inline quotes and provenance notes swamp each point."}},
+"5":{"C":{"u":9,"w":0,"x":[],"r":1,"why":"Date in bold first, two bullets, nothing superfluous."},
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Clear and scannable, but repeated sources and extra check lengthen it."},
+"B":{"u":7,"w":2,"x":[],"r":3,"why":"Unbroken paragraphs with source quotes and a command are slower."}},
+"6":{"C":{"u":9,"w":0,"x":[],"r":1,"why":"One clean speakable script, short notes, sources kept apart."},
+"A":{"u":8,"w":0,"x":[],"r":2,"why":"Clean script, but longer and followed by denser preparation notes."},
+"B":{"u":5,"w":1,"x":[],"r":3,"why":"Sources between script pieces interrupt what must be spoken."}}
+}

@@ -1,0 +1,168 @@
+{
+ "haiku-C-01": {
+  "blocks": [
+   {
+    "b": "Short answer: As the tenant,",
+    "how": "none"
+   },
+   {
+    "b": "Your notice. Notice must be",
+    "how": "source"
+   },
+   {
+    "b": "Your landlord's notice. The base",
+    "how": "source"
+   },
+   {
+    "b": "The landlord also needs a",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html (§ 573c)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html (Abs. 4)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573c.html (Abs. 1)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.gesetze-im-internet.de/bgb/__573.html (Abs. 1)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Legitimate interest is supported; \"a wish for the flat alone is not enough\" is not stated there."
+   }
+  ]
+ },
+ "haiku-C-02": {
+  "blocks": [
+   {
+    "b": "Short answer: Yes, plan the",
+    "how": "none"
+   },
+   {
+    "b": "Why now. The project supports",
+    "how": "source"
+   },
+   {
+    "b": "Run the checks first. pg_upgrade",
+    "how": "source"
+   },
+   {
+    "b": "Plan the downtime. Stop both",
+    "how": "source"
+   },
+   {
+    "b": "Check changes that can break",
+    "how": "source"
+   },
+   {
+    "b": "Rebuild the statistics after the",
+    "how": "source"
+   },
+   {
+    "b": "My suggestions. Rehearse the upgrade",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.postgresql.org/support/versioning/",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (--check)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (stop both servers)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/release-18.html (Migration to Version 18)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Source recommends full-text/pg_trgm reindex only for clusters with a non-libc default collation provider; reply says for all users."
+   },
+   {
+    "s": "https://www.postgresql.org/docs/18/pgupgrade.html (statistics)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-C-03": {
+  "blocks": [
+   {
+    "b": "It can be, in one",
+    "how": "source"
+   },
+   {
+    "b": "Ask the doctor whether another",
+    "how": "memory"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/information-about-taking-ibuprofen-and-aspirin-together",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ },
+ "haiku-C-04": {
+  "blocks": [
+   {
+    "b": "Yes. Under the EU AI",
+    "how": "source"
+   },
+   {
+    "b": "There is one exception: it",
+    "how": "source"
+   },
+   {
+    "b": "The guide says the Commission's",
+    "how": "source"
+   }
+  ],
+  "sources": [
+   {
+    "s": "https://artificialintelligenceact.eu/transparency-rules-article-50/ (Article 50(1), date)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Rule and date supported; page puts the duty on the provider, reply says it applies to the user."
+   },
+   {
+    "s": "https://artificialintelligenceact.eu/transparency-rules-article-50/ (\"The guide\", obvious exception)",
+    "quote": "exact",
+    "supports": "partly",
+    "note": "Obvious exception and warning supported; page names a second exception for law enforcement systems, reply says only one."
+   },
+   {
+    "s": "https://artificialintelligenceact.eu/transparency-rules-article-50/ (\"The guide\", draft guidelines)",
+    "quote": "exact",
+    "supports": "yes",
+    "note": ""
+   }
+  ]
+ }
+}

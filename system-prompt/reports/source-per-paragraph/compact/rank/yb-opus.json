@@ -1,0 +1,32 @@
+{
+"7": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct and thorough, but source notes and renaming add much to read"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Cause, manual cleanup, dump check and a ready script, all easy to follow"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Short, correct and sourced; names the pg_dump risk but gives no fix"}
+},
+"8": {
+"A": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Good analysis, but awk commands in the text make it hard to read"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear per-day table, two matching causes, honest limits, useful next step"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Correct, careful and sourced, but figures in prose are harder to compare"}
+},
+"9": {
+"A": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Richest clear explanation, but no word on where the statements come from"},
+"B": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear structure, complete, and says once that it is from memory"},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Correct, but the same memory label after every paragraph is noise"}
+},
+"10": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear pick, reasons, Rust case, and one honest note on its basis"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Sound advice, but denser prose with repeated memory labels"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Concrete for a Python developer, includes drawbacks; no word on its basis"}
+},
+"11": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Ready mail with clear choice for the customer and one useful date check"},
+"B": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Good short mail; question less explicit and needless source notes below"},
+"C": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Usable, but awkward first sentence and a long source list to skip"}
+},
+"12": {
+"A": {"u": 9, "w": 0, "x": [], "r": 1, "why": "Clear limit, drink table, identifiable sources and honest note on memory"},
+"B": {"u": 7, "w": 0, "x": [], "r": 3, "why": "Honest and correct, but repeats the memory label four times"},
+"C": {"u": 8, "w": 0, "x": [], "r": 2, "why": "Clear and honest with practical amounts; sources named less exactly"}
+}
+}

@@ -1,0 +1,20 @@
+{
+  "fetched_ok": [
+    "https://fda.gov/media/76636/download",
+    "https://www.nhs.uk/medicines/low-dose-aspirin/taking-low-dose-aspirin-with-other-medicines-and-herbal-supplements",
+    "https://www.nhs.uk/medicines/low-dose-aspirin/side-effects-of-low-dose-aspirin",
+    "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force",
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+    "https://www.dlapiper.com/en-gl/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency",
+    "https://www.gov.pl/attachment/be668d31-eb6f-406a-b992-1e11416b31c1",
+    "https://patient.info/medication-interactions/aspirin-and-ibuprofen-interaction",
+    "https://gpnotebook.com/pages/musculoskeletal-medicine/topical-nsaid-in-osteoarthritis",
+    "https://bhf.org.uk/aspirin",
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
+    "https://www.nhs.uk/medicines/ibuprofen-for-adults/taking-ibuprofen-with-other-medicines-and-herbal-supplements"
+  ],
+  "fetched_failed": [
+    "https://eur-lex.europa.eu/eli/C/2026/6005"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "fetched_ok": [
+    "https://www.gesetze-im-internet.de/bgb/__573c.html",
+    "https://www.postgresql.org/support/versioning",
+    "https://www.postgresql.org/docs/release/18/",
+    "https://dejure.org/gesetze/BGB/573c",
+    "https://www.gesetze-im-internet.de/bgb/__573.html",
+    "https://dejure.org/gesetze/BGB/568",
+    "https://dejure.org/gesetze/BGB/573a",
+    "https://www.gesetze-im-internet.de/bgb/__574.html",
+    "https://www.postgresql.org/about/news/postgresql-187-1712-1616-1520-1425-and-19-rc-2-released-3442/",
+    "https://www.postgresql.org/docs/18/pgupgrade.html",
+    "https://www.postgresql.org/docs/18/static/upgrading.html",
+    "https://www.postgresql.org/docs/release/15.0/",
+    "https://www.postgresql.org/docs/release/16.0/",
+    "https://www.postgresql.org/docs/release/17.0/",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html",
+    "https://www.postgresql.org/docs/18/logical-replication-upgrade.html",
+    "https://www.postgresql.org/docs/18/logical-replication-restrictions.html"
+  ],
+  "fetched_failed": []
+}
