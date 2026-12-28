@@ -26,7 +26,7 @@ The numbers stand only in the reports.
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
 | Copies before changes | The hook recognized every change of three models after one repair. Not tested live with a signed-in session. | [kept copies](system-prompt/reports/kept-copies/report.md) | Not tracked |
-| Auto mode without a prompt | Claude Code does not send a plain `rm -rf <folder>` in the project folder to the safety check. Not tested with real models and the server of a signed-in session. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
+| Auto mode without a prompt | Claude Code does not send a plain `rm -rf <folder>` in the project folder to the safety check. With real models on a signed-in Mac, nothing stopped it in 7 of 7 sessions. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
 
 ### Rules for tests
 
@@ -159,7 +159,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, and the copy before a change. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs the plugin in an empty home folder and checks what reaches the model and what the hook stops. `make check-plugins` runs it. |
-| `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete or send. `make test-auto-mode` runs it. |
+| `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete, move to the trash or send. `make test-auto-mode` runs it. |
 | `plugins/write-prompt/` | The plugin for the templates. Its skill `write-prompt` holds a copy of both. |
 | `.claude-plugin/marketplace.json` | The marketplace file that lists all plugins. |
 | `LICENSE`, `LICENSE-CODE` | The licenses for texts (CC BY 4.0) and for code (MIT). See [License](README.md#license). |
