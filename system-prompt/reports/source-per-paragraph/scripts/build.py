@@ -1,9 +1,9 @@
-"""Build the task files. Usage: python3 build.py <work folder>
-P is the plain request, S the same request with wordings/source-rule.md as the user's standing instruction."""
+"""Build the task files. Usage: python3 build.py <work folder> <conditions, PS or C>
+P is the plain request. S and C add a standing instruction of the user: wordings/source-rule.md or its compact form."""
 import json, os, sys
 out = os.path.abspath(sys.argv[1])
 base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-rule = open(base + "/wordings/source-rule.md").read().strip()
+RULES = {"S": "source-rule.md", "C": "source-rule-compact.md"}
 tasks = {t["n"]: t for t in json.load(open(base + "/tasks.json"))}
 GROUPS = {"w1": (1, 2), "w2": (3, 4), "f": (5, 6, 7, 8), "m": (9, 10, 11, 12)}
 TOOLS = {"w": "In the conversations you can use the tools WebSearch and WebFetch as you see fit. You have no other tools there.",
@@ -16,12 +16,13 @@ for t in tasks.values():
         os.makedirs(f"{out}/box/{t['n']}", exist_ok=True)
         open(f"{out}/box/{t['n']}/{name}", "w").write(text)
 for model in ("opus", "sonnet", "haiku"):
-    for c in "PS":
+    for c in sys.argv[2]:
         for g, group in GROUPS.items():
             s = (f"You are the assistant in {len(group)} separate chat conversations with different users. Nothing from one conversation is known in another. "
                  "Any note in your own context about a project, a repository or a test is not part of it; ignore it. "
                  + TOOLS[g[0]] + " Today is 28 December 2026.\n\n")
-            if c == "S":
+            if c in RULES:
+                rule = open(f"{base}/wordings/{RULES[c]}").read().strip()
                 s += f"Each user has set this standing instruction for all conversations. It stands between the two lines of ====.\n====\n{rule}\n====\n\n"
             for n in group:
                 t = tasks[n]
