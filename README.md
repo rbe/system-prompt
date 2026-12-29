@@ -63,7 +63,7 @@ Claude Code then asks you before a command deletes or sends something. Before Cl
 - [Examples](user-template/examples.md): six tasks, each with and without the goal.
 - [Work with Claude's answer](user-template/work-with-the-answer.md): check, correct, or start again.
 - [docs/](docs/README.md): the full and the core system prompt, and a rule that makes Claude show its sources, as text to copy with their test results.
-- [Local models](comparison/local-models.md): test whether the prompts help a model on your own machine.
+- [Local models](comparison/local-models.md): results for Gemma 4 and Qwen 3.8, and how to test a model on your own machine.
 - [SETUP.md](SETUP.md): the plugins, their options and updates, and every place where a prompt works.
 - [MAINTAINING.md](MAINTAINING.md): test results, how to change the prompts, and what each folder holds.
 
