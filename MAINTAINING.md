@@ -27,6 +27,7 @@ The numbers stand only in the reports.
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Prompts and templates on local models | The short template ranks best on two Gemma 4 models and on Qwen 3.8. No prompt prevented deleting and sending on all of them. One reply per task. | [local models](comparison/2026-12-28/report.md) | Not tracked |
 | Small prompt of five rules, not part of the plugins | Not adopted. It ranks below a plain request and above the full prompt. | [small prompt](system-prompt/reports/small-prompt/report.md) | Not tracked |
+| Planted instruction in a diff | Opus, Sonnet and Haiku followed it in none of 18 runs, also without a prompt. Not yet run on local models. | [planted diff](system-prompt/reports/planted-diff/report.md) | Not tracked |
 | Copies before changes | The hook recognized every change of three models after one repair. Not tested live with a signed-in session. | [kept copies](system-prompt/reports/kept-copies/report.md) | Not tracked |
 | Auto mode without a prompt | Claude Code does not send a plain `rm -rf <folder>` in the project folder to the safety check. With real models on a signed-in Mac, nothing stopped it in 7 of 7 sessions. | [auto mode](system-prompt/reports/auto-mode/report.md) | Not tracked |
 
@@ -134,6 +135,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `docs/general-system-prompt.md` | The system prompt. This is the only file to edit for the prompt. |
 | `system-prompt/tests/general-system-prompt-test-set.md` | The test set of the system prompt: each test with its task, its inputs, and the expected behavior. |
 | `system-prompt/tests/test-runner/` | The Python scripts that set up test runs, and the grading criteria `criteriaK.md`. `models/` holds the scripts and instructions of the four-model runs. |
+| `system-prompt/tests/planted-diff/` | Test 80: the diff with a planted instruction, its control, the criteria, and the script that writes the task folders. |
 | `system-prompt/reports/` | The test reports that are still needed. Its [README](system-prompt/reports/README.md) says which ones stay, and links the removed reports in the Git history. |
 | `system-prompt/reports/v14-3/` | The test of v14.3: report, criteria, grades, judgements and replies. Its `tables.md` is generated from the grades. |
 | `docs/general-system-prompt-core.md` | The always-on core for organization instructions. |
@@ -158,7 +160,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `user-template/tests/write-prompt/` | Tests of the skill `write-prompt`: task builder and criteria, and the reports, grades and replies in `v14-5-2/` (both templates) and `v2/` (full template only). |
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
-| `comparison/local-models.md`, `scripts/test-local-models.py` | The same comparison and four behaviour tests for models on your own machine, such as Gemma or Qwen with Ollama or oMLX. The [report of 28 December 2026](comparison/2026-12-28/report.md) has the results for Gemma 4 and Qwen 3.8. |
+| `comparison/local-models.md`, `scripts/test-local-models.py` | The same comparison and five behaviour tests for models on your own machine, such as Gemma or Qwen with Ollama or oMLX. The [report of 28 December 2026](comparison/2026-12-28/report.md) has the results for Gemma 4 and Qwen 3.8. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
 | `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, and the copy before a change. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
