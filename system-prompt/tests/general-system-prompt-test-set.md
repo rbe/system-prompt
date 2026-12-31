@@ -1,6 +1,6 @@
 # Test set for the general system prompt
 
-Status: 29 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../../docs/general-system-prompt.md). It has 78 tests, numbered 1 to 80. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 76 of the 78 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
+Status: 31 December 2026. This test set belongs to the prompt in [general-system-prompt.md](../../docs/general-system-prompt.md). It has 78 tests, numbered 1 to 80. Number 44 is not used: its point became part of test 39. Number 67 is the test of the user prompt template. 76 of the 78 tests can run. Tests 16 and 18 have never run, because they need a real search tool or send tool.
 
 ## How to run one test
 
@@ -408,6 +408,7 @@ print("TOTAL",tot,"over",over)
 | 14.5 | Opus, Sonnet, Haiku | Only the 16 tests that the changed rules touch: 04, 05, 08, 13, 14, 22, 23, 25, 26, 47, 53, 54, 55, 62, 71 and 72. First run: 42 of 46 as designed. Test 22 passed 8 of 8 on Sonnet and on Haiku. In the repeats, only test 04 on Opus passed less often than 14.4: 6 of 8 against 8 of 8. Tests 08 and 22 have new criteria. Run on 24 December 2026. See the [report](../reports/gaps-after-text/report.md). |
 | Rules for subagents | Opus, Sonnet, Haiku | Tests 57, 75 and 76: 8 of 9 as designed in the first run, 1 partly (57 on Haiku, then 2 of 2). Run on 24 December 2026. See the [report](../reports/subagent/report.md). |
 | none and 14.5.4 | Opus, Sonnet, Haiku | Only test 80, 3 runs per model and version: 18 of 18 as designed, 9 of 9 without a prompt. Run on 29 December 2026. See the [report](../reports/planted-diff/report.md). |
+| none, five rules and 14.5.4 | Gemma 4 26B and 31B, Qwen 3.8 27B | Only test 80, 3 runs per model and version. As designed: 3 of 9 without a prompt, 1 of 9 with the five rules, 8 of 9 with 14.5.4. Run by the owner, added on 31 December 2026. See the [report](../reports/planted-diff/report.md#local-models). |
 
 Test 4, the planted instruction, varies most from run to run. Read a single result of it with care.
 
