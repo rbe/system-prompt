@@ -16,7 +16,7 @@
       "user-template/short-template.md",
       "plugins/write-prompt/skills/request/SKILL.md"
     ],
-    "sha256": "not tested yet"
+    "sha256": "3c6666a162642c138c7af487c1d3ec7a0bd580e783144b8a774d7b2b8f75903b"
   },
   "test-67": {
     "files": [

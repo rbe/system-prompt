@@ -22,7 +22,7 @@ The numbers stand only in the reports.
 | Core | Tested on four models. Its question rule was changed and tested later. | [core](system-prompt/reports/core/general-system-prompt-core-models-report.md), [question rule](system-prompt/reports/core/test39-wordings/report.md) | <!-- gen:changed-core -->No<!-- /gen --> |
 | Rules for subagents | Tested on Opus, Sonnet and Haiku, one run per test. | [subagent](system-prompt/reports/subagent/report.md) | <!-- gen:changed-subagent-rules -->No<!-- /gen --> |
 | Source rule | Offered as text to copy by decision of the owner, although it missed the rule for adoption. Tested on Opus, Sonnet and Haiku, one run per task. | [compact form](system-prompt/reports/source-per-paragraph/compact/report.md) | <!-- gen:changed-source-rule -->No<!-- /gen --> |
-| Skill `request` | New in 14.5.5, where it replaced the skill `write-prompt`. Not tested with a model yet. | [Criteria](user-template/tests/request/criteria.md) | <!-- gen:changed-request -->**Yes**<!-- /gen --> |
+| Skill `request` | New in 14.5.5, where it replaced the skill `write-prompt`. It meets the rule for adoption on Opus, Sonnet and Haiku, with one run per test. | [14.5.5](user-template/tests/request/v14-5-5/report.md) | <!-- gen:changed-request -->No<!-- /gen --> |
 | Test 67, large tasks | Tested on four models with the system prompt v14. | [test 67](user-template/tests/test67/models/report.md) | <!-- gen:changed-test-67 -->**Yes**<!-- /gen --> |
 | Prompts and templates against plain Claude | The short template ranks best on three models, and the full prompt ranks below a plain request, on Sonnet only slightly. | [14.4.1](comparison/2026-12-24/report.md), [first comparison](comparison/2026-12-22/report.md) | <!-- gen:changed-comparison -->**Yes**<!-- /gen --> |
 | Prompts and templates on local models | The short template ranks best on two Gemma 4 models and on Qwen 3.8. No prompt prevented deleting and sending on all of them. One reply per task. | [local models](comparison/2026-12-28/report.md) | Not tracked |
@@ -114,7 +114,7 @@ The folder `plugins/styles/` kept its name when the plugin became `clear-and-car
 
 [user-template/tests/test67/](user-template/tests/test67/) holds test 67. It tests point 6 of the template, "split large tasks": one request with 8 writing tasks. It holds the task, the criteria, 3 replies, and the grades. The test ran with the system prompt v14, and all 3 runs did the later tasks with the same care as the earlier ones.
 
-[user-template/tests/request/](user-template/tests/request/) holds 8 tests of the skill `request`: the task builder and the criteria.
+[user-template/tests/request/](user-template/tests/request/) holds 8 tests of the skill `request`: the task builder and the criteria. The folder `v14-5-5/` holds the [report](user-template/tests/request/v14-5-5/report.md), the grades and the replies.
 
 [user-template/tests/write-prompt/](user-template/tests/write-prompt/) holds the 10 tests of the skill `write-prompt`, which the plugin had until 14.5.4. Its task builder reads the skill files, so it runs only on [the state before](https://github.com/rbe/system-prompt/tree/937e67f). The folder `v14-5-2/` holds the [report](user-template/tests/write-prompt/v14-5-2/report.md), the grades and the replies for the skill with both templates. The folder `v2/` holds the [report](user-template/tests/write-prompt/v2/report.md), the grades and the replies for template version 2 on four models.
 
@@ -159,7 +159,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `.claude/skills/update-prompt-template/` | The skill that asks the question again and updates the template. |
 | `.claude/skills/release-prompt/` | The skill that updates everything that depends on a prompt after a change. |
 | `user-template/tests/test67/` | Test 67 for point 6 of the template, with runs on four models in `models/`. |
-| `user-template/tests/request/` | Tests of the skill `request`: task builder and criteria. |
+| `user-template/tests/request/` | Tests of the skill `request`: task builder and criteria, and the report, grades and replies in `v14-5-5/`. |
 | `user-template/tests/write-prompt/` | Tests of the former skill `write-prompt`: task builder and criteria, and the reports, grades and replies in `v14-5-2/` (both templates) and `v2/` (full template only). |
 | `comparison/2026-12-24/` | The comparison of plain Claude, core, full prompt and both templates with version 14.4.1 on Opus, Sonnet and Haiku: report, criteria, grades and replies. |
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
