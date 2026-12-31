@@ -37,7 +37,7 @@ A test run starts many agents. If the person did not already ask for it, propose
 3. Run and grade as `system-prompt/tests/test-runner/models/README.md` describes. Name the runs `<model>-<version>-r<run>/t<test>`, or keep a key file for blind names.
 4. Write `tables.json` for the folder. `scripts/report_tables.py` describes the format, and `system-prompt/reports/v14-3/tables.json` is an example. `scripts/update.py` then writes `tables.md`.
 5. Write `report.md`: the result against the rule for adoption, what changed, and what the test does not show. Take every number from `tables.md`.
-6. Run `scripts/update.py --tested full-prompt`, or `core` or `write-prompt`. The names stand in `system-prompt/reports/tested.json`. Name a part only if the new report covers its current text.
+6. Run `scripts/update.py --tested full-prompt`, or `core` or `request`. The names stand in `system-prompt/reports/tested.json`. Name a part only if the new report covers its current text.
 
 If the person does not want a test now, skip this step. The table "Test results" in `MAINTAINING.md` then says that the text changed since the test. Say so in the pull request.
 

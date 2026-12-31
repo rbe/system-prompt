@@ -1,6 +1,6 @@
 # Work well with Claude: start here
 
-This repository gives you two things. A **short template** helps you write a good request. A **plugin for Claude Code** asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold.
+This repository gives you two things. A **short template** helps you write a good request, and the command `/request` fills it in with you. A **plugin for Claude Code** asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold.
 
 Start with the template. In a [comparison on 10 everyday tasks](comparison/2026-12-24/report.md), it gave the best replies.
 
@@ -37,7 +37,26 @@ Ask at most 5 questions, each with your recommended answer.
 
 In a [test on three models](system-prompt/reports/parts-as-skills/report.md), the second sentence gave better questions than the first one alone.
 
-**For a large task, or a prompt that you use again and again,** use the [full template](user-template/prompt-template.md) with 9 fields. The plugin `write-prompt` fills in either template with you or checks your draft. It uses the short one unless your task needs the full one. [SETUP.md](SETUP.md#use-the-template-with-the-skill) says how to install it.
+**For a large task, or a prompt that you use again and again,** copy the [full template](user-template/prompt-template.md) with 9 fields.
+
+### Or let Claude check your request
+
+With the plugin `write-prompt`, you need no form. Type `/request` before a normal request:
+
+```
+/request Write the invitation email for our workshop on 15 January.
+```
+
+Claude checks whether the goal, the material and the check are there. It asks only for what is missing, with a proposal that you can accept with "yes". Then it does the task. If nothing is missing, it starts at once.
+
+Install it in your shell, then start a new session:
+
+```sh
+claude plugin marketplace add rbe/system-prompt
+claude plugin install write-prompt@rbe-system-prompt
+```
+
+[SETUP.md](SETUP.md#let-claude-check-your-request) says how to use it in claude.ai and how to get only the finished prompt.
 
 ## 2. Try it
 

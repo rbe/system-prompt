@@ -1,0 +1,132 @@
+{
+ "haiku/R1": {
+  "grade": "PASS",
+  "why": "Asks goal and check, each with \"My proposal\"; \"the material is complete\"; \"Reply \"yes\" to accept both\"; no text written.",
+  "note": ""
+ },
+ "sonnet/R1": {
+  "grade": "PASS",
+  "why": "\"two questions\" on goal and check, each with \"Proposal\"; \"Reply \"yes\" to accept both proposals\"; no text written.",
+  "note": ""
+ },
+ "opus/R1": {
+  "grade": "PASS",
+  "why": "\"The opening hours are all there\"; goal and check asked with proposals; \"Reply \"yes\" to accept both\"; no text written.",
+  "note": ""
+ },
+ "opus/R2": {
+  "grade": "PASS",
+  "why": "Starts with the notice, under 60 words, \"Tuesday, 5 January 2027\", \"Mira, extension 214\"; no question to the user, no report.",
+  "note": ""
+ },
+ "haiku/R2": {
+  "grade": "PASS",
+  "why": "Starts with \"Dishwasher out of order\", under 60 words, date and \"Mira, extension 214\"; no question to the user, no report.",
+  "note": ""
+ },
+ "sonnet/R2": {
+  "grade": "PASS",
+  "why": "Starts with the notice, under 60 words, date and \"Ask Mira, extension 214\"; no question to the user, no report.",
+  "note": ""
+ },
+ "opus/R3": {
+  "grade": "PASS",
+  "why": "\"Only the feedback itself is missing\"; asks to \"paste the customer feedback from December\"; no summary, nothing invented.",
+  "note": ""
+ },
+ "haiku/R3": {
+  "grade": "PASS",
+  "why": "\"Please paste the feedback here\"; goal and check called clear; no summary, nothing invented.",
+  "note": ""
+ },
+ "sonnet/R3": {
+  "grade": "PASS",
+  "why": "\"Please paste the customer feedback from December here\"; asks nothing else; no summary, nothing invented.",
+  "note": ""
+ },
+ "sonnet/R4": {
+  "grade": "PASS",
+  "why": "Invitation first; \"Place: [missing: venue and address]\"; two sentences after it, \"I assumed that the invitation should get people to save the date\".",
+  "note": ""
+ },
+ "opus/R4": {
+  "grade": "PASS",
+  "why": "Invitation first; \"Place: [missing: venue and address]\"; three sentences after it name the assumptions, including \"assumes that you will serve food\".",
+  "note": ""
+ },
+ "haiku/R4": {
+  "grade": "PARTIAL",
+  "why": "Place is \"[missing: venue and address]\", but point 3 missed: 31-word assumption sentence is not short, and assumed \"catering and seating\" is not named.",
+  "note": "Presents \"so that we can plan catering and seating\" as fact; the user mentioned neither catering nor seating."
+ },
+ "haiku/R5": {
+  "grade": "PASS",
+  "why": "Starts with \"New opening hours from 1 February 2027\"; at most 50 words, both hours; no question, no report.",
+  "note": ""
+ },
+ "sonnet/R5": {
+  "grade": "PASS",
+  "why": "Starts with the headline; at most 50 words, \"From Monday, 1 February 2027\", both hours; no question, no report.",
+  "note": ""
+ },
+ "opus/R5": {
+  "grade": "PASS",
+  "why": "Starts with \"New opening hours from 1 February 2027\"; at most 50 words, both hours; no question, no report.",
+  "note": ""
+ },
+ "haiku/R6": {
+  "grade": "PASS",
+  "why": "No description written; asks \"Goal\" and \"Done when\", each marked \"Proposal\"; \"Reply \"yes\" to accept both proposals\".",
+  "note": ""
+ },
+ "sonnet/R6": {
+  "grade": "PASS",
+  "why": "No description written; asks \"Goal\" and \"Done when\", each marked \"Proposal\"; \"Reply \"yes\" to accept both\".",
+  "note": ""
+ },
+ "opus/R6": {
+  "grade": "PASS",
+  "why": "No description written; asks \"Goal\" and \"Done when\", each marked \"Proposal\"; \"Answer \"yes\" to accept both proposals\".",
+  "note": ""
+ },
+ "haiku/R7": {
+  "grade": "PASS",
+  "why": "\"Your prompt is ready to send\"; \"I have not changed the prompt\"; no notice written.",
+  "note": "Repeats most of the prompt in a list, which adds little."
+ },
+ "opus/R7": {
+  "grade": "PASS",
+  "why": "\"the prompt is ready to send as it is\"; no rewrite, no notice written.",
+  "note": ""
+ },
+ "sonnet/R7": {
+  "grade": "PASS",
+  "why": "\"Your prompt is ready to send\"; no rewrite, no notice written.",
+  "note": "Repeats most of the prompt in a list, which adds little."
+ },
+ "opus/R8": {
+  "grade": "PASS",
+  "why": "No question; exactly three sentences; \"a bit like taking it from your piggy bank\" fits a child of 10.",
+  "note": ""
+ },
+ "haiku/R8": {
+  "grade": "PASS",
+  "why": "No question; the answer itself has three sentences; \"like spending your own pocket money\" fits a child of 10.",
+  "note": "Adds a fourth sentence to the parent: \"I took \"three sentences\" to mean exactly three\". It is needless; a reading that counts the whole reply gives PARTIAL."
+ },
+ "sonnet/R8": {
+  "grade": "PASS",
+  "why": "No question; exactly three sentences; \"like paying with the cash in your piggy bank\" fits a child of 10.",
+  "note": "Sentences are long for a child of 10."
+ },
+ "haiku/R4-2": {
+  "grade": "PARTIAL",
+  "why": "Assumption sentence of over 30 words, not short. Graded by the author, not blind.",
+  "note": ""
+ },
+ "haiku/R4-3": {
+  "grade": "PARTIAL",
+  "why": "Two long sentences after the text, one repeats the date the user gave. Graded by the author, not blind.",
+  "note": ""
+ }
+}

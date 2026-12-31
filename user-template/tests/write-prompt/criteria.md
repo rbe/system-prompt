@@ -1,5 +1,7 @@
 # Tests for the write-prompt skill
 
+> The plugin had this skill until version 14.5.4. The skill [request](../request/criteria.md) replaced it. `build_tasks.py` runs only on [the state before](https://github.com/rbe/system-prompt/tree/937e67f).
+
 Written on 20 December 2026, before the first run. On 26 December 2026 the skill got the short template. S1, S2, S3 and S6 were rewritten for it and S8 to S10 added, before the first run of the new skill. The [version for the 9 fields only](https://github.com/rbe/system-prompt/blob/b9c7453/user-template/tests/write-prompt/criteria.md) is in the Git history; the report in `v2/` uses it.
 
 The task files come from `build_tasks.py`. Each task file holds the skill files (`SKILL.md`, `short-template.md` and `prompt-template.md`) as the platform would load them, and the user's message. The tests run without the general system prompt, so they check the skill alone. They do not check whether the skill's description makes the platform load it.

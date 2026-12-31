@@ -1,10 +1,10 @@
 # Short template
 
-Version 14.5.4.
+Version 14.5.5.
 
 In a [comparison on 10 everyday tasks](https://github.com/rbe/system-prompt/blob/main/comparison/2026-12-22/report.md) with Opus and Sonnet, it ranked better than a plain request and better than the 9-field template. On Haiku, it also [ranked better than a plain request](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/v14-3/report.md#haiku). The gain was largest where the plain request had left the goal out.
 
-Use it when the result matters or when a first try missed. For a small task with all its material, a plain request is enough. For a large task, or a prompt that you use again and again, use the [full template](prompt-template.md).
+Use it when the result matters or when a first try missed. For a small task with all its material, a plain request is enough. For a large task, or a prompt that you use again and again, use the [full template](https://github.com/rbe/system-prompt/blob/main/user-template/prompt-template.md).
 
 Copy the form, fill it in, and delete the hints in brackets.
 The [examples](https://github.com/rbe/system-prompt/blob/main/user-template/examples.md) show it filled in, with real replies.

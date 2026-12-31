@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Test the installed plugin in a real Claude Code, without a model and without an account.
+"""Test the installed plugins in a real Claude Code, without a model and without an account.
 
 Usage: scripts/test-plugin.py
 
-The script installs the plugin from this repository into an empty home folder, as a user does.
+The script installs the plugins from this repository into an empty home folder, as a user does.
 Then it starts `claude -p` against a small server on this machine that plays the model. The
 server records what Claude Code sends and answers with prepared tool calls. So the script shows
 what reaches the model and what Claude Code allows. It does not show how a model behaves:
@@ -24,6 +24,7 @@ with open(os.path.join(ROOT, ".claude-plugin/marketplace.json"), encoding="utf-8
     LISTING = json.load(f)
 MARKETPLACE = LISTING["name"]
 PLUGIN = next(p["name"] for p in LISTING["plugins"] if p["source"] == "./plugins/styles")
+REQUEST_PLUGIN = next(p["name"] for p in LISTING["plugins"] if p["source"] == "./plugins/write-prompt")
 
 
 class Model:
@@ -106,11 +107,11 @@ class User:
             sys.exit(f"claude {' '.join(args)} failed:\n{run.stdout}{run.stderr}")
         return run.stdout
 
-    def session(self, tool_calls=(), *options):
+    def session(self, tool_calls=(), *options, message="hello"):
         """Run one session in which the model makes these tool calls. Return all requests."""
         self.model.requests.clear()
         self.model.tool_calls[:] = tool_calls
-        self.claude("-p", "hello", *options)
+        self.claude("-p", message, *options)
         return list(self.model.requests)
 
     def write(self, path, text):
@@ -220,6 +221,18 @@ def test_copies(user):
     check("copy: the hook does not allow an edit that the user did not allow", not changed)
 
 
+def test_request(user):
+    """/request must load the skill together with the text that the user typed after it."""
+    user.claude("plugin", "install", f"{REQUEST_PLUGIN}@{MARKETPLACE}")
+    with open(os.path.join(ROOT, "plugins/write-prompt/skills/request/SKILL.md"), encoding="utf-8") as f:
+        steps = f.read().split("---", 2)[2].strip()
+    for command in ("/request", f"/{REQUEST_PLUGIN}:request"):
+        sent = texts(user.session(message=f"{command} Write the invitation for our workshop.")[0])
+        check(f"request: {command} loads the skill with the request",
+              steps in sent and "Write the invitation for our workshop." in sent)
+    check("request: without the command, its steps do not reach the model", steps not in texts(user.session()[0]))
+
+
 def main():
     # Not in /tmp: the hooks have special rules for temporary files.
     with tempfile.TemporaryDirectory(prefix="plugin-test-", dir=os.path.expanduser("~")) as folder:
@@ -228,6 +241,7 @@ def main():
         test_output_style(user)
         test_copies(user)
         test_hook(user)
+        test_request(user)
     sys.exit(1 if failed else 0)
 
 

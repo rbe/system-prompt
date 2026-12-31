@@ -13,7 +13,7 @@
     {
       "name": "write-prompt",
       "source": "./plugins/write-prompt",
-      "description": "Writes a task prompt with you or checks your draft, with the short template (goal, material, done when) or the full one with 9 fields"
+      "description": "Checks your request for goal, material and a check, asks only for what is missing, and then does the task. Start it with /request"
     }
   ],
   "renames": {

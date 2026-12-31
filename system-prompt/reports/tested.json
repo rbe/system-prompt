@@ -11,13 +11,12 @@
     ],
     "sha256": "cb3f6a779be46f7f3e84700857b584384cb785d3bd4f3b9d6f92c365aa75fcbe"
   },
-  "write-prompt": {
+  "request": {
     "files": [
-      "user-template/prompt-template.md",
       "user-template/short-template.md",
-      "plugins/write-prompt/skills/write-prompt/SKILL.md"
+      "plugins/write-prompt/skills/request/SKILL.md"
     ],
-    "sha256": "c0ce6364fdbff2f4f38fedd705a73e358152a3971381b2bfedc5c53f861fe60d"
+    "sha256": "3c6666a162642c138c7af487c1d3ec7a0bd580e783144b8a774d7b2b8f75903b"
   },
   "test-67": {
     "files": [
