@@ -1,12 +1,12 @@
 # Set up the plugins and the prompts: all details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.4<!-- /gen -->.
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.5<!-- /gen -->.
 
 | What you want | How |
 | :- | :- |
 | A question before Claude Code deletes or sends something | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
 | A copy before Claude Code changes a file that Git does not hold | The same plugin |
-| Help with writing a prompt | [Install the plugin `write-prompt`](#use-the-template-with-the-skill) |
+| A check of your request, with questions for the missing parts | [Install the plugin `write-prompt`](#let-claude-check-your-request) |
 | The full or the core prompt | [Copy the text](#use-one-of-the-prompts). No plugin applies it. |
 
 ## Claude Code: install the plugin
@@ -177,11 +177,24 @@ Send the content of [docs/general-system-prompt.md](docs/general-system-prompt.m
 
 An administrator puts the text in the managed CLAUDE.md and distributes it, for example with MDM or Ansible. The file is `/Library/Application Support/ClaudeCode/CLAUDE.md` on macOS, `/etc/claude-code/CLAUDE.md` on Linux and WSL, and `C:\Program Files\ClaudeCode\CLAUDE.md` on Windows. The `claudeMd` key in `managed-settings.json` has the same effect. Users cannot exclude this file with `claudeMdExcludes`. Source: [How Claude remembers your project](https://code.claude.com/docs/en/memory).
 
-## Use the template with the skill
+## Let Claude check your request
 
-The plugin `write-prompt` contains a skill of the same name. It is separate from the other plugin, so you can install it alone. The skill checks a draft prompt, or asks for the facts and fills in a template.
+The plugin `write-prompt` holds one skill, `request`. It is separate from the other plugin, so you can install it alone. It works with the three fields of the [short template](user-template/short-template.md), because that one ranked best in the [comparison](comparison/2026-12-24/report.md):
 
-It uses the [short template](user-template/short-template.md) with 3 fields, because that one ranked best in the [comparison](comparison/2026-12-24/report.md). It uses the [full template](user-template/prompt-template.md) with 9 fields if you ask for it, if you will use the prompt again and again, if the task has more than about 3 parts, or if your draft already has these fields. To choose yourself, write "with the short template" or "with the 9 fields".
+1. It checks whether your request holds the goal, the material, and a check for the result. You need no labels: normal sentences count.
+2. It asks once, and only for the parts that are missing. For the goal and the check it makes a proposal, and "yes" accepts all proposals. It asks you to paste missing material.
+3. It does the task, and compares the result with the check before it replies.
 
-- **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Claude uses the skill when you ask it to write or check a prompt.
-- **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Run the skill with `/write-prompt:write-prompt`, or ask Claude to write a prompt.
+How to start it:
+
+- **Claude Code:** Run `claude plugin marketplace add rbe/system-prompt` and `claude plugin install write-prompt@rbe-system-prompt`. Then type `/request` and your request. If another command has this name, type `/write-prompt:request`.
+- **claude.ai chat and Cowork:** Add `rbe/system-prompt` as a marketplace under Customize > Plugins, and install `write-prompt`. Then write "Use the skill request:" and your request.
+
+Two additions to your request change what it does:
+
+- **"No questions":** Claude starts at once, and says after the result what it assumed.
+- **"Give me only the prompt":** Claude does not do the task. You get the completed prompt to copy, for another chat or another model.
+
+Claude does not check requests that you send without the command. A hook could do that, but it would run on every message, also on "yes" and "go on".
+
+The [full template](user-template/prompt-template.md) with 9 fields is text to copy, as the prompts are. Until version 14.5.4, this plugin had the skill `write-prompt`, which used both templates. The skill `request` replaces it.

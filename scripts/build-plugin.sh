@@ -1,6 +1,6 @@
 #!/bin/sh
 # Writes the one version into the other components, and copies the licences into all plugins
-# and both templates of user-template/ into the plugin write-prompt.
+# and the short template of user-template/ into the plugin write-prompt.
 # scripts/update.py runs this script. Run update.py after a change, not this script alone.
 set -eu
 root=$(cd "$(dirname "$0")/.." && pwd)
@@ -24,10 +24,10 @@ for plugin in "$root"/plugins/*/; do
   cp "$root/LICENSE" "$root/LICENSE-CODE" "$plugin"
 done
 
-skill="$root/plugins/write-prompt/skills/write-prompt"
-cp "$root/user-template/prompt-template.md" "$skill/prompt-template.md"
+skill="$root/plugins/write-prompt/skills/request"
 # The short template links to files that are not in the plugin, so its copy links to the repository.
 repo=https://github.com/rbe/system-prompt/blob/main
 sed -e "s|](\.\./|]($repo/|g" -e "s|](examples\.md|]($repo/user-template/examples.md|g" \
+  -e "s|](prompt-template\.md|]($repo/user-template/prompt-template.md|g" \
   "$root/user-template/short-template.md" > "$skill/short-template.md"
-echo "Wrote the templates to $skill"
+echo "Wrote the short template to $skill"

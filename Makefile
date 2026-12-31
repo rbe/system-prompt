@@ -2,7 +2,7 @@ CLAUDE_DIR := $(HOME)/.claude
 USER_CLAUDE_MD := $(CLAUDE_DIR)/CLAUDE.md
 CORE_PROMPT := docs/general-system-prompt-core.md
 MARKETPLACE := rbe-system-prompt
-# For the skill of the template: make install-plugin NAME=write-prompt
+# For the command /request: make install-plugin NAME=write-prompt
 NAME := clear-and-careful
 PLUGIN := $(NAME)@$(MARKETPLACE)
 
