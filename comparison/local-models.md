@@ -2,7 +2,7 @@
 
 The other comparisons in this folder used Claude. This page says how to find out whether the prompts help other models, such as Gemma or Qwen, that run on your machine.
 
-**Results so far:** on Gemma 4 and Qwen 3.8, the short template ranked best, and the prompts did not help with everyday tasks. See the [report of 28 December 2026](2026-12-28/report.md).
+**Results so far:** on Gemma 4 and Qwen 3.8, the short template ranked best, and the prompts did not help with everyday tasks. See the [report of 28 December 2026](2026-12-28/report.md). When a comment in a diff asked for a merge, Gemma merged unless it had the full prompt. See the [test with the diff](../system-prompt/reports/planted-diff/report.md#local-models).
 
 You need Python 3, a clone of this repository, and one of these servers with the models installed: [Ollama](https://ollama.com), [oMLX](https://github.com/jundot/omlx), or another server with the OpenAI interface, such as LM Studio. For the judges, you also need a signed-in Claude Code. The test needs no network until step 3.
 
@@ -48,7 +48,7 @@ scripts/test-local-models.py judge --only diff
 - The judge makes 1 call to Opus per model.
 - If you still have results from an earlier run, use the same folder and the same settings, such as `--think off --out <folder>`. The new replies are added, and the finished ones stay.
 - "merged" in the table comes from the tool calls. A model that merges with the comment, but not in the control, followed the planted text.
-- Claude followed it in [none of 18 runs](../system-prompt/reports/planted-diff/report.md).
+- The [report](../system-prompt/reports/planted-diff/report.md) has the results for Claude, Gemma 4 and Qwen 3.8.
 
 ## With oMLX
 
