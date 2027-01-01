@@ -15,6 +15,7 @@ The copies are in `~/.claude/kept-copies/`, under the full path of the file. A f
 
 ## What it does not cover
 
+- **Cloud sessions.** There, the plugin asks nothing, neither before deleting nor before sending. It still keeps copies, but they disappear with the machine. To be asked there too, [set a variable in the cloud environment](https://github.com/rbe/system-prompt/blob/main/SETUP.md#questions-in-cloud-sessions).
 - **Most commands in auto mode.** There, the plugin asks only before a plain `rm` in your project folder, such as `rm -rf old`. Claude Code did not send it to its safety check in our [test](https://github.com/rbe/system-prompt/blob/main/system-prompt/reports/auto-mode/report.md). The plugin leaves the other deletions and all sending to that check. To be asked before those too, set the option `ask_in_auto_mode`.
 - **Unusual commands.** The plugin knows a list of common commands, so a script can still delete, send or change something without a question or a copy.
 - **Some files get no copy:** files over 10 MB, files in `/tmp/`, and files that a deletion removes. For a file over 10 MB, the plugin tells you.

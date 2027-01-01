@@ -180,6 +180,13 @@ def test_hook(user):
     strict = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_in_auto_mode": True}}}}
     kept, sent = run("git reset --hard", "--permission-mode", "auto", "--settings", json.dumps(strict))
     check("hook: with ask_in_auto_mode, it stops those commands too", "clear-and-careful: 'git reset'" in sent)
+    user.env["CLAUDE_CODE_REMOTE"] = "true"
+    kept, sent = run("rm -rf old")
+    check("hook: in a cloud session it does not ask", not kept)
+    user.env["CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS"] = "true"
+    kept, sent = run("rm -rf old")
+    check("hook: in a cloud session it asks if the environment sets the variable", kept and "clear-and-careful: 'rm'" in sent)
+    del user.env["CLAUDE_CODE_REMOTE"], user.env["CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS"]
     kept, sent = run("echo done > old/b.txt; cat old/b.txt")
     check("hook: other commands run", "clear-and-careful: '" not in sent and os.path.exists(os.path.join(user.project, "old/b.txt")))
     off = {"pluginConfigs": {f"{PLUGIN}@{MARKETPLACE}": {"options": {"ask_before_deleting": False}}}}

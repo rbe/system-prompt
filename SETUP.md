@@ -1,6 +1,6 @@
 # Set up the plugins and the prompts: all details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.5<!-- /gen -->.
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.6<!-- /gen -->.
 
 | What you want | How |
 | :- | :- |
@@ -54,6 +54,8 @@ When a command or a tool can delete or send something, Claude Code shows its per
 
 **In auto mode, the plugin asks only before a plain `rm` in your project folder,** such as `rm -rf old`. Auto mode is the normal start mode of Claude Code since version 2.1.283. There, Claude Code sends most risky commands to its own safety check, but in our [test](system-prompt/reports/auto-mode/report.md) it let a plain `rm` pass. With real models on a signed-in Mac, nothing stopped it either. So the plugin asks for these commands and leaves the rest to Claude Code. To be asked before every command that can delete or send, set `ask_in_auto_mode` to `true`. You then wait for a question more often. To change the mode, press Shift+Tab in the terminal. Source: [Permission modes](https://code.claude.com/docs/en/permission-modes).
 
+**In cloud sessions, the plugin asks nothing,** so that a session does not wait while you are away. See [Questions in cloud sessions](#questions-in-cloud-sessions).
+
 The plugin's question is no complete protection:
 
 - It knows a list of commands. A script or an unusual program can still delete or send something without a question.
@@ -67,11 +69,28 @@ If nobody can answer, for example with `claude -p` in a scheduled job, Claude Co
 {
   "pluginConfigs": {
     "clear-and-careful@rbe-system-prompt": {
-      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "keep_copies": true }
+      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "ask_in_cloud_sessions": false, "keep_copies": true }
     }
   }
 }
 ```
+
+#### Questions in cloud sessions
+
+You can choose between two modes:
+
+| Mode | How to set it |
+| :- | :- |
+| Ask only on your own computer | This is the default. |
+| Ask in all environments | Add the line `CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS=true` to the [environment variables](https://code.claude.com/docs/en/cloud-environments#set-environment-variables) of your cloud environment, and start a new session. |
+
+The variable is needed because a cloud session does not read `~/.claude/settings.json` from your computer. Where a cloud session has its own settings file, the option `ask_in_cloud_sessions` works too.
+
+- **The default also covers sending.** A file deleted in the cloud is usually only a copy from Git, but work that is not pushed is lost. A sent mail, a published package or a deleted branch on GitHub is real. In the cloud, only the permission mode of Claude Code and your own rules protect you from that.
+- **With the second mode, the other options apply as on your computer.** In auto mode, the plugin then asks only before a plain `rm` in the project folder.
+- **Remote Control counts as your own computer,** because Claude works there. A self-hosted cloud environment counts as the cloud, also if its machine is not thrown away. Use the second mode there.
+
+The plugin recognizes a cloud session by the variable `CLAUDE_CODE_REMOTE`, which Claude Code [sets](https://code.claude.com/docs/en/env-vars) there.
 
 ### Copies before changes
 

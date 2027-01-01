@@ -1,7 +1,7 @@
 {
   "name": "write-prompt",
   "displayName": "Write prompt",
-  "version": "14.5.5",
+  "version": "14.5.6",
   "description": "Checks your request for goal, material and a check, asks only for what is missing, and then does the task. Start it with /request",
   "author": {
     "name": "rbe"

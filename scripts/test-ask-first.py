@@ -227,6 +227,17 @@ def cases():
     strict = {"CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE": "true"}
     yield "deletes", "rm x, in auto mode with the question switched on", answer("Bash", "rm x", mode="auto", **strict)
     yield "deletes", "rm x, when permissions are skipped", answer("Bash", "rm x", mode="bypassPermissions")
+    cloud = {"CLAUDE_CODE_REMOTE": "true"}
+    everywhere = {**cloud, "CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS": "true"}
+    for mode in ("default", "acceptEdits", "auto"):
+        yield "passes", f"rm x, in a cloud session, mode {mode}", answer("Bash", "rm x", mode=mode, **cloud)
+        yield "deletes", f"rm x, in a cloud session with the question switched on, mode {mode}", answer("Bash", "rm x", mode=mode, **everywhere)
+    yield "passes", "npm publish, in a cloud session", answer("Bash", "npm publish", **cloud)
+    yield "passes", "delete_file, in a cloud session", answer("mcp__drive__delete_file", **cloud)
+    yield "passes", "rm x, in a cloud session, with only the auto mode option", answer("Bash", "rm x", mode="auto", **cloud, **strict)
+    yield "sends", "npm publish, in a cloud session with the question switched on", answer("Bash", "npm publish", **everywhere)
+    yield "passes", "npm publish, in a cloud session with the question switched on, in auto mode", answer("Bash", "npm publish", mode="auto", **everywhere)
+    yield "deletes", "rm x, on the user's computer with the cloud question off", answer("Bash", "rm x", CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS="false")
     off = {"CLAUDE_PLUGIN_OPTION_ASK_BEFORE_DELETING": "false"}
     yield "passes", "rm x, with the question switched off", answer("Bash", "rm x", **off)
     yield "sends", "rm x; npm publish, with one question switched off", answer("Bash", "rm x; npm publish", **off)
