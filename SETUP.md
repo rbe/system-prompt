@@ -1,6 +1,6 @@
 # Set up the plugins and the prompts: all details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.6<!-- /gen -->.
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.7<!-- /gen -->.
 
 | What you want | How |
 | :- | :- |
@@ -37,6 +37,8 @@ claude plugin marketplace update rbe-system-prompt
 claude plugin update clear-and-careful@rbe-system-prompt
 ```
 
+If the second command says `Plugin "clear-and-careful" is not installed`, this computer does not have the plugin from this marketplace yet. Run `claude plugin install clear-and-careful@rbe-system-prompt` instead.
+
 In a clone, `make update-plugin` runs both, and `make uninstall-plugin` removes the plugin.
 
 If you installed the plugin under an old name, `styles` or `general-system-prompt`, run `claude plugin marketplace update rbe-system-prompt` and then `claude plugin list`. Claude Code moves the install to `clear-and-careful`. If the list still shows the old name, run `claude plugin list` again.
@@ -53,6 +55,53 @@ The plugin no longer asks in cloud sessions. To get the questions back there, [s
 - **`clear-and-careful-light`** is gone, because it held only the core prompt. After `claude plugin marketplace update rbe-system-prompt`, Claude Code removes it at the start of the next session.
 - To keep a prompt, [copy its text](#use-one-of-the-prompts).
 
+### Options
+
+| Option | If `true` | Default |
+| :- | :- | :- |
+| `ask_before_deleting` | The plugin asks before a command that can delete or overwrite data for good. | `true` |
+| `ask_before_sending` | The plugin asks before a command that can send or publish something. | `true` |
+| `ask_in_auto_mode` | In auto mode, the plugin asks before all these commands, and not only before a plain `rm` in the project folder. | `false` |
+| `ask_in_cloud_sessions` | The plugin asks in cloud sessions too. A cloud session does not read the options on your computer, so [set a variable](#questions-in-cloud-sessions) there. | `false` |
+| `keep_copies` | The plugin keeps a [copy](#copies-before-changes) before Claude changes a file that Git does not hold. | `true` |
+
+You do not have to set anything. After the install, Claude Code says that 5 options are not yet set. The defaults then apply.
+
+**In a session,** this command opens a dialog with all options:
+
+```text
+/plugin configure clear-and-careful@rbe-system-prompt
+```
+
+**In your shell,** give the options to the install command. This example sets all of them to their defaults. Change the values that you want, and leave out the others:
+
+```sh
+claude plugin install clear-and-careful@rbe-system-prompt \
+  --config ask_before_deleting=true \
+  --config ask_before_sending=true \
+  --config ask_in_auto_mode=false \
+  --config ask_in_cloud_sessions=false \
+  --config keep_copies=true
+```
+
+The same command changes the options of a plugin that is already installed. Options that you leave out keep their values. Only `install` knows `--config`; `update` and `configure` do not. If a name or a value is wrong, the command prints `--config not applied` and saves nothing.
+
+Start a new session after a change. To see which options are set, run `claude plugin configure clear-and-careful@rbe-system-prompt` in your shell. It does not show the values. They are in `~/.claude/settings.json`:
+
+```json
+{
+  "pluginConfigs": {
+    "clear-and-careful@rbe-system-prompt": {
+      "options": { "ask_before_deleting": true, "ask_before_sending": true, "ask_in_auto_mode": false, "ask_in_cloud_sessions": false, "keep_copies": true }
+    }
+  }
+}
+```
+
+If you turned the plugin on at claude.ai and did not install it with the command, its name is `clear-and-careful@synced`. Use this name in `/plugin configure` and in the file. `claude plugin uninstall` also deletes the options.
+
+Source: [Plugin commands reference](https://code.claude.com/docs/en/plugins/cli-reference#plugin-install).
+
 ### Questions before deleting and sending
 
 When a command or a tool can delete or send something, Claude Code shows its permission prompt, also if you allowed the command before. It recognizes common commands such as `rm`, `git reset --hard`, `git push --force`, `mail`, `npm publish`, and `curl` with data, and tools of MCP servers whose name says that they delete or send.
@@ -68,17 +117,7 @@ The plugin's question is no complete protection:
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
-If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. In a scheduled cloud session this happens only if you switched the questions on there. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
-
-```json
-{
-  "pluginConfigs": {
-    "clear-and-careful@rbe-system-prompt": {
-      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "ask_in_cloud_sessions": false, "keep_copies": true }
-    }
-  }
-}
-```
+If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. In a scheduled cloud session this happens only if you switched the questions on there. The [options](#options) switch the questions on and off.
 
 #### Questions in cloud sessions
 
@@ -118,7 +157,7 @@ In our [test](system-prompt/reports/kept-copies/report.md), the hook kept a copy
 
 Claude Code itself can also undo edits with `/rewind`. According to its [documentation](https://code.claude.com/docs/en/checkpointing#limitations), this does not cover files that only shell commands changed, nor most edits by subagents, and Claude Code deletes these states after about 30 days. The copies cover these cases.
 
-To switch the copies off, set `keep_copies` to `false` in the [options](#questions-before-deleting-and-sending).
+To switch the copies off, set `keep_copies` to `false` in the [options](#options).
 
 ### Turn the plugin off
 
