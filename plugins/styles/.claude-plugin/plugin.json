@@ -1,8 +1,8 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.5",
-  "description": "Asks you before a command deletes or sends something, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone",
+  "version": "14.5.6",
+  "description": "Asks you before a command on your computer deletes or sends something, in cloud sessions only if you switch that on, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone",
   "author": {
     "name": "rbe"
   },
@@ -37,6 +37,12 @@
       "type": "boolean",
       "title": "Ask for everything in auto mode",
       "description": "In auto mode, ask before every command that can delete or send. If off, the plugin asks there only before a plain rm in the project folder, which auto mode did not check in our test",
+      "default": false
+    },
+    "ask_in_cloud_sessions": {
+      "type": "boolean",
+      "title": "Ask in cloud sessions too",
+      "description": "If off, the plugin asks only on your own computer. Cloud sessions do not read this setting from your computer: set CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS=true in the cloud environment",
       "default": false
     }
   }

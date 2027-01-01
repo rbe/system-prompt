@@ -7,6 +7,10 @@
 # It uses only POSIX awk, so it needs no other program. Load shell-commands.awk with it.
 
 END {
+  # A cloud session works on a throwaway machine, and a question there makes it wait for the user.
+  # Claude Code sets this variable in cloud sessions only. A Remote Control session is local.
+  if (ENVIRON["CLAUDE_CODE_REMOTE"] == "true" && ENVIRON["CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS"] != "true") exit
+
   # In auto mode, Claude Code itself checks most calls and blocks what looks dangerous. There,
   # this script asks only before a delete command that Claude Code does not send to that check.
   only_unchecked = json_string(input, "permission_mode") == "auto" && ENVIRON["CLAUDE_PLUGIN_OPTION_ASK_IN_AUTO_MODE"] != "true"

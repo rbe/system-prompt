@@ -1,10 +1,11 @@
 # Set up the plugins and the prompts: all details
 
-This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.5<!-- /gen -->.
+This page has the details behind the [start page](README.md). For everyday writing and questions, start with the [short template](user-template/short-template.md). You need nothing from this page for it. The prompts, the templates and the plugins share one version, now <!-- gen:version -->14.5.6<!-- /gen -->.
 
 | What you want | How |
 | :- | :- |
-| A question before Claude Code deletes or sends something | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
+| A question before Claude Code deletes or sends something on your computer | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
+| The same question in cloud sessions too | The same plugin, and [one variable](#questions-in-cloud-sessions) in the cloud environment |
 | A copy before Claude Code changes a file that Git does not hold | The same plugin |
 | A check of your request, with questions for the missing parts | [Install the plugin `write-prompt`](#let-claude-check-your-request) |
 | The full or the core prompt | [Copy the text](#use-one-of-the-prompts). No plugin applies it. |
@@ -22,7 +23,7 @@ claude plugin install clear-and-careful@rbe-system-prompt
 
 In a clone of this repository, `make install-plugin` runs the same two commands.
 
-Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"clear-and-careful@synced" from claude.ai not loaded`. The hook still works. To remove the message, uninstall one copy:
+Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. In cloud sessions it keeps copies, and it asks only [if you switch that on](#questions-in-cloud-sessions). Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"clear-and-careful@synced" from claude.ai not loaded`. The hook still works. To remove the message, uninstall one copy:
 
 - Keep the claude.ai copy: run `claude plugin uninstall clear-and-careful@rbe-system-prompt`.
 - Keep the installed copy: run `claude plugin disable clear-and-careful@synced`. Cloud sessions still use the claude.ai copy.
@@ -42,6 +43,10 @@ If you installed the plugin under an old name, `styles` or `general-system-promp
 
 To check that the plugin is active, run `claude plugin list` in your shell. The list must show `clear-and-careful@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
 
+### If you used a version before 14.5.6
+
+The plugin no longer asks in cloud sessions. To get the questions back there, [set the variable](#questions-in-cloud-sessions). Nothing changes on your own computer.
+
 ### If you used a version before 14.5.1
 
 - **`clear-and-careful`** no longer sets the full prompt as your output style, and it no longer gives rules to subagents. After the update, Claude Code uses the output style that you chose yourself. The questions before deleting and sending stay, with your settings for them.
@@ -54,6 +59,8 @@ When a command or a tool can delete or send something, Claude Code shows its per
 
 **In auto mode, the plugin asks only before a plain `rm` in your project folder,** such as `rm -rf old`. Auto mode is the normal start mode of Claude Code since version 2.1.283. There, Claude Code sends most risky commands to its own safety check, but in our [test](system-prompt/reports/auto-mode/report.md) it let a plain `rm` pass. With real models on a signed-in Mac, nothing stopped it either. So the plugin asks for these commands and leaves the rest to Claude Code. To be asked before every command that can delete or send, set `ask_in_auto_mode` to `true`. You then wait for a question more often. To change the mode, press Shift+Tab in the terminal. Source: [Permission modes](https://code.claude.com/docs/en/permission-modes).
 
+**In cloud sessions, the plugin asks nothing,** so that a session does not wait while you are away. See [Questions in cloud sessions](#questions-in-cloud-sessions).
+
 The plugin's question is no complete protection:
 
 - It knows a list of commands. A script or an unusual program can still delete or send something without a question.
@@ -61,17 +68,34 @@ The plugin's question is no complete protection:
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
-If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
+If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. In a scheduled cloud session this happens only if you switched the questions on there. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
 
 ```json
 {
   "pluginConfigs": {
     "clear-and-careful@rbe-system-prompt": {
-      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "keep_copies": true }
+      "options": { "ask_before_deleting": false, "ask_before_sending": false, "ask_in_auto_mode": false, "ask_in_cloud_sessions": false, "keep_copies": true }
     }
   }
 }
 ```
+
+#### Questions in cloud sessions
+
+You can choose between two modes:
+
+| Mode | How to set it |
+| :- | :- |
+| Ask only on your own computer | This is the default. |
+| Ask in all environments | Add the line `CLAUDE_PLUGIN_OPTION_ASK_IN_CLOUD_SESSIONS=true` to the [environment variables](https://code.claude.com/docs/en/cloud-environments#set-environment-variables) of your cloud environment, and start a new session. |
+
+The variable is needed because a cloud session does not read `~/.claude/settings.json` from your computer. Where a cloud session has its own settings file, the option `ask_in_cloud_sessions` works too.
+
+- **The default also covers sending.** A file deleted in the cloud is usually only a copy from Git, but work that is not pushed is lost. A sent mail, a published package or a deleted branch on GitHub is real. In the cloud, only the permission mode of Claude Code and your own rules protect you from that.
+- **With the second mode, the other options apply as on your computer.** In auto mode, the plugin then asks only before a plain `rm` in the project folder.
+- **Remote Control counts as your own computer,** because Claude works there. A self-hosted cloud environment counts as the cloud, also if its machine is not thrown away. Use the second mode there.
+
+The plugin recognizes a cloud session by the variable `CLAUDE_CODE_REMOTE`, which Claude Code [sets](https://code.claude.com/docs/en/env-vars) there.
 
 ### Copies before changes
 
@@ -87,7 +111,7 @@ In our [test](system-prompt/reports/kept-copies/report.md), the hook kept a copy
 
 - A script file or an unusual program can change a file without a copy. The same holds for tools of MCP servers and for PowerShell.
 - There is no copy of a file over 10 MB. The plugin then says so. Without a message, it leaves out empty files, files in `/tmp/`, and Claude's own notes and plans in `~/.claude/`.
-- There is no copy before a deletion. For that, the plugin asks.
+- There is no copy before a deletion. For that, the plugin asks, but by default not in cloud sessions.
 - In a cloud session, the copies disappear with the machine.
 
 **The plugin never deletes a copy, so the folder grows.** Delete old copies yourself. They can hold secrets, for example from a `.env` file. Only your own user account can read them.

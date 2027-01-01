@@ -1,6 +1,6 @@
 # The prompts, as text to copy
 
-No plugin applies these texts. Copy one if you decide that it fits your work. The first three share the version <!-- gen:version -->14.5.5<!-- /gen --> with the plugins and templates.
+No plugin applies these texts. Copy one if you decide that it fits your work. The first three share the version <!-- gen:version -->14.5.6<!-- /gen --> with the plugins and templates.
 
 **For most requests, you need none of them.** In a [comparison on 10 everyday tasks](../comparison/2026-12-24/report.md), a request with the [short template](../user-template/short-template.md) gave the best replies. The full prompt gave less useful replies than a plain request.
 
@@ -16,4 +16,4 @@ The source rule was tested alone. The full prompt has its own rules on sources, 
 
 [SETUP.md](../SETUP.md#use-one-of-the-prompts) says where to paste each text.
 
-If you only want a question before Claude Code deletes or sends something, install the [plugin](../SETUP.md#claude-code-install-the-plugin). It works without any of these texts.
+If you only want a question before Claude Code deletes or sends something on your computer, install the [plugin](../SETUP.md#claude-code-install-the-plugin). It works without any of these texts.
