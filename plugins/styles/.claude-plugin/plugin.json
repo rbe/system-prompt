@@ -1,7 +1,7 @@
 {
   "name": "clear-and-careful",
   "displayName": "Clear and careful",
-  "version": "14.5.6",
+  "version": "14.5.7",
   "description": "Asks you before a command on your computer deletes or sends something, in cloud sessions only if you switch that on, and keeps a copy before Claude changes a file that Git does not hold. It leaves Claude's instructions and your output style alone",
   "author": {
     "name": "rbe"

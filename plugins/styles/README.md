@@ -34,7 +34,24 @@ claude plugin marketplace add rbe/system-prompt
 claude plugin install clear-and-careful@rbe-system-prompt
 ```
 
-Then start a new session. To turn the plugin off, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To remove it, run `claude plugin uninstall clear-and-careful@rbe-system-prompt`. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#claude-code-install-the-plugin) says how to turn it off in one project only and how to update it.
+Then start a new session. To set the options, run this in a session:
+
+```text
+/plugin configure clear-and-careful@rbe-system-prompt
+```
+
+Or set them in your shell, also if the plugin is already installed. These are all options with their defaults:
+
+```sh
+claude plugin install clear-and-careful@rbe-system-prompt \
+  --config ask_before_deleting=true \
+  --config ask_before_sending=true \
+  --config ask_in_auto_mode=false \
+  --config ask_in_cloud_sessions=false \
+  --config keep_copies=true
+```
+
+The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#options) explains each option. To turn the plugin off, run `claude plugin disable clear-and-careful@rbe-system-prompt`. To remove it, run `claude plugin uninstall clear-and-careful@rbe-system-prompt`. The [setup page](https://github.com/rbe/system-prompt/blob/main/SETUP.md#claude-code-install-the-plugin) says how to turn it off in one project only and how to update it.
 
 ## License
 
