@@ -16,4 +16,4 @@ The source rule was tested alone. The full prompt has its own rules on sources, 
 
 [SETUP.md](../SETUP.md#use-one-of-the-prompts) says where to paste each text.
 
-If you only want a question before Claude Code deletes or sends something, install the [plugin](../SETUP.md#claude-code-install-the-plugin). It works without any of these texts.
+If you only want a question before Claude Code deletes or sends something on your computer, install the [plugin](../SETUP.md#claude-code-install-the-plugin). It works without any of these texts.

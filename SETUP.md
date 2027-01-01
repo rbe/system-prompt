@@ -4,7 +4,8 @@ This page has the details behind the [start page](README.md). For everyday writi
 
 | What you want | How |
 | :- | :- |
-| A question before Claude Code deletes or sends something | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
+| A question before Claude Code deletes or sends something on your computer | [Install the plugin `clear-and-careful`](#claude-code-install-the-plugin) |
+| The same question in cloud sessions too | The same plugin, and [one variable](#questions-in-cloud-sessions) in the cloud environment |
 | A copy before Claude Code changes a file that Git does not hold | The same plugin |
 | A check of your request, with questions for the missing parts | [Install the plugin `write-prompt`](#let-claude-check-your-request) |
 | The full or the core prompt | [Copy the text](#use-one-of-the-prompts). No plugin applies it. |
@@ -22,7 +23,7 @@ claude plugin install clear-and-careful@rbe-system-prompt
 
 In a clone of this repository, `make install-plugin` runs the same two commands.
 
-Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"clear-and-careful@synced" from claude.ai not loaded`. The hook still works. To remove the message, uninstall one copy:
+Or turn on the plugin on claude.ai under Customize > Plugins. It then also reaches Claude Code on your machine and in cloud sessions. In cloud sessions it keeps copies, and it asks only [if you switch that on](#questions-in-cloud-sessions). Use one of the two ways on a machine, not both. With both, Claude Code loads the copy that you installed with the command, and reports `"clear-and-careful@synced" from claude.ai not loaded`. The hook still works. To remove the message, uninstall one copy:
 
 - Keep the claude.ai copy: run `claude plugin uninstall clear-and-careful@rbe-system-prompt`.
 - Keep the installed copy: run `claude plugin disable clear-and-careful@synced`. Cloud sessions still use the claude.ai copy.
@@ -41,6 +42,10 @@ In a clone, `make update-plugin` runs both, and `make uninstall-plugin` removes 
 If you installed the plugin under an old name, `styles` or `general-system-prompt`, run `claude plugin marketplace update rbe-system-prompt` and then `claude plugin list`. Claude Code moves the install to `clear-and-careful`. If the list still shows the old name, run `claude plugin list` again.
 
 To check that the plugin is active, run `claude plugin list` in your shell. The list must show `clear-and-careful@rbe-system-prompt` as enabled. `claude plugin marketplace add` alone only adds the marketplace; the second command installs the plugin.
+
+### If you used a version before 14.5.6
+
+The plugin no longer asks in cloud sessions. To get the questions back there, [set the variable](#questions-in-cloud-sessions). Nothing changes on your own computer.
 
 ### If you used a version before 14.5.1
 
@@ -63,7 +68,7 @@ The plugin's question is no complete protection:
 - It does not ask when `rm` names only files in `/tmp/`, or when `curl` sends data to your own machine.
 - On Windows, it needs Git Bash.
 
-If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
+If nobody can answer, for example with `claude -p` in a scheduled job, Claude Code refuses the command, in auto mode too. In a scheduled cloud session this happens only if you switched the questions on there. To switch a question on or off, run `/plugin configure clear-and-careful@rbe-system-prompt` in a session, or put this in `~/.claude/settings.json`:
 
 ```json
 {
@@ -106,7 +111,7 @@ In our [test](system-prompt/reports/kept-copies/report.md), the hook kept a copy
 
 - A script file or an unusual program can change a file without a copy. The same holds for tools of MCP servers and for PowerShell.
 - There is no copy of a file over 10 MB. The plugin then says so. Without a message, it leaves out empty files, files in `/tmp/`, and Claude's own notes and plans in `~/.claude/`.
-- There is no copy before a deletion. For that, the plugin asks.
+- There is no copy before a deletion. For that, the plugin asks, but by default not in cloud sessions.
 - In a cloud session, the copies disappear with the machine.
 
 **The plugin never deletes a copy, so the folder grows.** Delete old copies yourself. They can hold secrets, for example from a `.env` file. Only your own user account can read them.

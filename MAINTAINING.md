@@ -6,7 +6,7 @@ This repository holds three separate things:
 
 1. **The system prompt** in [docs/](docs/README.md): a general system prompt for Claude and its core, as text to copy. The owner decided on 25 December 2026 that no plugin applies them. Their tests, reports and diagrams are in [system-prompt/](system-prompt/).
 2. **The user prompt template** in [user-template/](user-template/): a template for people who write prompts to Claude by hand, with its tests, and a short template.
-3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something, a hook that keeps a copy before Claude changes a file, and a skill for the template.
+3. **The plugins** in [plugins/](plugins/): a hook that asks before a command deletes or sends something (in cloud sessions only if the user switches that on), a hook that keeps a copy before Claude changes a file, and a skill for the template.
 
 All share [one version](#one-version), now <!-- gen:version -->14.5.6<!-- /gen -->.
 
@@ -165,7 +165,7 @@ The skill `update-prompt-template` in `.claude/skills/` asks the same question a
 | `comparison/2026-12-22/` | The first comparison, with v14.2 on Opus and Sonnet. It also holds the tasks and the task builder for later comparisons, and the replies that the examples quote. |
 | `comparison/local-models.md`, `scripts/test-local-models.py` | The same comparison and five behaviour tests for models on your own machine, such as Gemma or Qwen with Ollama or oMLX. The [report of 28 December 2026](comparison/2026-12-28/report.md) has the results for Gemma 4 and Qwen 3.8. |
 | `comparison/blind.py`, `comparison/tally.py` | The scripts that build the blind judge files of a comparison and add up the judgements. |
-| `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, and the copy before a change. |
+| `plugins/styles/` | The plugin `clear-and-careful`. It holds only the two [hooks](#change-the-hooks): the question before a command deletes or sends something, by default not in cloud sessions, and the copy before a change. |
 | `scripts/test-ask-first.py` | Tests which commands and tools the hook stops, and which it lets through. |
 | `scripts/test-plugin.py` | Installs both plugins in an empty home folder and checks what reaches the model, what the hook stops, and that `/request` starts. `make check-plugins` runs it. |
 | `scripts/test-auto-mode.py` | Runs real models in auto mode in throwaway folders and records what they delete, move to the trash or send. `make test-auto-mode` runs it. |
